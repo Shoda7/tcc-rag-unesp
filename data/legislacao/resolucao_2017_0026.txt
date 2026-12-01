@@ -1,0 +1,108 @@
+RESOLUÇÃO UNESP Nº 26, DE 17 DE MARÇO DE 2017.
+Alterada pela Resolução  81/2019
+Estabelece a estrutura curricular do Curso de Física – Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do câmpus de Rio Claro.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho nº. 149/2016-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 18/08/2016, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho nº 258/2016 - CEPE/SG, deliberado pelo CEPE, em sessão de 20/09/2016, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos do Despacho nº 299/2016 – CO/SG, tendo em vista o deliberado pelo Conselho Universitário, em sessão de 03/11/2016, com fundamento no artigo 18, inciso XVII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Art. 1º
+- O Currículo pleno do Curso de Física – Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do câmpus de Rio Claro será integrado por Disciplinas Obrigatórias do Núcleo Comum; Disciplinas Obrigatórias Específicas do Bacharelado; Disciplinas Obrigatórias Específicas da Licenciatura; Disciplinas Optativas; Trabalho de Conclusão de Curso; Estágio Curricular Supervisionado e Atividades Acadêmico-científico-culturais.
+Art. 1º
+- O Currículo pleno do Curso de Física – Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do câmpus de Rio Claro será integrado por Disciplinas Obrigatórias do Núcleo Comum; Disciplinas Obrigatórias Específicas do Bacharelado; Disciplinas Obrigatórias Específicas da Licenciatura; Disciplinas Optativas; Trabalho de Conclusão de Curso; Estágio Curricular Supervisionado e Atividades Teórico-Práticas de Aprofundamento.
+(Alterado pela Resolução 81/2019)
+Parágrafo Único
+- O número mínimo de créditos a ser integralizado será de 200 créditos (3.000 horas) para a modalidade Bacharelado e 220 créditos (3.300 horas) para a modalidade Licenciatura.
+Art. 2º
+- O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Art. 3º
+- O aluno da modalidade bacharelado deverá cumprir:
+I - 128 créditos (1.920 horas) às disciplinas obrigatórias do núcleo comum;
+II - 56 créditos (840 horas) às disciplinas obrigatórias específicas do bacharelado;
+III - 8 créditos (120 horas) às disciplinas optativas;
+IV - 8 créditos (120 horas) ao Trabalho de Conclusão de Curso.
+Art. 4º
+- O aluno da modalidade licenciatura deverá cumprir:
+I - 128 créditos (1.920 horas) às disciplinas obrigatórias do núcleo comum;
+II - 42 créditos (630 horas) às disciplinas obrigatórias específicas da licenciatura;
+III - 8 créditos (120 horas) às disciplinas optativas;
+IV - 28 créditos (420 horas) ao Estágio Curricular Supervisionado;
+V - 14 créditos (210 horas) às Atividades Acadêmico-científico-culturais, incluídos 8 créditos (120 horas) de Trabalho de Conclusão de Curso.
+V - 14 créditos (210 horas) às Atividades Teórico-Práticas de Aprofundamento.
+(Alterado pela Resolução 81/2019)
+Parágrafo Único
+– O aluno da licenciatura deverá cursar, ainda, 28 créditos (420 horas) de Prática como Componente Curricular (PCC), diluídas nas disciplinas obrigatórias da modalidade licenciatura.
+Art. 5º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Art. 6º
+- O prazo de integralização do curso, somadas as duas modalidades, será de no mínimo quatro anos e no máximo sete anos.
+Art. 7º
+- Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos ingressantes a partir de 2015.
+(Proc. 92/1977 – vol. 5-IGCE-RC)
+ANEXO À RESOLUÇÃO UNESP 26-2017
+I - DISCIPLINAS OBRIGATÓRIAS DO NÚCLEO COMUM/CRÉDITOS
+Álgebra Linear - 4
+Cálculo I - 12
+Cálculo II  - 12
+Cálculo Numérico - 4
+Computação Básica - 4
+Física I - 12
+Física II - 12
+Fundamentos de Estrutura da Matéria - 4
+Fundamentos de Mecânica Clássica - 4
+História da Física - 4
+Laboratório Avançado de Física I - 4
+Laboratório Avançado de Física II - 4
+Laboratório de Estrutura da Matéria I - 4
+Laboratório de Estrutura da Matéria II - 4
+Laboratório de Física I - 4
+Laboratório de Física II - 4
+Projetos Integradores I – Física e Sociedade - 4
+Projetos Integradores II – Como Ensinar a Física I - 4
+Projetos Integradores III – A Física no Cotidiano - 4
+Química Geral e Inorgânica - 6
+Química Orgânica e Analítica - 6
+Termodinâmica e Física Estatística - 4
+Vetores e Geometria Analítica - 4
+II DISCIPLINAS OBRIGATÓRIAS ESPECÍFICAS DO BACHARELADO/CRÉDITOS
+Eletromagnetismo - 8
+Eletrônica Básica - 4
+Estrutura da Matéria - 4
+Física do Estado Sólido - 4
+Física Estatística - 4
+Física Matemática - 8
+Física Matemática Aplicada - 4
+Física Nuclear - 4
+Mecânica Analítica - 4
+Mecânica Clássica - 4
+Mecânica Quântica - 8
+III DISCIPLINAS OBRIGATÓRIAS ESPECÍFICAS DA LICENCIATURA/CRÉDITOS
+Didática - 4
+Filosofia da Educação - 2
+Fundamentos do Eletromagnetismo - 4
+História da Educação - 2
+Instrumentação para o Ensino da Física - 12
+Libras, Educação Especial e Inclusiva - 4
+Política Educacional - 4
+Projetos Integradores IV – Como Ensinar Física II - 4
+Psicologia da Educação - 4
+Sociologia da Educação - 2
+IV - DISCIPLINAS OPTATIVAS/CRÉDITOS
+Optativa I – 4
+Optativa II – 4
+V – TRABALHO DE CONCLUSÃO DE CURSO - BACHARELADO – 8 CRÉDITO
+VI - ESTÁGIO CURRICULAR SUPERVISIONADO - LICENCIATURA/ CRÉDITOS
+Prática de Ensino e Estágio Supervisionado I - 4
+Prática de Ensino e Estágio Supervisionado II - 24
+VI - ESTÁGIO CURRICULAR SUPERVISIONADO - LICENCIATURA/ CRÉDITOS
+Prática de Ensino e Estágio Supervisionado I - 14
+Prática de Ensino e Estágio Supervisionado II - 14
+(Alterado pela Resolução 81/2019)
+VII - ATIVIDADES ACADÊMICO-CIENTÍFICO-CULTURAIS – LICENCIATURA/CRÉDITOS
+Trabalho de Conclusão de Curso – 8
+Demais Atividades Acadêmico-científico-culturais – 6
+VII - ATIVIDADES TEÓRICO-PRÁTICAS DE APROFUNDAMENTO
+Trabalho de Conclusão de Curso - 8
+Demais Atividades Acadêmico-científico-culturais - 6
+(Alterado pela Resolução 81/2019)
+Pub. DOE nº 52, de 18/03/2017, p. 83
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

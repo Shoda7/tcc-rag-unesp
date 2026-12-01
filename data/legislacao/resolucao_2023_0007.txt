@@ -1,0 +1,94 @@
+RESOLUÇÃO UNESP Nº 07, DE 04 DE JANEIRO DE 2023.
+Altera a Resolução Unesp 6-2020, que estabelece a estrutura curricular do Curso de Engenharia de Controle e Automação do Instituto de Ciência e Tecnologia do câmpus de Sorocaba.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO” - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, artigo 24, do Regimento Geral, nos termos do Despacho 81-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 3-11-2022, com fundamento no artigo 24A, inciso II, alínea b, do Estatuto; nos termos do Despacho 306-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 8-11-2022, com fundamento no artigo 24, inciso VIII, do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Artigo 1º da Resolução Unesp 6-2020 passa a vigorar com a seguinte redação:
+“Artigo 1º - O Currículo pleno do Curso de Engenharia de Controle e Automação do Instituto de Ciência e Tecnologia do Câmpus de Sorocaba é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Complementares, Estágio Curricular Supervisionado, Projeto Final de Curso e Atividades Curriculares de Extensão Universitárias.
+Parágrafo único - O número mínimo de créditos a ser integralizado é de 255 créditos (3.825 horas).”
+Artigo 2º -
+O Artigo 3º da Resolução Unesp 6-2020 passa a vigorar com a seguinte redação:
+“Artigo 3º - O aluno deve cumprir:
+I - 194 créditos (2.910 horas) em disciplinas obrigatórias;
+II - 24 créditos (360 horas) em disciplinas optativas;
+III - 8 créditos (120 horas) em Atividades Complementares;
+IV - 11 créditos (165 horas) referentes ao Estágio Curricular Supervisionado;
+V - 4 créditos (60 horas) relativos ao Projeto Final de Curso;
+VI - 14 créditos (210 horas) em Atividades Curriculares de Extensão Universitárias, mais 12 créditos (180 horas) inseridos em outros componentes curriculares.”
+Artigo 3º -
+O Artigo 5º da Resolução Unesp 6-2020 passa a vigorar com a seguinte redação:
+“Artigo 5º - O prazo de integralização do curso é de, no mínimo, 5 anos e, no máximo, 8 anos.
+Artigo 4º -
+O Anexo da Resolução Unesp 6-2020 passa a vigorar com a redação do Anexo desta resolução.
+Artigo 5º -
+Esta resolução entra em vigor na data de sua publicação, com efeitos aos ingressantes de 2023.
+(Proc. 37-2017-vol.8-ICTS)
+ANEXO À RESOLUÇÃO UNESP 7-2023
+I - Disciplinas Obrigatórias – créditos
+Acionamentos Elétricos 2
+Administração e Finanças 4
+Álgebra Linear 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Circuitos Digitais 4
+Circuitos Elétricos I 4
+Circuitos Elétricos II 4
+Circuitos Eletrônicos 4
+Circuitos Hidráulicos e Pneumáticos 2
+Controlador Lógico Programável 2
+Controle de Processos Industriais 2
+Desenho 4
+Desenvolvimento e Gerenciamento de Projetos 4
+Dispositivos Eletrônicos 4
+Eletromagnetismo 4
+Eletrônica Industrial 2
+Estatística e Probabilidade 4
+Estrutura de Dados 2
+Fabricação Mecânica 4
+Fenômenos de Transporte 4
+Física I 4
+Física II 4
+Fundamentos e Metodologia de Extensão Universitária na Engenharia 8
+Inovação Tecnológica e Planejamento Estratégico 4
+Instrumentação e Sistemas de Medição 4
+Introdução à Ciência da Computação 4
+Introdução à Engenharia de Controle e Automação 2
+Laboratório de Acionamentos Elétricos 2
+Laboratório de Circuitos Digitais 2
+Laboratório de Circuitos Elétricos 2
+Laboratório de Controle I 2
+Laboratório de Controle II 2
+Laboratório de Eletrônica 2
+Laboratório de Eletrônica Industrial 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Máquinas Elétricas 2
+Máquinas Elétricas 4
+Matemática Aplicada à Engenharia 4
+Materiais para Engenharia 4
+Microcontroladores 4
+Programação Orientada a Objetos 4
+Projeto de Mecanismos 4
+Projeto e Fabricação Auxiliados por Computador 4
+Redes Industriais de Comunicação 4
+Resistência dos Materiais 4
+Robótica Industrial 4
+Sinais e Sistemas 4
+Sistemas Computacionais 4
+Sistemas de Controle I 4
+Sistemas de Controle II 4
+Sistemas Embarcados 4
+Tecnologias de Automação e Informática Industrial 4
+II - Disciplinas Optativas – 24 créditos
+III - Estágio Curricular Obrigatório – 11 créditos
+IV - Projeto Final de Curso – 4 créditos
+V - Atividades Complementares – 8 créditos
+VI - Atividades Curriculares de Extensão Universitária – 14 créditos, mais 12 créditos inseridos em outros componentes curriculares.”
+Pub. DOE nº 4, de 05/01/2023, p. 60
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

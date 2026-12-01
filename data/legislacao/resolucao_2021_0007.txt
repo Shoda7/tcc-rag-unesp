@@ -1,0 +1,23 @@
+RESOLUÇÃO UNESP Nº 07, DE 01 DE FEVEREIRO DE 2021.
+Dispõe sobre a criação e organização do Núcleo de Desenvolvimento de Sistemas Institucionais - NDSI, em função da transformação da Assessoria de Informática (AI) em Coordenadoria de Tecnologia de Informação da Reitoria da Unesp conforme Resolução Unesp 47, de 25-6-2019 e atribuições regulamentadas pela Portaria Unesp 217, de 25-6-2019.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, com fundamento no inciso IX do artigo 24 do Regimento Geral e tendo em vista o deliberado pelo Conselho Universitário, em sessão de 17-12-2020, conforme Despacho 92-2020-CO/SG, baixa a seguinte RESOLUÇÃO:
+Artigo 1º - Fica criado o Núcleo de Desenvolvimento de Sistemas Institucionais (NDSI), junto à Coordenadoria de Tecnologia da Informação (CTInf) da Reitoria da Unesp, com a finalidade de estabelecer as condições necessárias para o desenvolvimento e manutenção de sistemas institucionais da Unesp.
+Artigo 2º - O NDSI é composto por:
+I - 1 responsável e seu substituto;
+II - equipes de Desenvolvimento e Manutenção;
+III - responsáveis pelo Gerenciamento de Projeto.
+Artigo 3º - O NDSI tem como objetivos específicos:
+I - prover sistemas de informação necessários para o desenvolvimento institucional da Unesp;
+II - desenvolver sistemas institucionais necessários para atender à gestão da Universidade de forma integrada;
+III - zelar pelo nível tecnológico, qualidade e segurança dos sistemas institucionais desenvolvidos.
+Artigo 4º - O NDSI terá um Responsável e um Substituto indicados pelo Coordenador do CTInf e aprovados pelo CSTI.
+Artigo 5º - Poderão integrar o NDSI servidores da área de Informática da Unesp, organizados em Equipes de Desenvolvimento e Manutenção de SI.
+Artigo 6º - Os integrantes do NDSI, pertencentes às equipes de desenvolvimento, estarão lotados no GTDSI, ou prestarão serviços com autorização prévia das unidades de lotação durante todo o período em que estiverem atuando no Núcleo.
+§ 1º - A prestação de serviços ao NDSI ou transferência de lotação do servidor não implica em mudança de “local” de trabalho.
+§ 2º - Integrantes do NDSI poderão desenvolver suas atividades de forma remota.
+§ 3º - Os recursos para o desenvolvimento dos sistemas deverão ser providos pela CTInf de acordo com as normas para desenvolvimento dos sistemas institucionais.
+Artigo 7º - Esta Resolução entra em vigor na data de sua publicação, revogando-se as disposições em contrário, em especial, a Resolução Unesp 38, de 6-10-2011.
+(Processo 1979-2011-RUNESP)
+Pub. DOE nº 21, de 02/02/2021, p. 37
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

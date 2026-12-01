@@ -1,0 +1,97 @@
+RESOLUÇÃO UNESP Nº 08, DE 04 DE JANEIRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia de Biossistemas da Faculdade de Ciências e Engenharia do câmpus de Tupã.
+O
+Reitor da UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 47-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-9-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 240-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 13-9-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O Currículo Pleno do Curso de Engenharia de Biossistemas da Faculdade de Ciências e Engenharia do câmpus de Tupã, será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Artigo 2º -
+O número mínimo de créditos a ser integralizado será de 272 (4.080 horas), distribuídos da seguinte forma:
+I
+- 232 créditos (3.480 horas) em Disciplinas Obrigatórias;
+II
+- 12 créditos (180 horas) em Disciplinas Obrigatórias;
+III
+- 11 créditos (165 horas) em Estágio Supervisionado;
+IV
+- 4 créditos (60 horas) em Atividades Complementares;
+V
+- 28 créditos (420 horas) em Atividades Curriculares de Extensão Universitária, sendo 9 créditos (135 horas) em Atividades Curriculares de Extensão Universitária isoladas e 19 créditos (285 horas) incluídos nos componentes curriculares do curso.
+Artigo 3º
+- O elenco de Disciplinas Obrigatórias e respectivos créditos constarão do anexo a esta resolução.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas, respeitado o sistema de pré-requisitos estabelecido para o curso.
+Artigo 5
+º - O prazo de integralização do Curso de Engenharia de Biossistemas será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º -
+Esta resolução entrará em vigor na data de sua publicação, com efeitos para os ingressantes de 2023.
+(Proc. 97-2010-vol.7-FCE)
+ANEXO À RESOLUÇÃO UNESP 8-2023
+I - Disciplinas Obrigatórias / Créditos
+Administração e Finanças 4
+Avaliação de Impactos Ambientais 4
+Banco de Dados 2
+Bioclimatologia Animal 4
+Biologia Geral 4
+Bioquímica 6
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico 4
+Ciências dos Materiais 4
+Circuitos Elétricos I 4
+Circuitos Elétricos II 4
+Conservação e Processamento de Produtos 4
+Construções Rurais e Ambiência 6
+Desenho Técnico 4
+Ecologia Geral e Aplicada 4
+Economia 2
+Eletrônica Analógica 4
+Eletrônica Digital 4
+Empreendedorismo e Inovação 4
+Energias Renováveis e Eficiência Energética 2
+Estatística e Probabilidade 4
+Estatística Experimental 4
+Ética e Direito 4
+Física I 4
+Física II 4
+Física III 4
+Fisiologia dos Animais de Produção 4
+Fisiologia Vegetal 4
+Fundamentos de Automação 4
+Fundamentos de Máquinas e Mecanismos 2
+Geometria Analítica e Álgebra Linear 6
+Geoprocessamento e Processamento Digital de Imagens 6
+Hidrologia e Meteorologia 4
+Instalações Elétricas 2
+Instrumentação 4
+Inteligência Artificial 4
+Introdução a Ciência da Computação 4
+Introdução à Engenharia de Biossistemas 2
+Introdução à Extensão 2
+Irrigação 4
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Química Geral 2
+Manejo de Recursos Naturais e Resíduos Sólidos 4
+Máquinas e Implementos Agrícolas 2
+Matemática Aplicada à Engenharia de Biossistemas 4
+Mecânica dos Fluidos 4
+Mecânica Geral 4
+Metodologia Científica e Tecnológica 4
+Microcontroladores 4
+Produção Vegetal 4
+Programação Orientada a Objetos 4
+Propriedades dos Materiais Biológicos 4
+Química Geral 4
+Resistência dos Materiais 4
+Sistema de Aquisição de Dados 2
+Sistemas de Produção Animal 4
+Termodinâmica Aplicada 4
+Tratamento de Efluentes Agroindustriais 4
+Pub. DOE nº 4, de 05/01/2023, p. 60
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

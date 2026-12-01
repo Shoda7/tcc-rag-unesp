@@ -1,0 +1,108 @@
+RESOLUÇÃO UNESP Nº 84, DE 12 DE DEZEMBRO DE 2024.
+Estabelece a estrutura curricular do curso de Engenharia de Energia da Faculdade de Engenharia e Ciências do Câmpus de Rosana.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho nº 67/2024-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 07/11/2024, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho nº 184/2024-CEPE/SG, deliberado pelo CEPE em sessão de 03/12/2024, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O currículo pleno do Curso de Engenharia de Energia da Faculdade de Engenharia e Ciências do Câmpus de Rosana é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+A carga horária mínima a ser integralizada é de 273 créditos (4.095 horas).
+Artigo 2º -
+O aluno deve cumprir:
+I -
+233 créditos (3.495 horas) em Disciplinas Obrigatórias;
+II -
+5 créditos (75 horas) em Disciplinas Optativas;
+III -
+11 créditos (165 horas) no Estágio Curricular Supervisionado;
+IV -
+5 créditos (75 horas) referentes ao Trabalho de Conclusão de Curso;
+V -
+2 créditos (30 horas) em Atividades de Complementares;
+VI -
+28 créditos (420 horas) em Atividades Curriculares de Extensão Universitária, sendo 17 créditos (255 horas) em projetos previstos no Projeto Político-pedagógico e 11 créditos (165 horas) inseridas nas disciplinas obrigatórias do curso.
+Artigo 3º -
+O elenco das disciplinas obrigatórias com os respectivos créditos consta do anexo da Resolução.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º -
+O prazo de integralização do Curso de Engenharia de Energia será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º -
+Esta Resolução entra em vigor na data de sua publicação, com efeitos para os ingressantes de 2025.
+(Processo nº 148/2012-Vol.5-FEC)
+ANEXO À RESOLUÇÃO UNESP Nº 84/2024
+I - DISCIPLINAS OBRIGATÓRIAS - CRÉDITOS
+Administração - 4
+Análise de Redes de Energia Elétrica - 4
+Armazenamento de Energia - 2
+Atividades Complementares - 2
+Automação, instrumentação e Controle de Processos - 4
+Avaliação de Impactos Ambientais - 4
+Cálculo Diferencial Integral 1 - 4
+Cálculo Diferencial Integral 2 - 4
+Cálculo Diferencial Integral 3 - 6
+Cálculo Numérico - 4
+Centrais Hidrelétricas e Termelétricas - 4
+Ciência dos Materiais - 4
+Ciências de Dados Aplicada - 2
+Ciências do Ambiente - 4
+Circuitos Elétricos - 4
+Climatização - 4
+Desenho Técnico - 4
+Eletrônica - 4
+Empreendedorismo - 4
+Energia Eólica - 4
+Energia Nuclear - 4
+Energia Solar - 4
+Engenharia de Segurança e Ergonomia - 2
+Engenharia Econômica - 2
+Estatística e Probabilidade - 4
+Fenômenos de Transporte - 4
+Física 1 - 4
+Física 2 - 4
+Física 3 - 4
+Fundamentos da Matemática - 4
+Geoinformação - 4
+Geometria Analítica e Álgebra Linear - 6
+Gerência de Projetos - 4
+Gestão Ambiental - 3
+Gestão de Energia e Eficiência Energética - 4
+Instalações Elétricas - 4
+Introdução à Ciência da Computação 1 - 4
+Introdução à Ciência da Computação 2 - 4
+Introdução a Engenharia de Energia - 2
+Introdução a Sistemas de Energia Elétrica - 4
+Laboratório de Biocombustíveis - 6
+Laboratório de Física 1 - 2
+Laboratório de Física 2 - 2
+Laboratório de Física 3 - 2
+Laboratório de Química Geral - 2
+Legislação Aplicada a Energia - 2
+Máquinas de Fluxo - 4
+Máquinas Elétricas 1 - 4
+Máquinas Elétricas 2 - 4
+Máquinas Térmicas - 6
+Mecânica dos Fluidos - 4
+Mecânica dos Sólidos - 4
+Metodologia Científica e Tecnológica - 2
+Operações Unitárias - 4
+Petróleo, Gás e Energias não-renováveis - 6
+Planejamento Energético - 4
+Projeto Integrador - 4
+Química Geral - 4
+Química Tecnológica - 4
+Redes Elétricas Inteligentes - 4
+Representação Gráfica Espacial - 4
+Termodinâmica - 4
+Transmissão e Distribuição de Energia Elétrica - 4
+II - ESTÁGIO SUPERVISIONADO - 11 CRÉDITOS
+III - TRABALHO DE CONCLUSÃO DE CURSO - CRÉDITOS
+Trabalho de Conclusão de Curso 1 - 1
+Trabalho de Conclusão de Curso 2 - 4
+Pub. DOE nº 244, de 17/12/2024, p. 127
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -1,0 +1,100 @@
+RESOLUÇÃO UNESP Nº 57, DE 27 DE JUNHO DE 2023.
+Altera a Resolução Unesp 12-2020, que estabelece a estrutura curricular do Curso de Química, modalidades Licenciatura em Química e Bacharelado em Química Ambiental, do Instituto de Biociências, Letras e Ciências Exatas de São José do Rio Preto.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 98-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 326-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Artigo 1º da Resolução Unesp 12-2020 passa a vigorar com a seguinte redação:
+"Artigo 1º - O Currículo do Curso de Química, modalidade Licenciatura em Química, do Instituto de Biociências, Letras e Ciências Exatas do Câmpus de São José do Rio Preto, é integrado por disciplinas obrigatórias, estágio curricular supervisionado, atividades teórico-práticas de aprofundamento e atividades curriculares de extensão universitária.
+Parágrafo único - O número mínimo de créditos a ser integralizado no curso a que se refere o "caput" deste artigo é de 214 (3.210 horas), assim distribuídos:
+I - 172 créditos (2.580 horas) de disciplinas obrigatórias;
+II - 28 créditos (420 horas) em estágio curricular supervisionado;
+III - 14 créditos (210 horas) de atividades teórico-práticas de aprofundamento
+IV - 22 créditos (330 horas) em atividades curriculares de extensão universitária, sendo 12 créditos (180 horas) em disciplinas obrigatórias e 10 créditos (150 horas) em atividades teórico-práticas de aprofundamento."
+Artigo 2º -
+O Artigo 2º da Resolução Unesp 12-2020 passa a vigorar com a seguinte redação:
+"Artigo 2º - O Currículo do Curso de Química, modalidade Bacharelado em Química Ambiental, do Instituto de Biociências, Letras e Ciências Exatas do Câmpus de São José do Rio Preto, é integrado por disciplinas obrigatórias, estágio curricular supervisionado, atividades complementares e atividades curriculares de extensão universitária.
+Parágrafo único - O número mínimo de créditos a ser integralizado no curso a que se refere o "caput" deste artigo é de 220 (3.300 horas), assim distribuídos:
+I - 190 créditos (2.850 horas) de disciplinas obrigatórias;
+II - 16 créditos (240 horas) em estágio curricular supervisionado;
+III - 14 créditos (210 horas) de atividades complementares;
+IV - 22 créditos (330 horas) em atividades curriculares de extensão universitária, sendo 12 créditos (180 horas) em disciplinas obrigatórias e 10 créditos (150 horas) em atividades complementares."
+Artigo 3º -
+O elenco de componentes curriculares e respectivos créditos constam do anexo a esta Resolução, revogado o anexo da Resolução Unesp 12-2020.
+Artigo 4º -
+O Artigo 5º da Resolução Unesp 12-2020 passa a vigorar com a seguinte redação:
+"Artigo 5º - O prazo de integralização do curso é de, no mínimo, 4 e, no máximo, 6 anos."
+Artigo 5º -
+Esta Resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos alunos ingressantes a partir de 2023.
+(Proc. 2021-2001-Vol.9-IBILCE)
+ANEXO A RESOLUÇÃO UNESP 57-2023
+I - Disciplinas Obrigatórias do núcleo comum - Créditos
+Bioquímica Experimental 4
+Bioquímica I 4
+Bioquímica II 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Física I 4
+Física II 4
+Físico-Química Experimental 4
+Físico-Química I 4
+Físico-Química II 4
+Físico-Química III 4
+Geometria Analítica e Vetores 4
+História e Filosofia da Química 2
+Química Analítica Qualitativa 4
+Química Analítica Qualitativa Experimental 4
+Química Analítica Quantitativa 4
+Química Analítica Quantitativa Experimental 4
+Química e Sociedade: Ciências e Meio Ambiente 12
+Química Geral Experimental 4
+Química Geral I 4
+Química Geral II 4
+Química Inorgânica Experimental 4
+Química Inorgânica I 4
+Química Inorgânica II 4
+Química Inorgânica III 4
+Química Instrumental I 4
+Química Instrumental II 4
+Química Orgânica Experimental 4
+Química Orgânica I 4
+Química Orgânica II 4
+Química Orgânica III 4
+Segurança Química 4
+Tratamento Estatístico de Dados 4
+II - Modalidade Licenciatura em Química
+Disciplinas Obrigatórias Específicas - Créditos
+Didática 4
+Fundamentos Históricos, Sociológicos e Filosóficos da Educação 4
+Instrumentação para o Ensino de Química e Ciências 4
+Libras e Educação Inclusiva 4
+Metodologia do Ensino de Química 2
+Organização da Educação Brasileira: Perspectiva Histórica 4
+Política Educacional Brasileira 4
+Prática de Leitura e Produção de Texto 4
+Psicologia da Educação 4
+Estágio Curricular Supervisionado - Créditos
+Estágio Curricular Supervisionado em Ciências 12
+Estágio Curricular Supervisionado em Química 16
+III - Modalidade Bacharelado em Química Ambiental
+Disciplinas Obrigatórias Específicas - Créditos
+Biologia Celular 4
+Cálculo Diferencial e Integral III 4
+Ciência dos Materiais 4
+Ecologia Geral 4
+Física Experimental 4
+Linguagem Computacional 4
+Microbiologia 4
+Mineralogia 4
+Química Ambiental I 4
+Química Ambiental II 4
+Química Ambiental III 4
+Química Ambiental IV 4
+Toxicologia Ambiental 4
+Estágio Curricular Supervisionado – Créditos
+Estágio Curricular Supervisionado 16
+Pub. DOE nº 22, de 29/06/2023, p. 51
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

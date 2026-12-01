@@ -1,0 +1,110 @@
+RESOLUÇÃO UNESP Nº 134, DE 17 DE NOVEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia de Bioprocessos e Biotecnologia da Faculdade de Ciências Agronômicas do Câmpus de Botucatu.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 166-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 56-2022-CEPE/SG
+ad referendum
+e do Despacho 60-2023-CEPE/SG, deliberado pelo CEPE, em sessão de 14-2-2023, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O currículo pleno do Curso de Engenharia de Bioprocessos e Biotecnologia da Faculdade de Ciências Agronômicas do Campus de Botucatu é integrado por Disciplinas Obrigatórias, Estágio Curricular Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária (ACEU).
+Parágrafo único
+- O número mínimo de créditos a ser integralizado é de 265 créditos (3.975 horas).
+Artigo 2º
+- O aluno deve cumprir:
+I -
+240 créditos (3.600 horas) em Disciplinas Obrigatórias;
+II -
+12 créditos (180 horas) referentes ao Estágio Curricular Supervisionado;
+III -
+2 créditos (30 horas) referentes ao Trabalho de Conclusão de Curso;
+IV -
+2 créditos (30 horas) em Atividades Complementares;
+V -
+27 créditos (405 horas) em Atividades Curriculares de Extensão Universitária (ACEU), sendo 18 créditos (270 horas) em Disciplinas Obrigatórias e 9 créditos (135 horas) em programas.
+Artigo 3º
+- A matrícula é feita por disciplinas ou conjunto de disciplinas do curso.
+Artigo 4º
+- O prazo de integralização do Curso de Engenharia de Bioprocessos e Biotecnologia é de, no mínimo, 5 anos e de, no máximo, 8 anos.
+Artigo 5º
+- Esta resolução entra em vigor na data de sua publicação, produzindo seus efeitos às turmas ingressantes a partir de 2023.
+(Proc. 710-2012-Vol.7-FCA)
+ANEXO À RESOLUÇÃO UNESP 134-2023
+Disciplinas Obrigatórias
+Créditos
+Cálculo Diferencial e Integral I 4
+Física I 3
+Geometria Analítica e Álgebra Linear 6
+Introdução à Engenharia de Bioprocessos e Biotecnologia 2
+Laboratório Integrado I 4
+Química Geral 3
+Ciências Humanas e Sociais 2
+Biologia Celular 2
+Biossegurança 2
+Cálculo Diferencial e Integral II 4
+Desenho Técnico 2
+Estatística 4
+Física II 3
+Genética Molecular 3
+Laboratório Integrado II 4
+Química Orgânica 3
+Bioquímica I 4
+Cálculo Diferencial e Integral III 4
+Física III 3
+Físico-Química 3
+Formação Extensionista 4
+Laboratório Integrado III 4
+Microbiologia 3
+Morfologia Animal e Humana 4
+Bioquímica II 4
+Cálculo Diferencial e Integral IV 4
+Economia 2
+Fisiologia Animal e Humana 4
+Imunologia Aplicada a Biotecnologia 4
+Morfologia Vegetal 4
+Química Analítica Quantitativa 3
+Termodinâmica Aplicada 4
+Cálculo Numérico 4
+Cultura de Células e Tecidos Animais 2
+Fenômenos de Transporte I 4
+Fenômenos de Transporte II 2
+Fisiologia Vegetal 4
+Genômica Funcional 4
+Laboratório de Engenharia de Bioprocessos e Biotecnologia I 4
+Laboratório de Engenharia de Bioprocessos e Biotecnologia II 2
+Operações Unitárias I 4
+Princípios e Aplicações de Biocatálise 3
+Administração de Empresas e Empreendedorismo 2
+Biorreatores: Projetos e Modelagem 4
+Biotecnologia Aplicada à Criação de Animais 4
+Circuitos e Energias Renováveis 4
+Ecologia e Biodiversidade 4
+Engenharia de Biomateriais 4
+Operações Unitárias II 2
+Instrumentação e Controle em Bioprocessos 4
+Biologia Molecular Aplicada ao Desenvolvimento de Produtos na Saúde 6
+Controle Biológico 2
+Farmacologia e Toxicologia 4
+Gestão Ambiental 2
+Gestão da Qualidade 2
+Metodologia Científica e Tecnológica 2
+Modelagem e Simulação em Bioprocessos 4
+Nanotecnologia 4
+Processos Fermentativos 4
+Bioética e Biodireito 2
+Biotecnologia e Bioprocessos Voltados à Produção de Alimentos 4
+Biotecnologia e Bioprocessos Voltados a Produção de Fármacos 4
+Manejo de Resíduos 4
+Projetos de Engenharia de Bioprocessos 4
+Cultura de Células e Tecidos Vegetais 2
+Divulgação Científica em Engenharia de Bioprocessos e Biotecnologia 4
+Gestão da Inovação 2
+Medicina Regenerativa e Tecnologias em Saúde 6
+Produção de Bioenergia 4
+Tecnologias de Conversão de Biomassa Vegetal 4
+Pub. DOE nº 120, de 24/11/2023, p. 56
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

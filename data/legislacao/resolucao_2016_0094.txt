@@ -1,0 +1,88 @@
+RESOLUÇÃO UNESP Nº 94, DE 01 DE DEZEMBRO DE 2016.
+Alterada pela Resolução  05/2021
+Dispõe sobre as competências e a composição do Comitê Superior de Tecnologia da Informação ‐ CSTI.
+O Reitor da Universidade Estadual Paulista “Júlio de Mesquita Filho
+”, tendo em vista o deliberado pelo Conselho Universitário em sessão de 03/11/2016 e, com fundamento no inciso IX do art. 24, do Regimento Geral, baixa a seguinte.
+Resolução:
+Artigo 1º -
+O Comitê Superior de Tecnologia da Informação – CSTI, criado pela Resolução Unesp nº 12, de 11/03/2011, e  estabelecido como órgão assessor do Reitor, de forma a melhor ordenar os assuntos relativos à Tecnologia de Informação da UNESP, define sua composição e competência, na conformidade dos artigos posteriores.
+Artigo 2º
+-­ Ao CSTI, de caráter consultivo, compete:
+I
+- estabelecer para a UNESP estruturas, políticas, programas, projetos e diretrizes na área de Tecnologia da Informação-­ TI;
+II
+- aprovar planos corporativos de alcance amplo, voltados aos aspectos acadêmicos, gerenciais e administrativos, com atividades e investimentos em TI no âmbito da Universidade;
+III
+- propor e acompanhar ações com o objetivo de estimular o desenvolvimento da Informática internamente à Universidade;
+IV
+- estabelecer normas de uso e de acesso aos recursos computacionais corporativos;
+V
+- apreciar pareceres técnicos para aquisição e licenciamento de “softwares” e de “hardwares” para os sistemas corporativos;
+VI
+- estabelecer normas de segurança e de conduta ética em TI;
+VII
+- aprovar padrões e especificações em projetos da área, mesmo quando financiados por terceiros;
+VIII
+- acompanhar os reflexos de suas decisões;
+IX
+‐ criar Fóruns Técnicos Consultivos e Grupos de Trabalho para apoio às suas atividades;
+X
+- propor programas de formação e de atualização continuada na área de TI;
+XI
+- propor dotação orçamentária para a área de TI;
+XII
+-  estabelecer um Plano Diretor para a área de TI;
+XIII
+- estabelecer seu Regimento Interno;
+XIV
+-  aprovar programas de TI do Plano de Desenvolvimento Institucional.
+Artigo 3º
+- O CSTI é composto por:
+I
+- assessor chefe da Assessoria de Informática da Reitoria;
+I
+- coordenador da Coordenadoria de Tecnologia da Informação;
+(Alterado pela Resolução 05/2021)
+II
+- membros titulares:
+a)
+5 (cinco) membros docentes com conhecimentos e interesses na área de informática;
+b)
+4 (quatro) membros escolhidos entre os servidores técnico-administrativos da área de TI;
+III
+- membros suplentes:
+a)
+um membro docente com conhecimento e interesse na área de Informática, substituto dos membros indicados no inciso II, alínea “a”, em suas faltas e impedimentos;
+b)
+um membro escolhido entre os servidores técnico-administrativos da área de TI, substituto dos membros indicados no inciso II, alínea “b”, em suas faltas e impedimentos.
+Parágrafo único -  Os Responsáveis pelo GTDSI e pelo GTICC, caso não sejam membros indicados, poderão ser convidados do CSTI.
+(Incluída pela Resolução 05/2021)
+Artigo 4º
+- Os membros do CSTI serão designados da seguinte forma:
+I -
+os membros previstos nos incisos II e III  do Artigo 3º, serão designados pelo Reitor;
+II
+- o presidente do  CSTI  terá voto de qualidade e será designado  pelo Reitor dentre os membros titulares;
+III
+- o vice-presidente do CSTI, será designado pelo presidente, dentre os membros titulares, para substituí-lo em casos de faltas e impedimentos.
+Parágrafo único -
+os membros designados terão mandato de 2 (dois) anos, podendo ser reconduzidos, sendo mantidos sempre, no mínimo, 2 (dois)  docentes e 2 (dois) servidores técnico-administrativos da composição anterior.
+Artigo 5º
+- O CSTI terá reuniões ordinárias mensais.
+§ 1º -
+reuniões extraordinárias poderão ser convocadas pelo seu presidente ou quando for solicitado pela maioria absoluta de seus membros.
+§ 2º -
+As propostas de políticas e de programas deverão ser submetidas à discussão e aprovação pelos seus membros em votação aberta;
+§ 3º -
+A critério do presidente, ou por solicitação de seus membros, poderão participar das reuniões membros convidados e com direito a voz, mas não a voto.
+Artigo 6º
+- Caberá à Assessoria de Informática da Reitoria a responsabilidade pela implantação efetiva das determinações do CSTI.
+Artigo 6º
+- Caberá à Coordenadoria de Tecnologia de Informação a responsabilidade pela implantação efetiva das determinações do CSTI.
+(Alterado pela Resolução 05/2021)
+Artigo 7º -
+Esta Resolução entra em vigor a partir de 16 /01/2017, ficando revogadas as disposições em contrário, especialmente a Portaria Unesp nº 152/2013.
+Proc. 797-09-RUNESP
+Pub. DOE nº 225, de 02/12/2016, p. 54
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -1,0 +1,134 @@
+RESOLUÇÃO UNESP Nº 139, DE 22 DE NOVEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia de Materiais, da Faculdade de Engenharia e Ciências do Câmpus de Guaratinguetá.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 22-2023-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 26-1-2023, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 24-2023-CEPE/SG, deliberado pelo CEPE,
+ad referendum
+, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso Engenharia Materiais da Faculdade de Engenharia e Ciências do Câmpus de Guaratinguetá será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+O número mínimo de créditos a ser integralizado 250 créditos (3.750 horas).
+Artigo 2º -
+O elenco de Disciplinas Obrigatórias e respectivos créditos constam do anexo a esta Resolução.
+Artigo 3º -
+O aluno deverá cumprir:
+I -
+201 créditos (3.015 horas) em Disciplinas Obrigatórias;
+II -
+6 créditos (90 horas) em Disciplinas Optativas;
+III -
+12 créditos (180 horas) referentes ao Estágio Supervisionado;
+IV -
+4 créditos (60 horas) em Trabalho de Conclusão de Curso;
+V -
+2 créditos (30 horas) referentes às Atividades Complementares;
+VI -
+25 créditos (375 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º -
+O prazo de integralização do curso será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º -
+Esta Resolução entra em vigor na data de sua publicação, com efeitos para os alunos ingressantes de 2023.
+(Proc. 216-1998-Vol.9-FEG)
+ANEXO À RESOLUÇÃO UNESP 139-2023
+DISCIPLINAS OBRIGATÓRIAS / CRÉDITOS
+Álgebra Linear 4
+Algoritmos e Introdução à Programação 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico Computacional 2
+Ciências do Ambiente 2
+Cristalografia 3
+Desenho Técnico I 2
+Desenho Técnico II 2
+Direito e Cidadania 2
+Economia I 2
+Economia II 2
+Eletroquímica e Corrosão 4
+Empreendedorismo e Planejamento de Negócios 2
+Estática 4
+Estatística I 3
+Estatística II 3
+Estrutura dos Materiais 2
+Fenômenos de Transporte 4
+Física Experimental I 1
+Física Experimental II 1
+Física Experimental III 1
+Física I 4
+Física II 4
+Física III 4
+Física IV 2
+Geometria Analítica 4
+Higiene e Segurança do trabalho 2
+Introdução aos Materiais Cerâmicos 2
+Introdução aos Materiais Compósitos 2
+Introdução aos Materiais Metálicos 2
+Introdução aos Materiais Poliméricos 2
+Laboratório de Introdução aos Materiais Metálicos 1
+Laboratório de Introdução aos Materiais Poliméricos 1
+Laboratório de Microscopia e Caracterização de Estruturas 1
+Laboratório de Processamento de Materiais Cerâmicos 2
+Laboratório de Processamento de Materiais Compósitos 2
+Laboratório de Processamento de Materiais Metálicos 1
+Laboratório de Processamento de Materiais Poliméricos 1
+Laboratório de Processos de Conformação 1
+Laboratório de Propriedades Mecânicas dos Materiais 1
+Laboratório de Tecnologia da Soldagem 1
+Laboratório de Usinagem e Metrologia 1
+Matemática Avançada para Engenharia 4
+Materiais e Sociedade - Extensão I 4
+Materiais e Sociedade - Extensão II-A 4
+Materiais e Sociedade - Extensão II-B 3
+Materiais e Sociedade - Extensão III-A 4
+Materiais e Sociedade - Extensão III-B 3
+Materiais e Sociedade - Extensão IV-A 4
+Materiais e Sociedade - Extensão IV-B 3
+Materiais Naturais e Biomateriais 2
+Mecânica da Fratura 2
+Metodologia Científica e Tecnológica 2
+Microscopia e Caracterização de Estruturas 2
+Nanociência e Nanotecnologia 2
+Pesquisa e Desenvolvimento em Caracterização dos Materiais I 2
+Pesquisa e Desenvolvimento em Caracterização dos Materiais II 2
+Pesquisa e Desenvolvimento em Ciência dos Materiais I 2
+Pesquisa e Desenvolvimento em Ciência dos Materiais II 2
+Pesquisa e Desenvolvimento em Processamento dos Materiais I 2
+Pesquisa e Desenvolvimento em Processamento dos Materiais II 2
+Planejamento de Experimentos 3
+Planejamento e Controle da Produção I 2
+Processamento de Materiais Cerâmicos 2
+Processamento de Materiais Compósitos 2
+Processamento de Materiais Metálicos 2
+Processamento de Materiais Poliméricos 2
+Processos de Conformação 2
+Propriedades Funcionais 2
+Propriedades Mecânicas dos Materiais 2
+Química Analítica Clássica 4
+Química Analítica Instrumental 3
+Química Fundamental 4
+Química Fundamental Experimental 1
+Química Inorgânica 3
+Química Orgânica 2
+Reciclagem dos Materiais 2
+Recursos Minerais Aplicados a Materiais 4
+Reologia dos Materiais 2
+Resistência dos Materiais 4
+Seleção de Materiais 2
+Seminários de Engenharia de Materiais 2
+Sistemas de Produção 2
+Tecnologia da Soldagem 2
+Termodinâmica e Diagramas de Equilíbrio 4
+Termodinâmica e Difusão 4
+Tópicos Avançados em Programação 2
+Usinagem e Metrologia 2
+Pub. DOE nº 122, de 28/11/2023, p. 80
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

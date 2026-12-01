@@ -1,0 +1,107 @@
+RESOLUÇÃO UNESP Nº 37, DE 15 DE MARÇO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia Civil, da Faculdade de Engenharia e Ciências do Campus de Guaratinguetá.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO” - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 90-2022 - CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 3-11-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 316-2022 - CEPE/SG, deliberado pelo CEPE, em sessão de 8-11-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso de Engenharia Civil, da Faculdade de Engenharia e Ciências do Câmpus de Guaratinguetá, é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Trabalho de Graduação, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Artigo 2º
+-
+O
+número mínimo de créditos a ser integralizado no curso será de 270 (4.050 horas), a ser cumprido da seguinte forma:
+I
+- 216 créditos (3.240 horas) em Disciplinas Obrigatórias, conforme Anexo da Resolução;
+II
+- 10 créditos (150 horas) em Disciplinas Optativas;
+III
+- 12 créditos (180 horas) em Estágio Supervisionado;
+IV
+- 4 créditos (60 horas) em Trabalho de Graduação;
+V
+- 1 crédito (15 horas) em Atividades Complementares;
+VI
+- 27 créditos (405 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 3º
+- A matrícula será feita por disciplina ou conjunto de disciplinas, respeitados os pré e co-requisitos estabelecidos para o curso.
+Artigo 4º
+- O prazo de integralização do curso de Engenharia Civil será de, no mínimo, 5 anos e, no máximo, de 8 anos.
+Artigo 5º
+- Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos às turmas ingressantes a partir de 2023.
+(Proc. 3-1977-FEG)
+ANEXO À RESOLUÇÃO UNESP 37-2023
+Disciplinas Obrigatórias / Créditos
+Álgebra Linear-4
+Algoritmos e Introdução à Programação-4
+Análise Estrutural I-4
+Análise Estrutural II-4
+Arquitetura-4
+Cálculo Diferencial e Integral I-4
+Cálculo Diferencial e Integral II-4
+Cálculo Diferencial e Integral III-4
+Cálculo Diferencial e Integral IV-4
+Cálculo Numérico Computacional-2
+Ciências do Ambiente-2
+Desenho de Edificações I-2
+Desenho de Edificações II-2
+Desenho Técnico I-2
+Desenho Técnico II-2
+Direito e Cidadania-2
+Drenagem e Manejo de Águas Pluviais-2
+Economia I-2
+Eletrotécnica e Instalações Elétricas-3
+Empreendedorismo-2
+Estatística I-2
+Estatística II-2
+Estruturas de Concreto Armado I-4
+Estruturas de Concreto Armado II-4
+Estruturas de Concreto Armado III-3
+Estruturas de Concreto Protendido e Pontes-4
+Estruturas de Madeira-2
+Estruturas Metálicas-2
+Estruturas Prediais Integradas-3
+Fenômenos de Transporte-4
+Física Experimental I-1
+Física Experimental II-1
+Física Experimental III-1
+Física I-4
+Física II-4
+Física III-4
+Fundações-3
+Geologia de Engenharia-4
+Geometria Analítica-4
+Geoprocessamento-2
+Gerenciamento na Construção Civil I-2
+Gerenciamento na Construção Civil II-3
+Hidráulica Geral-4
+Hidrologia-4
+Instalações Hidráulicas, Sanitárias e de Gás-4
+Introdução à Engenharia Civil-2
+Materiais de Construção Civil I-4
+Materiais de Construção Civil II-4
+Mecânica dos Solos I-4
+Mecânica dos Solos II-4
+Metodologia Científica-2
+Obras de Terra-3
+Psicologia Organizacional e do Trabalho-2
+Química Fundamental-4
+Química Fundamental Experimental-1
+Química Tecnológica para Engenharia Civil-4
+Resistência dos Materiais e Estática das Construções I-4
+Resistência dos Materiais e Estática das Construções II-4
+Saneamento Básico I-4
+Saneamento Básico II-2
+Sistemas Prediais Integrados-3
+Tecnologia da Construção Civil I-4
+Tecnologia da Construção Civil II-4
+Tópicos Avançados em Programação-2
+Topografia-4
+Transportes I-4
+Transportes II-4
+Transportes III-6
+Urbanismo-3
+Pub. DOE nº 59, de 23/03/2023, p. 52
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

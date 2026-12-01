@@ -1,0 +1,104 @@
+RESOLUÇÃO UNESP Nº 115, DE 26 DE OUTUBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia Aeronáutica da Faculdade de Engenharia do Câmpus de São João da Boa Vista.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 68-2022 – CCG/SG, tendo em vista o deliberado pela CCG na sessão de 6-10-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto, nos termos do Despacho 289-2022 - CEPE/SG, tendo em vista o deliberado pelo CEPE na sessão de 8-11-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO:
+Artigo 1º
+- O Currículo pleno do Curso de Engenharia Aeronáutica, da Faculdade de Engenharia do Câmpus de São João da Boa Vista, será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso, Estágio Supervisionado Obrigatório, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Artigo 2º–
+O número mínimo de créditos a ser integralizado no curso a que se refere
+o caput
+do artigo, será de 280 créditos (4.200 horas), da seguinte forma:
+I -
+224 créditos (3. 360 horas) em Disciplinas Obrigatórias, conforme anexo a esta resolução;
+II -
+9 créditos (135 horas) em Disciplinas Optativas;
+III -
+11 créditos (165 horas) em Estágio Curricular;
+IV
+- 4 créditos (60 horas) no Trabalho de Conclusão de Curso;
+V -
+4 créditos (60 horas) em Atividades Complementares;
+VI -
+28 créditos (420 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 3º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas, respeitado o sistema de pré-requisitos estabelecido para o curso.
+Artigo 4º
+– O Curso de Engenharia Aeronáutica será ministrado no prazo mínimo de 5 e máximo de 8 anos.
+Artigo 5º
+– Esta Resolução entra em vigor na data de sua publicação, com efeitos aos ingressantes de 2023.
+(Proc. 313-2023-Vol. 5-FESJBV)
+ANEXO À RESOLUÇÃO UNESP 115-2023
+Disciplinas Obrigatórias/Créditos
+Administração 2
+Aerodinâmica 6
+Aerodinâmica Computacional 3
+Aerodinâmica de Escoamento Compressível 4
+Aerodinâmica Experimental 2
+Aeroelasticidade 4
+Álgebra Linear 4
+Aviônica, Sistemas de Navegação e Telecomunicações 5
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 3
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico 3
+Ciências do Ambiente 2
+Ciências Jurídicas e Sociais 2
+Circuitos Digitais e Microcontroladores 4
+Desempenho de Aeronaves 4
+Desenho Mecânico 3
+Desenho Técnico 3
+Dinâmica de Voo 3
+Dinâmica Estrutural 4
+Economia 2
+Elementos de Máquina 3
+Eletricidade 4
+Eletrônica 4
+Eletrotécnica de Aeronaves 4
+Empreendorismo e Inovação 2
+Engenharia de Segurança 2
+Ensaios de Materiais 2
+Estática 4
+Estatística e Probabilidade 4
+Estruturas Aeronáuticas I 3
+Estruturas Aeronáuticas II 4
+Física I 4
+Física II 4
+Física III 4
+Funções de Variáveis Complexas 2
+Fundamentos de Ciências dos Materiais 2
+Fundamentos de Engenharia Aeronáutica 3
+Geometria Analítica 4
+Homologação de Aeronaves 2
+Introdução à Engenharia Aeronáutica 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Laboratório de Química Geral 2
+Manutenção de Aeronaves 5
+Matemática Aplicada à Engenharia 4
+Matemática Aplicada à Engenharia Aeronáutica 3
+Materiais de Construção Aeronáuticos 3
+Mecânica de Voo 3
+Mecânica dos Fluidos 4
+Mecânica dos Sólidos I 4
+Mecânica dos Sólidos II 3
+Metrologia 2
+Processos de Fabricação 3
+Programação para Engenharia 3
+Projetos de Aeronaves 6
+Projeto de Estruturas Aeronáuticas 4
+Propulsão 3
+Química Geral 4
+Sistemas de Acionamento 2
+Sistemas de Controle de Aeronaves I 4
+Sistemas de Controle de Aeronaves II 4
+Sistemas Dinâmicos 4
+Termodinâmica 3
+Transferência de Calor e Massa 4
+Vibrações Mecânicas 3
+Pub. DOE nº 109, de 07/11/2023, p. 154
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

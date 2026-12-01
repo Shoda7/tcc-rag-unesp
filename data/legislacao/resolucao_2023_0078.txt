@@ -1,0 +1,113 @@
+RESOLUÇÃO UNESP Nº 78, DE 04 DE AGOSTO DE 2023.
+Estabelece a estrutura curricular do curso de Engenharia Mecânica da Faculdade de Engenharia do Câmpus de Ilha Solteira.
+A VICE-REITORA NO EXERCICIO DA REITORIA DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 157-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 47-2022-CEPE/SG, deliberado pelo CEPE,
+ad referendum
+, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O currículo pleno do Curso de Engenharia Mecânica da Faculdade de Engenharia do Câmpus de Ilha Solteira é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+A carga horária mínima a ser integralizada é de 275 créditos/4125 horas.
+Artigo 2º -
+O aluno deve cumprir:
+I -
+220 créditos/3300 horas em Disciplinas Obrigatórias;
+II -
+8 créditos/120 horas em Disciplinas Optativas;
+III -
+11 créditos/165 horas no Estágio Curricular Supervisionado;
+IV -
+4 créditos/60 horas referentes ao Trabalho de Conclusão de Curso;
+V -
+4 créditos/60 horas em Atividades de Complementares;
+VI -
+28 créditos/420 horas em Atividades Curriculares de Extensão Universitária.
+Artigo 3º -
+O elenco das disciplinas obrigatórias com os respectivos créditos consta do anexo da Resolução.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º -
+O prazo de integralização do Curso de Engenharia Mecânica será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º -
+Esta Resolução entra em vigor na data de sua publicação, com efeitos para os ingressantes de 2023.
+(Proc. 2255-2003-Vol.6-FEIS)
+ANEXO À RESOLUÇÃO UNESP 78-2023
+I - DISCIPLINAS OBRIGATÓRIAS – CRÉDITOS
+Álgebra Linear 4
+Algoritmos e Lógica de Programação 4
+Automação 2
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico 4
+Ciências Jurídicas e Sociais 2
+Comportamento Mecânico dos Materiais 2
+Conformação Plástica dos Metais 4
+Controle de Sistemas Mecânicos 4
+Desenho Mecânico Assistido Por Computador 4
+Desenho Técnico 2
+Dinâmica 4
+Dinâmica dos Fluidos Computacional 2
+Economia e Administração 4
+Elementos de Máquinas 4
+Eletrônica 4
+Eletrotécnica 4
+Engenharia de Qualidade 2
+Estática 4
+Estatística e Probabilidade 4
+Física I 4
+Física II 4
+Física III 4
+Fundamentos de Engenharia de Segurança 2
+Fundamentos de Instrumentação 2
+Fundição 4
+Geometria Analítica 4
+Gestão de Manutenção 2
+Introdução a Ciência dos Materiais 4
+Introdução à Engenharia Ambiental 2
+Introdução à Engenharia Mecânica 2
+Laboratório de Ciências Térmicas 2
+Laboratório de Dinâmica de Estruturas e Rotores 2
+Laboratório de Ensaios Mecânicos 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Laboratório de Máquinas e Ferramentas Tecnológicas 2
+Laboratório de Mecânica dos Fluidos 1
+Laboratório de Mecânica dos Sólidos 2
+Laboratório de Metalografia e Tratamentos Térmicos 2
+Laboratório de Transferência de Calor e Massa 2
+Laboratório de Turbomáquinas Hidráulicas 1
+Matemática Aplicada 4
+Materiais de Construção Mecânica 4
+Mecânica Computacional em Sólidos 2
+Mecânica dos Fluidos I 4
+Mecânica dos Fluidos II 4
+Mecânica dos Sólidos I 4
+Mecânica dos Sólidos II 4
+Motores de Combustão Interna 2
+Planejamento e Controle da Produção 2
+Projeto Integrado de Produtos 2
+Química Geral 4
+Refrigeração e Ar Condicionado 4
+Seleção e Especificação dos Materiais 2
+Sistemas Dinâmicos 4
+Sistemas Produtivos 2
+Soldagem 4
+Tecnologia Mecânica 4
+Termodinâmica I 4
+Termodinâmica II 4
+Transferência de Calor e Massa I 4
+Transferência de Calor e Massa II 4
+Trocadores de Calor Industrial 2
+Turbomáquinas Hidráulicas 2
+Usinagem dos Materiais 4
+Vibrações Mecânicas 4
+Pub. DOE nº 53, de 11/08/2023, p. 41
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

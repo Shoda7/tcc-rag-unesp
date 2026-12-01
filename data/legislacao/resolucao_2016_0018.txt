@@ -1,0 +1,34 @@
+RESOLUÇÃO UNESP Nº 18, DE 16 DE MARÇO DE 2016.
+Dispõe sobre normas para a utilização do sistema institucional EVoto.
+O Reitor da Universidade Estadual Paulista “Júlio de Mesquita Filho”, no uso de suas atribuições legais, expede a seguinte RESOLUÇÃO:
+Artigo 1º - As eleições no âmbito da
+Unesp
+, utilizando o sistema institucional EVoto, serão realizadas conforme as normas definidas a seguir.
+§ 1º - A utilização do sistema EVoto, no âmbito das eleições internas, ficará a critério das Unidades Universitárias e, no âmbito de eleições gerais para toda a
+Unesp
+, da Reitoria.
+§ 2° - Os candidatos participantes de processos eleitorais com o uso do sistema institucional EVoto, ao realizarem suas candidaturas, concordam automaticamente com todos os procedimentos que envolvem a eleição eletrônica.
+Artigo 2° - Para garantir a segurança das eleições realizadas por meio do sistema institucional EVoto, a Assessoria de Informática deverá utilizar as mesmas tecnologia e política de segurança de Sistemas e Bancos de Dados aplicadas a todos os sistemas institucionais da
+Unesp
+.
+§ 1° - O sistema institucional EVoto emitirá um comprovante de votação com a identificação do pleito, do eleitor, da data e da hora em que o voto for computado.
+§ 2° - Para garantir a realização de eleições secretas, não será possível a identificação dos candidatos votados a partir dos comprovantes de votação emitidos pelo sistema EVoto.
+Artigo 3° - Para cada eleição via sistema EVoto, deverá ser emitida uma Portaria estabelecendo seu calendário e suas normas e designando sua Comissão Eleitoral.
+§ 1° - Caberá à Comissão Eleitoral a criação da eleição no sistema, a inclusão dos candidatos, a realização de testes para a homologação do sistema, a administração da votação e a divulgação dos resultados da eleição.
+§ 2° - Durante o processo de homologação, a Assessoria de Informática deverá garantir que não haverá alteração na versão a ser homologada e que o acesso ao sistema será possível apenas à Comissão Eleitoral.
+§ 3º - Após o processo de homologação, a Comissão Eleitoral deverá emitir um documento confirmando que o cadastro dos candidatos e eleitores está correto e que o sistema está apto a ser utilizado na eleição. Caberá à Assessoria de Informática garantir a integridade do sistema homologado durante todo o período de votação.
+§ 4° - Durante o período de votação a Comissão Eleitoral não terá acesso aos resultados parciais da eleição, ficando à sua disposição apenas a relação dos eleitores que votaram.
+§ 5° - O eleitor poderá utilizar o sistema EVoto a partir de qualquer equipamento com acesso à Internet.
+§ 6º - A Portaria deve estabelecer a validade ou não do voto em branco.
+Artigo 4° - O voto nulo será sempre considerado inválido e não será somado aos votos em branco, mesmo quando o voto em branco for considerado inválido.
+Artigo 5° - As eleições via sistema institucional EVoto serão iniciadas e encerradas nas datas e horários determinados pela Portaria que normatiza a eleição.
+§ 1° - Cada eleitor deverá votar apenas uma vez em cada item da eleição, não havendo possibilidade de modificação do voto após sua confirmação.
+§ 2° - O eleitor deverá estar ciente das instruções de como utilizar o sistema EVoto. Em caso de dúvida, o eleitor deverá recorrer à Comissão Eleitoral para obter as instruções necessárias antes de começar a utilizar o sistema.
+Artigo 6° - A solicitação de recurso sobre os resultados da eleição deverá ser encaminhada à Comissão Eleitoral no prazo máximo de 3 (três) dias após a divulgação do resultado da eleição.
+Parágrafo único - A Comissão Eleitoral terá o prazo máximo de 7 (sete) dias para analisar as solicitações de recurso e emitir o documento de resposta.
+Artigo 7º - Após a homologação dos resultados finais da eleição, estarão disponíveis no Banco de Dados apenas os seus resultados, ficando a Assessoria de Informática responsável pela remoção de todos os demais registros referentes à eleição.
+Artigo 8º - Esta Resolução entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
+(Proc. 1321-2010-RUNESP)
+Pub. DOE nº 50, de 17/03/2016, p. 328
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

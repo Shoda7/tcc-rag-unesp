@@ -1,0 +1,90 @@
+RESOLUÇÃO UNESP Nº 86, DE 25 DE AGOSTO DE 2023.
+Regulamenta e baixa parâmetros para a efetivação da política afirmativa para pessoas pretas, pardas e indígenas, em concursos públicos e processos seletivos de contratação de servidores técnico-administrativos na UNESP.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe são conferidas pelo inciso IX do artigo 24 do Regimento Geral da Unesp, tendo em vista o Artigo 18, inciso XXIII do Estatuto da Unesp, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+Fica estabelecida, por meio da presente Resolução, a política afirmativa voltada a pessoas pretas, pardas e indígenas (PPI), aplicável aos concursos públicos para a contratação no emprego público permanente ou temporário de servidores técnico-administrativos por meio do sistema de aplicação da pontuação diferenciada para as pessoas candidatas que assim se autodeclararem e confirmarem o interesse na pontuação diferenciada no ato da inscrição.
+Parágrafo único -
+As ações afirmativas tratadas nesta Resolução serão aplicadas até o momento que seja alcançada a meta de elevar a porcentagem de pessoas pretas, pardas e indígenas no quadro de pessoal da Universidade Estadual Paulista "Júlio de Mesquita Filho", em cada emprego público, de modo a atingir parâmetros análogos aos da participação destes grupos na população total do Estado de São Paulo, de acordo com os dados constantes da Pesquisa Nacional por Amostra de Domicílios - PNAD, do Instituto Brasileiro de Geografia e Estatística - IBGE.
+Artigo 2º -
+Para que faça jus à pontuação diferenciada, a pessoa candidata autodeclarada preta ou parda será submetida a uma banca de heteroidentificação que utilizará, exclusivamente, o critério fenotípico, definido como o conjunto de características visíveis do indivíduo, predominantemente a cor da pele, a textura do cabelo e o formato do rosto, as quais, combinadas ou não, permitam confirmar a veracidade da autodeclaração.
+§ 1º -
+A autodeclaração da pessoa preta ou parda candidata do concurso será sujeita a confirmação por meio de banca de heteroidentificação, conforme composição e ritos específicos.
+§ 2º -
+Na hipótese da não confirmação da autodeclaração de pertença racial, a pessoa candidata não terá a pontuação diferenciada aplicada à nota final da primeira etapa, bem como das etapas subsequentes.
+§ 3º -
+A pessoa cuja autodeclaração for confirmada pela banca de heteroidentificação e houver sido contratada, e, posteriormente, existir alegação ou denúncia de má-fé ou prática de falsidade ideológica perante a banca, ficará sujeita à anulação da sua contratação no emprego público, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sem prejuízo de outras sanções cabíveis.
+Artigo 3º -
+Para confirmação da autodeclaração da pessoa candidata indígena, será exigido o Registro Administrativo de Nascimento do Índio - Rani próprio ou, na ausência deste, o Registro Administrativo de Nascimento de Índio - Rani de um de seus genitores.
+§ 1º -
+Situações excepcionais poderão ser avaliadas por uma banca de verificação documental, que poderá admitir a confirmação da autodeclaração da pessoa candidata como indígena por meio de, cumulativamente, memorial e declaração de pertencimento étnico subscrita por caciques, tuxauas, lideranças indígenas de comunidades, associações ou organizações representativas dos povos indígenas das respectivas regiões, sob as penas da Lei.
+§ 2º -
+Na hipótese da não confirmação da autodeclaração de pertença étnica indígena, a pessoa candidata não terá a pontuação diferenciada aplicada à nota final da primeira etapa, bem como das etapas subsequentes.
+§ 3º -
+A pessoa cuja autodeclaração de pertença étnica indígena for confirmada e houver sido contratada, e, posteriormente, existir alegação ou denúncia de falsidade ideológica ou documental, ficará sujeita à anulação da sua contratação no emprego público, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla defesa, sem prejuízo de outras sanções cabíveis.
+Artigo 4º -
+Para efeito da ação afirmativa, aplicar-se-á pontuação diferenciada às pessoas candidatas pretas, pardas e indígenas, nos termos especificados:
+I -
+a fórmula de cálculo da pontuação diferenciada a ser atribuída às pessoas candidatas autodeclaradas pretas, pardas e indígenas no concurso público é:
+PD = (MCA - MCPPI) / MCPPI
+Onde:
+• PD é a pontuação diferenciada a ser acrescida às notas, em todas as provas escritas (provas objetivas, dissertativas e redação), às pessoas candidatas pretas, pardas ou indígenas que optaram em receber a pontuação diferenciada;
+• MCA é a pontuação média da concorrência ampla entre todas as pessoas candidatas que pontuaram, excluindo-se do cálculo as inabilitadas, ou seja, aquelas que não obtiveram nota igual ou superior a 50 ou zeraram em pelo menos um dos componentes da prova (Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação e Conhecimentos Específicos). Entende-se por "ampla concorrência" todas as pessoas candidatas que não se declararam pretas, pardas ou indígenas e aquelas que, tendo se declarado pretas, pardas ou indígenas, optaram por não receber a pontuação diferenciada;
+• MCPPI é a pontuação média da concorrência PPI entre todas as pessoas candidatas que pontuaram, excluindo-se do cálculo as inabilitadas, ou seja, aquelas que não obtiveram nota igual ou superior a 50 ou zeraram em pelo menos um dos componentes da prova (Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação e Conhecimentos Específicos). Entende-se por "concorrência PPI" todas as pessoas candidatas que se autodeclararam pretas, pardas ou indígenas e optaram pela pontuação diferenciada;
+II -
+a fórmula para aplicação da pontuação diferenciada nas notas finais das pessoas candidatas autodeclaradas pretas, pardas e indígenas que optaram pela pontuação diferenciada em todas as fases de provas escritas (provas objetivas, dissertativas e redação) do concurso público é:
+NFCPPI = (1 + PD) * NSCPPI
+Onde:
+• NFCPPI é a nota final na fase do concurso público, após a aplicação da pontuação diferenciada e que gerará a classificação da pessoa candidata na referida etapa do concurso público, limitada à nota máxima prevista em edital. Ao término da fase do concurso público, a nota final passa a ser considerada a nota simples do candidato;
+• NSCPPI é a nota simples da pessoa candidata beneficiária, sobre a qual será aplicada a pontuação diferenciada.
+Parágrafo único -
+A pontuação diferenciada não será aplicada quando, na fórmula de cálculo da pontuação diferenciada (PD), a MCPPI (pontuação média da concorrência PPI) for maior que a MCA (pontuação média da concorrência ampla).
+Artigo 5º -
+Os cálculos a que se referem o artigo 4º desta Resolução devem considerar duas casas decimais e frações maiores ou iguais a 0,5 devem ser arredondadas para o número inteiro subsequente.
+Artigo 6º -
+A eliminação das pessoas candidatas que não obtiveram o desempenho mínimo estipulado no edital do certame ocorrerá após a aplicação da pontuação diferenciada (PD) sobre a nota simples de todas as pessoas candidatas autodeclaradas preta, parda ou indígena no ato da inscrição que optaram pela pontuação diferenciada.
+Artigo 7º -
+À pessoa candidata preta, parda ou indígena, que seja pessoa com deficiência, é assegurado o direito de manifestar interesse em utilizar a pontuação diferenciada, cumulativamente à reserva de vagas prevista em edital para pessoas com deficiência.
+Artigo 8º -
+A pessoa candidata autodeclarada preta ou parda, no ato da inscrição no concurso público, deverá preencher e encaminhar uma autodeclaração assinada e digitalizada, para a Fundação VUNESP, via internet, por meio da "Área do candidato" disponibilizada no site da Fundação.
+§ 1º -
+O texto-modelo da autodeclaração tratada no caput deste artigo constará como anexo em cada edital.
+§ 2º -
+Para a confirmação da autodeclaração das pessoas candidatas pretas e pardas, será realizado uma banca de heteroidentificação, cujo rito está descrito no artigo 10.
+Artigo 9º -
+Para a confirmação da autodeclaração das pessoas candidatas indígenas, será verificado o Registro Administrativo de Nascimento do Índio - Rani do candidato.
+§ 1º -
+A pessoa candidata autodeclarada indígena, no ato da inscrição no concurso público, deverá encaminhar à Fundação VUNESP, via internet, por meio da "Área do candidato" disponibilizada no site da Fundação, o Registro Administrativo de Nascimento do Índio - Rani próprio ou, na ausência deste, o Registro Administrativo de Nascimento de Índio - Rani de um de seus genitores.
+§ 2º -
+Situações excepcionais poderão ser avaliadas por uma banca de verificação documental, que poderá admitir a confirmação da autodeclaração da pessoa candidata como indígena por meio de, cumulativamente, memorial e declaração de pertencimento étnico subscrita por caciques, tuxauas, lideranças indígenas de comunidades, associações ou organizações representativas dos povos indígenas das respectivas regiões, sob as penas da Lei.
+Artigo 10 -
+A banca a que se refere o § 2º do artigo 8º e o § 2º do artigo 9º desta Resolução será composta como se segue:
+I -
+a banca deverá ser composta por 3 membros, observando-se a diversidade étnico-racial e de gênero, e suplente;
+II -
+os membros da banca deverão atender a critérios de imparcialidade e de ausência de conflito de interesse com relação aos candidatos inscritos no concurso público;
+III -
+a indicação dos membros da banca, bem como a sua realização, será de responsabilidade da Fundação Vunesp;
+IV -
+a banca ocorrerá após a aplicação da prova objetiva, ou seja, da primeira fase do certame, para todas as pessoas candidatas que se autodeclaram preta, parda ou indígena no ato da inscrição, que optaram pela pontuação diferenciada e que, após a aplicação da pontuação diferenciada, foram habilitadas no certame;
+V -
+a banca de heteroidentificação será realizada na modalidade semi-presencial, ou seja, a pessoa candidata deverá comparecer ao câmpus no dia, horário e local determinado pela Vunesp, para participar de uma videoconferência com a banca;
+VI -
+a banca de heteroidentificação será gravada para análise de eventuais recursos interpostos pelas pessoas candidatas.
+Artigo 11 -
+A pessoa candidata preta, parda ou indígena cuja autodeclaração não for confirmada em procedimento de identificação étnico-racial pela banca ou pela verificação documental de que tratam os artigos 8º, 9º e 10, poderá interpor recurso, no prazo de 2 dias úteis subsequentes à publicação oficial do resultado.
+Parágrafo único -
+Para os casos das pessoas candidatas autodeclaradas pretas ou pardas, os recursos serão julgados por uma nova banca, composta por 3 membros distintos daqueles que compuseram a banca inicial e suplente.
+Artigo 12 -
+Será eliminada do concurso público a pessoa candidata que não comparecer ao procedimento de heteroidentificação na data, horário e local estabelecidos.
+Artigo 13 -
+Os cálculos efetuados referentes à pontuação diferenciada, relativos ao desempenho médio das pessoas candidatas, não serão refeitos ou alterados em virtude de eliminação de candidato.
+Artigo 14 -
+Esta Resolução entra em vigor na data da sua publicação revogando-se as disposições em contrário.
+(Proc. 238-1983-Vol.3-RUNESP)
+Pub. DOE nº 73, de 12/09/2023, p. 118
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

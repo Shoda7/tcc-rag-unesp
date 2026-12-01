@@ -1,0 +1,91 @@
+RESOLUÇÃO UNESP Nº 10, DE 01 DE FEVEREIRO DE 2016.
+Estabelece a estrutura curricular do Curso de Engenharia Aeronáutica do Câmpus de São João da Boa Vista.
+O Reitor da Universidade Estadual Paulista “Júlio de Mesquita Filho”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho nº 115/2015 – CCG/SG, tendo em vista o deliberado pela CCG na sessão de 28/04/2015, com fundamento no artigo 24A, inciso II, alínea b do Estatuto, nos termos do Despacho nº 375/2015 - CEPE/SG, tendo em vista o deliberado pelo CEPE na sessão de 27/10/2015, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos dos Despachos nºs 06/2012 e 60/2015 – CO/SG, tendo em vista o deliberado pelo Conselho Universitário nas sessões de 08/03/2012 e 07/05/2012, com fundamento no artigo 18, inciso XVII do Estatuto, baixa a seguinte Resolução:
+Art. 1º - O Currículo pleno do Curso de Engenharia Aeronáutica, do Câmpus de São João da Boa Vista, será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso e Estágio Supervisionado Obrigatório.
+Parágrafo único – O número mínimo de créditos a ser integralizado no curso a que se refere o caput do artigo, será de 270 créditos (4.050 horas).
+Art. 2º - O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Art. 3º - O aluno deverá cumprir:
+I - 242 créditos (3.630 horas) em disciplinas obrigatórias;
+II - 08 créditos (120 horas) em disciplinas optativas;
+III - 14 créditos (210 horas) em Estágio Curricular, de caráter obrigatório;
+IV - 06 créditos (90 horas) no Trabalho de Conclusão de Curso,  de caráter obrigatório.
+Art. 4º - A matrícula será feita por disciplinas ou conjunto de disciplinas, respeitado o sistema de pré-requisitos estabelecido para o curso.
+Art. 5º – O Curso de Engenharia Aeronáutica será ministrado no prazo mínimo de 5 (cinco) e máximo de 8 (oito) anos.
+Art. 6º. – Esta Resolução entra em vigor na data de sua publicação.
+(Proc. 1506/50/01/2012)
+ANEXO À RESOLUÇÃO UNESP 10-2016
+I – Disciplinas Obrigatórias/Créditos
+Administração – 4
+Aerodinâmica Computacional – 4
+Aerodinâmica de Escoamento Compressível – 4
+Aerodinâmica Experimental – 2
+Aerodinâmica I – 4
+Aerodinâmica II – 4
+Aeroelasticidade – 4
+Álgebra Linear - 4
+Aviônica e Sistemas de Navegação – 4
+Cálculo Diferencial e Integral I - 4
+Cálculo Diferencial e Integral II - 4
+Cálculo Diferencial e Integral III - 4
+Cálculo Diferencial e Integral IV - 4
+Cálculo Numérico – 4
+Ciência do Ambiente – 2
+Ciências Jurídicas e Sociais - 2
+Circuitos Digitais e Microprocessadores – 4
+Desempenho de Aeronaves – 4
+Desenho Mecânico – 4
+Desenho Técnico - 4
+Dinâmica de Voo I – 4
+Dinâmica de Voo II – 4
+Dinâmica Estrutural – 4
+Economia – 2
+Elementos de Máquina – 4
+Eletricidade – 4
+Eletrônica – 4
+Eletrotécnica de Aeronaves – 4
+Engenharia de Segurança – 2
+Estática – 4
+Estatística e Probabilidade – 4
+Estruturas Aeronáuticas I – 4
+Estruturas Aeronáuticas II – 4
+Física I - 4
+Física II - 4
+Física III - 4
+Fundamentos de Engenharia Aeronáutica – 4
+Geometria Analítica - 4
+Homologação de Aeronaves – 2
+Introdução à Ciência da Computação – 4
+Introdução à Engenharia Aeronáutica - 2
+Laboratório de Física I - 2
+Laboratório de Física II - 2
+Laboratório de Física III – 2
+Laboratório de Química Geral - 2
+Manutenção de Aeronaves – 6
+Matemática Aplicada a Engenharia – 4
+Matemática Aplicada à Engenharia Aeronáutica - 6
+Materiais de Construção Aeronáutica – 4
+Mecânica dos Fluídos – 4
+Mecânica dos Sólidos I – 4
+Mecânica dos Sólidos II – 4
+Metrologia – 4
+Processos de Fabricação Mecânica – 4
+Projetos de Aeronaves I – 4
+Projetos de Aeronaves II – 4
+Projetos de estruturas Aeronáuticas – 4
+Propulsão – 4
+Química Geral - 4
+Sistemas de Acionamento – 2
+Sistemas de Controle de Aeronaves I – 4
+Sistemas de Controle de Aeronaves II – 4
+Sistemas Dinâmicos – 4
+Telecomunicações – 2
+Transferência de Calor e Massa – 4
+Vibrações Mecânicas – 4
+II – Disciplinas Optativas/Créditos
+Optativa I – 4
+Optativa II – 4
+III – Estágio Curricular Obrigatório – 14 créditos
+IV – Trabalho de Conclusão de Curso – 6 créditos
+Pub. DOE nº 20, de 02/02/2016, p. 61
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

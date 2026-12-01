@@ -1,0 +1,20 @@
+RESOLUÇÃO UNESP Nº 05, DE 01 DE FEVEREIRO DE 2021.
+Altera dispositivos da Resolução Unesp 94, de 1-12-2016.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, com fundamento no inciso IX do artigo 24 do Regimento Geral e tendo em vista o deliberado pelo Conselho Universitário, em sessão de 17-12-2020, conforme Despacho 91-2020-CO/SG, baixa a seguinte RESOLUÇÃO:
+Artigo 1º - O artigo 3º da Resolução Unesp 94, de 1-12-2016 passa a ter a seguinte redação:
+“Artigo 3º - O CSTI é composto por:
+I - coordenador da Coordenadoria de Tecnologia da Informação;
+II - membros titulares:
+a) 5 membros docentes com conhecimentos e interesses na área de informática;
+b) 4 membros escolhidos entre os servidores técnico-administrativos da área de TI;
+III - membros suplentes:
+a) 1 membro docente com conhecimento e interesse na área de Informática, substituto dos membros indicados no inciso II, alínea “a”, em suas faltas e impedimentos;
+b) 1 membro escolhido entre os servidores técnico-administrativos da área de TI, substituto dos membros indicados no inciso II, alínea “b”, em suas faltas e impedimentos.
+Parágrafo único -  Os Responsáveis pelo GTDSI e pelo GTICC, caso não sejam membros indicados, poderão ser convidados do CSTI."
+Artigo 2º - O artigo 6º da Resolução Unesp 94, de 1-12-2016 passa a ter a seguinte redação:
+“Artigo 6º - Caberá à Coordenadoria de Tecnologia de Informação a responsabilidade pela implantação efetiva das determinações do CSTI."
+Artigo 3º - Esta Resolução entra em vigor na data de sua publicação.
+(Proc. 797-2009-RUNESP)
+Pub. DOE nº 21, de 02/02/2021, p. 36
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

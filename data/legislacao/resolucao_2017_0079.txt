@@ -1,0 +1,88 @@
+RESOLUÇÃO UNESP Nº 79, DE 09 DE OUTUBRO DE 2017.
+Estabelece a estrutura curricular do curso de Engenharia Cartográfica e de Agrimensura da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho nº 67/2017-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 14/09/2017, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho nº 147/2017-CEPE/SG, deliberado pelo CEPE, em sessão de 25/09/2017, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos do Despacho nº 230/2017-CO/SG, deliberado pelo Conselho Universitário, em sessão de 05/10/2017, com fundamento no artigo 18, inciso XVII do Estatuto, baixa a seguinte RESOLUÇÃO:
+Art. 1º - O currículo do Curso de Engenharia Cartográfica e de Agrimensura da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Obrigatório, Trabalho de Conclusão de Curso e Atividades Acadêmico-Científico-Culturais.
+Parágrafo Único - O número mínimo de créditos a ser integralizado será de 267 créditos (4.005 horas).
+Art. 2º - O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Art. 3º - O aluno deverá cumprir:
+228 créditos (3.420 horas) em disciplinas obrigatórias;
+8 créditos (120 horas) em disciplinas optativas;
+11 créditos (165 horas) no Estágio Curricular Obrigatório;
+12 créditos (180 horas) no Trabalho de Conclusão de Curso;
+8 créditos (120 horas) em Atividades Acadêmico-Científico-Culturais.
+Art. 4º - A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Art. 5º - O prazo de integralização do curso será de no mínimo cinco anos e no máximo nove anos.
+Art. 6º - Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos ingressantes a partir de 2016.
+(Proc. PP/FCT 553/1979 – vol. 3)
+ANEXO À RESOLUÇÃO UNESP 79-2017
+I - DISCIPLINAS OBRIGATÓRIAS/CRÉDITOS
+Administração - 4
+Ajustamento de Observações I - 4
+Ajustamento de Observações II - 4
+Álgebra Linear - 4
+Algoritmos e Técnicas de Programação - 4
+Astronomia de Posição - 4
+Banco de Dados Geográficos - 4
+Cadastro Territorial Multifinalitário - 4
+Cálculo Diferencial e Integral I - 4
+Cálculo Diferencial e Integral II - 4
+Cálculo Diferencial e Integral III - 4
+Cálculo Diferencial e Integral IV - 4
+Cálculo Numérico - 4
+Cartografia Temática - 4
+Cartografia Topográfica - 4
+Ciências do Ambiente - 4
+Desenho Técnico - 4
+Desenho Topográfico - 4
+Direito Fundiário e Legislação Territorial - 4
+Economia - 2
+Ética e Exercício Profissional - 2
+Física Aplicada à Engenharia - 4
+Física I - 4
+Física II - 4
+Fotogrametria I - 4
+Fotogrametria II - 4
+Fotogrametria III - 4
+Fotogrametria IV - 4
+Fotogrametria V - 4
+Fundamentos de Matemática - 4
+Geodésia I - 4
+Geodésia II - 4
+Geodésia III - 4
+Geodésia IV - 4
+Geologia e Geomorfologia - 4
+Geometria Analítica - 4
+Geoprocessamento e Análise Espacial - 4
+Introdução a Ciência da Computação - 4
+Introdução à Engenharia Cartográfica e de Agrimensura - 2
+Laboratório de Física I - 2
+Laboratório de Física II - 2
+Parcelamento do Solo - 4
+Planejamento e Elaboração de Projeto - 2
+Probabilidade e Estatística I - 4
+Probabilidade e Estatística II - 4
+Processamento Digital de Imagens - 4
+Projeções Cartográficas I - 4
+Projeções Cartográficas II - 4
+Projeto de Engenharia Cartográfica e Agrimensura - 4
+Projeto Geométrico de Obras Viárias - 4
+Química Geral e Experimental - 4
+Saneamento Básico e Ambiental - 4
+Sensoriamento Remoto I - 4
+Sensoriamento Remoto II - 4
+Sensoriamento Remoto III - 4
+Sistema de Informação Geográfica - 4
+Topografia I - 4
+Topografia II - 4
+Topografia III - 4
+Topografia IV - 4
+II - DISCIPLINAS OPTATIVAS/CRÉDITOS
+Optativa I – 4
+Optativa II - 4
+III – ESTÁGIO CURRICULAR OBRIGATÓRIO – 11 CRÉDITOS
+IV – TRABALHO DE CONCLUSÃO DE CURSO –  12 CRÉDITOS
+V - ATIVIDADES ACADÊMICO-CIENTÍFICO-CULTURAIS  – 8 CRÉDITOS
+Pub. DOE nº 196, de 19/10/2017, p. 77
+Rep. DOE nº 19, de 31/01/2018, p. 80
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

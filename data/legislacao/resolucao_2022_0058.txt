@@ -1,0 +1,95 @@
+RESOLUÇÃO UNESP Nº 58, DE 03 DE NOVEMBRO DE 2022.
+Altera a Resolução Unesp 32-2017, que estabelece a estrutura curricular do Curso de Graduação em Física, modalidades Bacharelado em Física Biológica e Licenciatura em Física do Instituto de Biociências, Letras e Ciências Exatas do câmpus de São José do Rio Preto.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 41-2022–CCG/SG, tendo em vista o deliberado pela CCG em sessão de 1-9-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 234-2022 - CEPE/SG, tendo em vista o deliberado pelo CEPE em sessão de 13-9-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte RESOLUÇÃO:
+Artigo 1º - O Artigo 1° da Resolução Unesp 32-2017 passa a vigorar com a seguinte redação:
+“Artigo 1° - O currículo do Curso de Graduação em Física do Instituto de Biociências, Letras e Ciências Exatas do câmpus de São José do Rio Preto será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Atividades Teórico-práticas de Aprofundamento, Atividades Curriculares de Extensão Universitária e Trabalho de Conclusão de Curso.”
+Artigo 2º - O Artigo 2° da Resolução Unesp 32-2017 passa a vigorar com a seguinte redação:
+“Artigo 2° - O número mínimo de créditos a ser integralizado no curso será de 223(3.345 horas) para a modalidade Licenciatura em Física e 216 créditos (3.240 horas) para a modalidade Bacharelado em Física Biológica.”
+Artigo 3º - O Artigo 3° da Resolução Unesp 32-2017 passa a vigorar com a seguinte redação:
+“Artigo 3º - O aluno da modalidade Licenciatura em Física deverá cumprir, de acordo com o anexo da resolução:
+I - 174 créditos (2.610 horas) em disciplinas obrigatórias, incluídas 400 horas referentes a Prática como Componente Curricular;
+II - 14 créditos (210 horas) em Atividades Teórico-práticas de Aprofundamento;
+III - 27 créditos (405 horas) no Estágio Supervisionado;
+IV - 8 créditos (120 horas) relativos ao Trabalho de Conclusão de Curso;
+V - 335 horas em Atividades Curriculares de Extensão Universitária, incluídas nos componentes curriculares do curso.”
+Artigo 4º - O Artigo 4° da Resolução Unesp 32-2017 passa a vigorar com a seguinte redação:
+“Artigo 4º - O aluno da modalidade Bacharelado em Física Biológica deverá cumprir, em acordo com o anexo da resolução:
+I - 184 créditos (2.760 horas) em disciplinas obrigatórias;
+II - 4 créditos (60 horas) em disciplinas optativas;
+III - 8 créditos (120 horas) relativos ao Trabalho de Conclusão de Curso;
+IV - 20 créditos (300 horas) em Atividades Complementares;
+V - 360 horas em Atividades Curriculares de Extensão Universitária, incluídas nos componentes curriculares do curso.”
+Artigo 5º - O Anexo da Resolução Unesp 32-2017 passa a vigorar com a seguinte redação:
+“ANEXO À RESOLUÇÃO UNESP 32-2017
+I - Disciplinas Obrigatórias para ambas as modalidades – Créditos
+Álgebra Linear-4
+Cálculo Diferencial e Integral I-6
+Cálculo Diferencial e Integral II-6
+Física e Sociedade – Ensino-4
+Física e Sociedade – Pesquisa-4
+Física I-6
+Física II-6
+Física III-6
+Física IV-6
+Física Moderna I-4
+Funções de uma Variável Complexa-4
+Geometria Analítica e Vetores-4
+História da Física-4
+Introdução à Prática Experimental -2
+Laboratório de Física I-4
+Laboratório de Física II-4
+Laboratório de Física III-4
+Laboratório de Física IV-4
+Laboratório de Física Moderna-4
+Laboratório de Química Geral-2
+Linguagem Computacional-4
+Mecânica Clássica I-6
+Química Geral-4
+Sequências, Séries e Equações Diferenciais Ordinárias-6
+Teoria da Relatividade-4
+Termodinâmica e Introdução à Física Estatística-4
+Trabalho de Conclusão de Curso-8
+II – Disciplinas Obrigatórias da modalidade Licenciatura – Créditos
+Didática-4
+Ensino de Física Usando Tecnologia Digital-4
+Física Moderna II-4
+Fundamentos Históricos, Sociológicos e Filosóficos da Educação-4
+Fundamentos Teórico-Práticos para o Ensino de Física I-3
+Fundamentos Teórico-Práticos para o Ensino de Física II-3
+Fundamentos Teóricos para o Estágio Curricular Supervisionado-4
+Instrumentação para o Ensino de Ciências-4
+Instrumentação para o Ensino de Física I-4
+Instrumentação para o Ensino de Física II-4
+Instrumentação para o Ensino de Física III-4
+Instrumentação para o Ensino de Física IV-4
+LIBRAS, Educação Especial e Inclusiva-4
+Metodologias de Ensino de Física e Estágio Curricular Supervisionado I-6
+Metodologias de Ensino de Física e Estágio Curricular Supervisionado II-8
+Metodologias de Ensino de Física e Estágio Curricular Supervisionado III-9
+Política Educacional Brasileira-4
+Prática de Leitura e Produção de Textos-4
+Psicologia da Educação-4
+III – Disciplinas Obrigatórias da modalidade Bacharelado em Física Biológica – Créditos
+Bioinformática-2
+Biologia Celular-4
+Biologia Estrutural-2
+Biologia Molecular-4
+Bioquímica-4
+Eletromagnetismo I-4
+Eletromagnetismo II-4
+Física Biológica I-4
+Física Biológica II-4
+Física das Radiações e Radioproteção-4
+Física Estatística I-4
+Física Estatística II-4
+Física Matemática I-4
+Física Matemática II-4
+Mecânica Clássica II-4
+Mecânica Quântica I-4
+Mecânica Quântica II-4
+Métodos Computacionais-4”
+Artigo 6º - Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos para os alunos ingressantes a partir de 2023.
+(Proc. 1986-2001-vol.6-IBILCE)
+Pub. DOE nº 221, de 04/11/2022, p. 123
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

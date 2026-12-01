@@ -1,0 +1,178 @@
+RESOLUÇÃO UNESP Nº 48, DE 16 DE DEZEMBRO DE 2025.
+Estabelece as diretrizes para as Coleções Biológicas Científicas da Unesp.
+A
+REITORA DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”
+, no uso das atribuições que lhe foram conferidas pelo inciso IX do artigo 24 do Regimento Geral da Unesp, tendo em vista o deliberado pelo Conselho de Ensino, Pesquisa e Extensão Universitária (Deliberação nº 175/2025-CEPE/SG), em sessão de 21/10/2025, e ainda:
+Considerando a Lei Federal nº 13.123/2015 e o Decreto Federal nº 8.772/2016, que dispõem sobre o acesso ao patrimônio genético, sobre a proteção e o acesso ao conhecimento tradicional associado e sobre a repartição de benefícios para conservação e uso sustentável da biodiversidade e dá outras providências;
+Considerando o Decreto-Lei nº 4.146/1942, que dispõe sobre a proteção dos depósitos fossilíferos;
+Considerando o Decreto nº 4.339/2002 que institui princípios e diretrizes para a implementação da Política Nacional da Biodiversidade;
+Considerando o Decreto nº 4.703/2003, que dispõe sobre o Programa Nacional da Diversidade Biológica (PRONABIO) e a Comissão Nacional da Biodiversidade, e dá outras providências;
+Considerando o Decreto nº 6.041/2007, que institui a Política de Desenvolvimento da Biotecnologia, cria o Comitê Nacional de Biotecnologia e dá outras providências;
+Considerando a Resolução CONAMA nº 339/2003, que dispõe sobre a criação, normatização e o funcionamento dos jardins botânicos, e dá outras providências;
+Considerando a Resolução Unesp nº 09/2024, que dispõe sobre a regulamentação das Coleções e Museus Universitários da Unesp;
+Considerando a Portaria DNPM nº 155/2016, que aprova a Consolidação Normativa do Departamento Nacional de Produção Mineral;
+Considerando a Portaria MMA/JBRJ nº 1.393/2025, que dispõe sobre a criação e funcionamento da Comissão Técnica de Jardins Botânicos, no âmbito do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro;
+Considerando a Deliberação CONABIO nº 53/2008, que dispõe sobre as diretrizes e estratégias para a modernização das coleções biológicas brasileiras e a consolidação de sistemas integrados de informações sobre biodiversidade;
+Considerando a Instrução Normativa IBAMA nº 160/2007, que institui o Cadastro Nacional de Coleções Biológicas (CCBIO) e disciplina o transporte e o intercâmbio de material biológico consignado às coleções;
+Considerando a Norma ISO 20387, que estabelece os requisitos gerais para atividades de Biobancos;
+Considerando as Diretrizes da Organização para a Cooperação e Desenvolvimento Econômico (OCDE) de Boas Práticas para Centros de Recursos Biológicos, que têm como objetivo servir como meta para a gestão da qualidade das coleções de Centros de Recursos Biológicos;
+Considerando as Diretrizes de Boas Práticas para Repositórios da
+International Society for Biological and Environmental Repositories
+(ISBER), que apresentam práticas para a gestão de coleções e repositórios de espécimes biológicos e ambientais, baixa a seguinte
+RESOLUÇÃO
+:
+SEÇÃO I
+Do Conceito de Coleção Biológica Científica
+Artigo 1º -
+Para fins desta Resolução, define-se Coleção Biológica Científica
+como o
+conjunto de material biológico não humano, nativo ou exótico, vivo ou morto, consignado, devidamente tratado, conservado e documentado de acordo com normas e padrões definidos em regimentos institucionais que garantam segurança, acessibilidade, qualidade, longevidade, integridade e interoperabilidade dos dados depositados, pertencente a instituições públicas ou privadas de ensino e pesquisa, museus, centros de conservação da biodiversidade e outras entidades que mantenham acervos biológicos para fins científicos, com o objetivo prioritário de subsidiar a pesquisa científica ou tecnológica, a conservação
+ex situ
+e o desenvolvimento socioeconômico.
+§ 1º -
+A Coleção Biológica Científica constitui-se de acervos de espécies vegetais, animais e microbianas ou de outra natureza (fósseis ou extintos) no todo ou em suas partes, produtos e vestígios e dados associados.
+§ 2º -
+Não se submetem às regras desta Resolução as coleções didáticas e as coleções vivas abrigadas em jardins zoológicos, criadouros de fauna, aquários, oceanários, biotérios, centros de triagem, de reabilitação ou de recuperação de animais e viveiros de plantas não utilizadas para alimentação e agricultura.
+Artigo 2º -
+Para os efeitos desta Resolução, considera-se:
+I -
+biossegurança: conjunto de medidas e procedimentos técnicos necessários para a manipulação de agentes e materiais biológicos capazes de prevenir, reduzir, controlar ou eliminar riscos inerentes às atividades de pesquisa, produção, ensino, extensão, desenvolvimento tecnológico e prestação de serviços, que possam comprometer a saúde humana, animal ou vegetal, a preservação do meio ambiente e a qualidade dos resultados; atender às normas vigentes de biossegurança para cada coleção biológica científica e assegurar que sejam aplicadas medidas de bioproteção para evitar perda, uso indevido, desvio ou liberação intencional de material biológico e/ou dados associados, patogênico ou não, e de organismos produtores de toxinas ou partes deles;
+II
+- catalogação: atividade técnica de descrição de informações, dados associados e metadados sobre determinado item ou coleção do acervo e seu registro em conformidade com um padrão pré-definido;
+III
+-
+coleta: obtenção de organismo animal, vegetal, fúngico ou microbiano, vivo ou não, por meio da remoção do todo ou de partes do indivíduo, do seu habitat ou de produtos oriundos de suas atividades, como ninhos, ovos e fezes;
+IV -
+conservação
+ex situ
+: conservação de componentes da diversidade biológica fora de seus habitats naturais;
+V -
+curador: profissional qualificado e responsável pela administração de bens e interesses dos materiais biológicos e dados associados das coleções;
+VI
+- dados associados: qualquer informação associada ao material biológico;
+VII
+-
+diversidade biológica: variabilidade de organismos vivos de todas as origens, compreendendo, entre outros, os ecossistemas terrestres, marinhos, outros ecossistemas aquáticos e os complexos ecológicos de que fazem parte, compreendendo ainda a diversidade dentro de espécies, entre espécies e de ecossistemas;
+VIII
+-
+intercâmbio: consulta, empréstimo, devolução, permuta, doação ou transferência de material biológico consignado entre instituições nacionais ou internacionais, sediadas no Brasil ou no exterior, sem fins comerciais;
+IX -
+manutenção de material biológico: conjunto de métodos, procedimentos e políticas que visam proteger no longo prazo os espécimes mantidos em condições
+ex situ
+;
+X
+- material biológico: organismos nativos ou exóticos, vivos, mortos, extintos ou fósseis e partes desses, seus produtos e vestígios;
+XI
+-
+material biológico consignado ou voucher: material biológico registrado ou tombado em uma Coleção Biológica Científica cadastrada em órgão competente.
+SEÇÃO II
+Do Comitê Gestor de Coleções Biológicas Científicas da Unesp
+Artigo 3º -
+Fica criado o Comitê Gestor de Coleções Biológicas Científicas da Unesp, vinculado à Pró-reitoria de Pesquisa (PROPe), constituído por membro titular e seu respectivo suplente, com a seguinte composição:
+I -
+1 (um) representante de Coleção Botânica;
+II -
+1 (um) representante de Coleção Zoológica;
+III -
+1 (um) representante de Coleção Microbiológica;
+IV -
+1 (um) representante de Coleção Paleobiológica;
+V
+-
+1 (um) representante da Pró-reitoria de Pesquisa (PROPe);
+VI -
+1 (um) representante indicado pela Reitoria.
+§ 1º -
+Os membros do Comitê Gestor serão designados pelo(a) Reitor(a), por meio de Portaria, e terão mandato de 4 (quatro) anos, permitidas reconduções.
+§ 2º -
+A Presidência e a Vice-Presidência do Comitê Gestor serão eleitas, dentre seus membros, na primeira reunião e terão mandato de 4 (quatro) anos, permitidas reconduções.
+Artigo 4º -
+Compete ao Comitê Gestor de Coleções Biológicas Científicas da Unesp:
+I -
+acompanhar a atuação e supervisionar as Comissões Locais de Coleções Biológicas Científicas da Unesp, no cumprimento de suas atribuições definidas em Portaria específica;
+II -
+acompanhar a atuação do curador ou responsável pelas Coleções Biológicas Científicas da Unesp, no cumprimento de suas atribuições definidas em Portaria específica;
+III -
+acompanhar o cumprimento das diretrizes estabelecidas em Portaria, para o pré-cadastro, cadastro e reconhecimento das coleções;
+IV
+- deliberar sobre a aprovação do cadastro das Coleções Biológicas Científicas da Unesp, previamente avaliadas pelas Comissões Locais e instâncias da Unidade;
+V -
+avaliar o cumprimento dos critérios para o gerenciamento e a operação das Coleções Biológicas Científicas da Unesp, definidos em Portaria específica;
+VI -
+deliberar sobre a aprovação do relatório de avaliação das Coleções Biológicas Científicas da Unesp, previamente avaliadas pelas Comissões Locais.
+Parágrafo único
+- Caberá ao Comitê Gestor de Coleções Biológicas Científicas da Unesp deliberar sobre qualquer proposta de alteração, bem como sugestões de atualização ou aperfeiçoamento dos critérios definidos para cada atribuição elencada nos incisos deste artigo.
+SEÇÃO III
+Das Competências Institucionais da Unesp
+Artigo 5º -
+Compete à Unesp, como instituição que mantém Coleções Biológicas Científicas:
+I
+- contemplar as Coleções Biológicas Científicas no planejamento e nos objetivos estratégicos institucionais;
+II
+-
+definir políticas internas de gerenciamento e acesso ao acervo das Coleções Biológicas Científicas e dados associados;
+III -
+contratar e designar, para o quadro permanente de pessoal, profissionais devidamente qualificados para desempenhar funções relacionadas às curadorias ou responsáveis pelas Coleções Biológicas Científicas, à taxonomia e às demais áreas de conhecimento relacionadas, de acordo com as particularidades de cada acervo, e garantir os recursos orçamentários para a manutenção desses profissionais;
+IV
+-
+assegurar a integridade e a manutenção permanente de seus acervos físicos e virtuais;
+V
+-
+assegurar recursos financeiros com vistas à sustentabilidade econômica das Coleções Biológicas Científicas em curto, médio e longo prazo;
+VI
+-
+fornecer estrutura adequada para o desempenho das atividades relacionadas às Coleções Biológicas Científicas;
+VII
+-
+prover assistência para que as Coleções Biológicas Científicas possam ser geridas em conformidade com a legislação e as políticas nacionais e internacionais vigentes;
+VIII
+-
+promover a realização de cursos e treinamentos em curadoria, taxonomia, sistemática, conservação da biodiversidade, bioprospecção, biotecnologia, bioinformática e informática aplicada à biodiversidade, entre outros, e viabilizar ao corpo técnico o acesso a esses cursos e treinamentos;
+IX -
+estimular e apoiar o intercâmbio de curadores, técnicos, tecnólogos, pesquisadores, professores, educadores, estudantes e demais profissionais atuantes na área, entre instituições nacionais e internacionais;
+X
+-
+incentivar a cooperação entre instituições de Coleções Biológicas Científicas sediadas no Brasil e suas contrapartes no exterior, visando ao intercâmbio de conhecimentos, recursos e espécimes biológicos para benefício mútuo, avanço da pesquisa e conservação da biodiversidade;
+XI
+-
+atender às normas vigentes de biossegurança e bioproteção para cada Coleção Biológica Científica, incluindo a manipulação, o armazenamento e o transporte;
+XII
+-
+acatar as normas vigentes de proteção dos acervos contra eventos como incêndios, desastres naturais e deteriorações por meio de infestação de insetos e outros organismos vivos, como fungos e ácaros;
+XIII
+-
+incentivar o desenvolvimento de projetos e iniciativas que visem ao conhecimento, à conservação e ao uso sustentável da biodiversidade;
+XIV
+-
+promover atividades de extensão universitária que promovam a conscientização sobre a importância das Coleções Biológicas Científicas para a sociedade, a conservação da biodiversidade e o avanço do conhecimento científico;
+XV
+-
+apoiar o desenvolvimento, a implantação, a manutenção, a interoperabilidade e a integração de sistemas informatizados para o gerenciamento de dados associados confiáveis dos espécimes dos acervos biológicos, garantindo a disponibilização e o acesso aberto de metadados e dados em plataformas públicas governamentais;
+XVI
+-
+adotar nas Coleções Biológicas Científicas, sempre que possível, o máximo aproveitamento do espécime, com a manutenção de amostras associadas, como pele, pelos, penas, asas, esqueleto, carcaça, parasitas, DNA, arquivos sonoros e imagens;
+XVII
+-
+garantir o acesso da comunidade científica e de demais interessados aos espécimes e a outros materiais biológicos armazenados nas suas coleções biológicas e dados associados, para fins de pesquisa, excetuando-se casos específicos em que seja necessário restringir o acesso;
+XVIII
+-
+registrar e proteger a propriedade intelectual relacionada às descobertas e às inovações decorrentes do uso dos acervos sob sua gestão, respeitada a legislação nacional e internacional sobre patentes e direitos autorais;
+XIX
+-
+zelar pelas Coleções Biológicas Científicas e garantir que, em último caso, não havendo condições de mantê-las em alguma Unidade da Unesp, sejam seguidos os critérios para desincorporação, definidos em Portaria específica.
+SEÇÃO IV
+Das Disposições Finais
+Artigo 6º -
+Os critérios para o cadastro, o reconhecimento e a avaliação das Coleções Biológicas Científicas serão regulamentados por Portaria do(a) Reitor(a).
+Artigo 7º -
+As Coleções Biológicas Científicas da Unesp contarão com um Curador de Coleção, que deve pertencer ao quadro permanente da Unesp, ativo na função de docente, pesquisador ou servidor técnico-administrativo da Unesp, com título de doutor em área correlata.
+Artigo 8º -
+As atribuições dos curadores ou das pessoas envolvidas na administração/gestão das coleções serão apresentadas em Portaria do(a) Reitor(a).
+Artigo 9º -
+Casos omissos serão avaliados pelo Comitê Gestor de Coleções Biológicas Científicas da Unesp.
+Artigo 10 -
+Esta Resolução entra em vigor na data de sua publicação.
+(Processo nº 746/2025 - RUNESP).
+Pub. DOE nº 250, de 18/12/2025, p. 110
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

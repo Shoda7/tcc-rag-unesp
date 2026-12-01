@@ -1,0 +1,106 @@
+RESOLUÇÃO UNESP Nº 41, DE 20 DE ABRIL DE 2023.
+Estabelece a estrutura curricular do Curso de Matemática – Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO
+", no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 138-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 356-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso de Matemática – Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro será integrado por Disciplinas Obrigatórias do Núcleo Comum para o Bacharelado e para a Licenciatura; Disciplinas Obrigatórias Específicas para o Bacharelado; Disciplinas Obrigatórias Específicas para a Licenciatura; Disciplinas Optativas; Estágio Supervisionado para a Licenciatura; Atividades Teórico-Práticas de Aprofundamento, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+O número mínimo de créditos a ser integralizado será de 188 créditos (2.820 horas) para a modalidade Bacharelado e 215 créditos (3.225 horas) para a modalidade Licenciatura.
+Artigo 2º -
+O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Artigo 3º -
+O aluno deverá cumprir, na modalidade Bacharelado:
+I -
+166 créditos (2.490 horas) em disciplinas obrigatórias;
+II -
+8 créditos (120 horas) em disciplinas optativas;
+III -
+14 créditos (210 horas) em atividades complementares;
+IV -
+19 créditos (285 horas) em atividades curriculares de extensão universitária, inseridas nos componentes curriculares do curso dos incisos I e III deste artigo.
+Artigo 4º -
+O aluno deverá cumprir, na modalidade Licenciatura:
+I
+- 166 créditos (2.490 horas) em disciplinas obrigatórias;
+II
+- 8 créditos (120 horas) em disciplinas optativas;
+III
+- 27 créditos (405 horas) no estágio supervisionado;
+IV
+- 14 créditos (210 horas) em atividades teórico-práticas de aprofundamento;
+V
+- 22 créditos (330 horas) em atividades curriculares de extensão universitária, inseridas nos componentes curriculares do curso dos incisos I, III e IV deste artigo.
+Artigo 5º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 6º -
+O prazo de integralização do curso será de, no mínimo, 4 anos e, no máximo, 6 anos.
+Artigo 7º -
+Esta resolução entra em vigor na data de sua publicação, com efeitos aos ingressantes de 2023.
+(Proc. 75-1977-Vol.8-IGCE)
+ANEXO À RESOLUÇÃO UNESP 41-2023
+I - Disciplinas Obrigatórias do Núcleo Comum (Bacharelado e Licenciatura) / Créditos
+Álgebra Linear I 4
+Análise Matemática I 6
+Cálculo Diferencial e Integral I 6
+Cálculo Diferencial e Integral II 6
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico 4
+Desenho Geométrico e Geometria Descritiva 4
+Educação Financeira numa Perspectiva Crítica 4
+Equações Diferenciais Ordinárias 4
+Equações de diferenças 4
+Espaços Métricos 4
+Estatística 4
+Estruturas Algébricas I 4
+Estruturas Algébricas II 4
+Física Geral I 4
+Física Geral II 4
+Física Geral III 4
+Funções Elementares 4
+Funções Variáveis Complexa I 4
+Geometria Analítica Espacial 4
+Geometria Analítica Plana 4
+Geometria Euclidiana Espacial 4
+Geometria Euclidiana Plana 4
+Introdução à Ciência da Computação 4
+Matemática Elementar 4
+Probabilidade 4
+Teoria dos Números 4
+II - Disciplinas Obrigatórias Específicas da Licenciatura / Créditos
+Didática I 4
+Didática II 4
+Filosofia da Educação - Questões da Educação Matemática 4
+História e Sociologia da Educação: questões da Educação Matemática 4
+História da Matemática 4
+Libras: Educação Especial e Inclusiva 4
+Matemática Elementar do Ponto de Vista Avançado 4
+Matemática da Educação Básica 4
+Política Educacional Brasileira 4
+Psicologia da Aprendizagem 4
+Psicologia do Desenvolvimento 4
+Tecnologia no Ensino da Matemática 4
+III - Estágio Supervisionado da Licenciatura / Créditos
+Prática de Ensino e Estágio Supervisionado I 6
+Prática de Ensino e Estágio Supervisionado II 7
+Prática de Ensino e Estágio Supervisionado III 7
+Prática de Ensino e Estágio Supervisionado IV 7
+IV - Disciplinas Obrigatórias Específicas da Bacharelado / Créditos
+Álgebra Linear II 4
+Análise Matemática II 4
+Análise Matemática III 4
+Espaços Topológicos 4
+Funções Variáveis Complexa II 4
+Geometria Diferencial 4
+Matemática na Comunidade 4
+Métodos Matemáticos para a Física 4
+Teoria da Medida e Integração 4
+Teoria dos Conjuntos 4
+Teoria dos Corpos 4
+Teoria dos Grupos 4
+Pub. DOE nº 87, de 05/05/2023, p. 56
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

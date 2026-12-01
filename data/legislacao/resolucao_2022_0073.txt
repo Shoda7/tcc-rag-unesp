@@ -1,0 +1,98 @@
+RESOLUÇÃO UNESP Nº 73, DE 21 DE DEZEMBRO DE 2022.
+Estabelece a Estrutura Curricular do Curso de Engenharia Química do Instituto de Química do câmpus de Araraquara.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO
+”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 49-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-9-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 242-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 13-9-2022, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O curso de Engenharia Química do Instituto de Química do câmpus de Araraquara será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Trabalho de conclusão de Curso, Atividades Complementares e Atividade Curriculares de Extensão Universitária.
+Artigo 2º
+- O número mínimo de créditos a ser integralizado será de 280 (4.230 horas), da seguinte forma:
+I
+- 226 créditos (3.390 horas) em Disciplinas Obrigatórias;
+II
+- 6 créditos (90 horas) em Disciplinas Optativas;
+III
+- 12 créditos (180 horas) em estágio Supervisionado;
+IV
+- 4 créditos (60 horas) em Trabalho de Conclusão de Curso;
+V
+- 4 créditos (60 horas) em Atividades Complementares;
+VI
+- 28 créditos (420 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 3º
+- A matrícula será feita por disciplinas ou conjunto de disciplinas, respeitado o sistema de pré e co-requisitos estabelecido para o curso.
+Artigo 4º
+- O prazo de integralização do Curso de Engenharia Química será de, no mínimo, 5 anos e de, no máximo, 8 anos.
+Artigo 5º
+- O elenco das disciplinas obrigatórias com os respectivos créditos consta do Anexo desta Resolução.
+Artigo 6º
+- Esta Resolução entrará em vigor na data de sua publicação, com efeitos para os ingressantes de 2023.
+(Proc. 572-2003-vol.10-IQAr)
+ANEXO
+À RESOLUÇÃO UNESP 73-2022
+I. DISCIPLINAS OBRIGATÓRIAS/ CRÉDITOS
+Administração 2
+Cálculo Diferencial e Integral I 6
+Cálculo Diferencial e Integral II 6
+Cálculo Diferencial e Integral III 4
+Cálculo Numérico 4
+Cinética Química 2
+Controle Ambiental 2
+Controle Automático de Processos 4
+Desenho Técnico e Universal 4
+Economia 2
+Eletroquímica e Corrosão 4
+Eletrotécnica 2
+Engenharia Bioquímica 4
+Especialidade I 4
+Especialidade II 4
+Especialidade III 4
+Estatística e Probabilidade 4
+Fenômenos de Transporte I 4
+Fenômenos de Transporte II 4
+Fenômenos de Transporte III 4
+Física I 4
+Física II 4
+Física III 2
+Físico-Química Experimental 4
+Fundamentos de Bioquímica 4
+Geometria Analítica e Álgebra Linear 4
+Introdução à Ciência da Computação 4
+Introdução à Engenharia Química 2
+Introdução aos Processos Químicos 4
+Laboratório de Engenharia Química I 6
+Laboratório de Engenharia Química II 5
+Laboratório de Engenharia Química III 5
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Química Geral 2
+Matemática Aplicada à Engenharia 4
+Materiais para Indústria Química 3
+Metodologia Cientifica e Tecnológica 2
+Microbiologia Industrial 4
+Operações Unitárias I 4
+Operações Unitárias II 4
+Operações Unitárias III 4
+Prevenção de Acidentes 2
+Processos de Indústria Química 4
+Projetos de Indústrias Químicas 6
+Projetos de Processos Químicos 6
+Química Analítica Qualitativa 2
+Química Analítica Qualitativa Experimental 3
+Química Analítica Quantitativa 2
+Química Analítica Quantitativa Experimental 3
+Química Geral 4
+Química Inorgânica 5
+Química Inorgânica Experimental 4
+Química Orgânica I 4
+Química Orgânica II 4
+Reatores Químicos I 4
+Reatores Químicos II 4
+Resistência dos Materiais 4
+Sociologia 2
+Termodinâmica I 4
+Termodinâmica II 6
+Pub. DOE nº 254, de 22/12/2022, p. 78
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -1,0 +1,78 @@
+RESOLUÇÃO UNESP Nº 37, DE 27 DE MAIO DE 2019.
+Estabelece a estrutura curricular do Curso de Bacharelado em Ciências da Computação do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”,
+no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho nº 05/2019 – CCG/ SG, tendo em vista o deliberado pela CCG, em sessão de08/02/2019, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho nº.  040/2019- CEPE/ SG, tendo em vista o deliberado pelo CEPE, em sessão de  19/03/2019, com fundamento no artigo 24, inciso VIII do Estatuto; e nos termos do Despacho nº. 46/2018 – Conselho Universitário/SG, tendo em vista o deliberado pelo Conselho Universitário, em sessão de 25/04/2019, com fundamento no artigo 18, inciso XVII do Estatuto,  baixa a seguinte
+RESOLUÇÃO:
+Art. 1º
+- O Currículo pleno do Curso de Bacharelado em Ciências da Computação do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro, será integrado por Disciplinas Obrigatórias, Estágio Supervisionado ou Iniciação Científica, e Atividades Complementares.
+Parágrafo único
+- O número mínimo de créditos a ser integralizado será de 214 créditos (3.210 horas).
+Art. 2º
+- O elenco das Disciplinas obrigatórias, para os cursos de período integral e noturno, e  respectivos créditos, constarão do anexo a esta resolução.
+Art. 3º
+- O aluno deverá cumprir:
+I - 184 créditos (2.760 horas) em disciplinas obrigatórias;
+II - 16 créditos (240 horas) no Estágio Supervisionado ou Iniciação Científica, componente curricular obrigatório;
+III - 14 créditos (210 horas) em Atividades Complementares.
+Art. 4º -
+A matrícula será feita por disciplinas, ou conjunto de disciplinas do curso, respeitando o sistema de pré-requisitos estabelecido para o curso.
+Art. 5°
+- O prazo para integralização do curso período integral e do curso período noturno é de, no mínimo, 4 anos e 5 anos, respectivamente, e no máximo, 7 anos.
+Art. 6°
+- Esta resolução entra em vigor na data de sua publicação, produzindo efeitos aos ingressantes a partir do ano letivo de 2020.
+(Proc. 1036/1982 - Vol. 6 - IGCE/RC))
+(Republicada por ter saído com incorreções)
+ANEXO
+I - Disciplinas Obrigatórias
+–
+Créditos (Integral e Noturno)
+Álgebra Linear – 4
+Algoritmos e Técnicas de Programação I – 4
+Algoritmos e Técnicas de Programação II – 4
+Análise de Algoritmos - 4
+Aprendizado de Máquina - 4
+Arquitetura e Organização de Computadores – 4
+Banco de Dados I – 4
+Banco de Dados II – 4
+Cálculo Diferencial e Integral I – 4
+Cálculo Diferencial e Integral II – 4
+Cálculo Diferencial e Integral III – 4
+Cálculo Numérico I – 4
+Cálculo Numérico II – 4
+Circuitos Digitais – 4
+Compiladores – 4
+Computação Gráfica – 4
+Computação Pervasiva e Ubíqua - 4
+Comunicação Técnica e Científica – 2
+Conceitos de Linguagens de Programação – 4
+Desenvolvimento de Software para Web – 4
+Eletrônica para Computação – 4
+Engenharia de Software I –  6
+Engenharia de Software II – 4
+Estruturas de Dados I – 4
+Estruturas de Dados II – 4
+Fundamentos Matemáticos para Computação – 4
+Geometria Analítica e Vetores – 4
+Grafos e Aplicações – 4
+Inteligência Artificial – 4
+Introdução à Ciência da Computação – 2
+Introdução à Programação Paralela e Distribuída – 4
+Laboratório de Banco de Dados – 2
+Laboratório de Projetos Digitais – 4
+Linguagens Formais e Autômatos – 4
+Lógica Matemática  – 4
+Microprocessadores  – 4
+Modelagem e Avaliação de Desempenho de Sistemas Computacionais  – 4
+Probabilidade e Estatística I – 4
+Probabilidade e Estatística II – 4
+Programação Orientada a Objetos – 4
+Projetos em Computação I – 8
+Projetos em Computação II – 8
+Redes de Computadores – 4
+Sistemas Operacionais I – 4
+Sistemas Operacionais II – 4
+Pub. DOE nº 100, de 28/05/2019, p. 57
+Rep. DOE nº 101, de 29/05/2019, p. 69
+Ret. DOE nº 168, de 05/09/2019, p. 47
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

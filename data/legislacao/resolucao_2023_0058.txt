@@ -1,0 +1,105 @@
+RESOLUÇÃO UNESP Nº 58, DE 27 DE JUNHO DE 2023.
+Estabelece a estrutura curricular do curso de Engenharia Mecânica da Faculdade de Engenharia do Câmpus de Bauru.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 159-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 49-2022-CEPE/SG, deliberado pelo CEPE,
+ad referendum
+, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O currículo pleno do Curso de Engenharia Mecânica da Faculdade de Engenharia do Câmpus de Bauru é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único
+- A carga horária mínima a ser integralizada é de 269 créditos/4035 horas.
+Artigo 2º
+- O aluno deve cumprir:
+I
+- 207 créditos/3105 horas em Disciplinas Obrigatórias;
+II
+- 16 créditos/240 horas em Disciplinas Optativas;
+III
+- 11 créditos/165 horas no Estágio Curricular Supervisionado;
+IV
+- 4 créditos/60 horas referentes ao Trabalho de Conclusão de Curso;
+V
+- 4 créditos/60 horas em Atividades de Complementares;
+VI
+- 27 créditos/405 horas em Atividades Curriculares de Extensão Universitária.
+Artigo 3º
+- O elenco das disciplinas obrigatórias com os respectivos créditos consta do anexo da Resolução.
+Artigo 4º
+- A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º
+- O prazo de integralização do Curso de Engenharia Mecânica será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º
+- Esta resolução entra em vigor na data de sua publicação, com efeitos para os ingressantes de 2023.
+(Proc. 745-2010-FEB)
+ANEXO À RESOLUÇÃO UNESP 58-2023
+Disciplinas Obrigatórias – Créditos
+Álgebra linear 4
+Cálculo de Múltiplas Variáveis 6
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Numérico Computacional 4
+Cálculo Vetorial e Geometria Analítica 4
+Ciência dos Materiais 4
+Cinemática dos Mecanismos 4
+Controle de Sistemas Mecânicos 4
+Desenho Básico 4
+Desenho Mecânico 4
+Dinâmica 4
+Direito, Ética e Legislação 2
+Economia 2
+Elementos de Máquinas I 4
+Elementos de Máquinas II 4
+Eletrônica para Automação Industrial 4
+Eletrotécnica Geral 4
+Engenharia Econômica 2
+Equações Diferenciais Ordinárias 4
+Estática 4
+Estatística e Probabilidade 4
+Física I 4
+Física II 4
+Física III 4
+Fundamentos de Automação Industrial 4
+Fundamentos de Engenharia de Fabricação 2
+Fundamentos de Gestão Empresarial 2
+Fundamentos de Química para Engenharia 2
+Gestão Ambiental 2
+Gestão de Qualidade 2
+Instrumentação e Sistemas de Medidas 4
+Introdução à Ciência da Computação 4
+Introdução à Engenharia Mecânica 2
+Laboratório de Fenômenos de Transporte 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Laboratório de Materiais 2
+Laboratório de Química Tecnológica 1
+Manufatura Integrada por Computador 2
+Máquinas de Fluxo 4
+Materiais de Construção Mecânica 4
+Mecânica dos Fluidos I 4
+Mecânica dos Fluidos II 4
+Mecânica dos Sólidos I 4
+Mecânica dos Sólidos II 4
+Metodologia de Projeto 2
+Práticas de Oficina para Engenharia Mecânica 2
+Processos de Fabricação Mecânica I 4
+Processos de Fabricação Mecânica II 4
+Processos Metalúrgicos de Fabricação 4
+Projeto de Máquinas 4
+Sistemas de Refrigeração e Condicionamento de Ar 2
+Sistemas Dinâmicos 2
+Sistemas Térmicos de Potência 2
+Termodinâmica I 4
+Termodinâmica II 2
+Transferência de Calor e Massa I 4
+Transferência de Calor e Massa II 4
+Transferência de Calor Industrial 2
+Usinagem dos Materiais 4
+Vibrações Mecânicas 4
+Pub. DOE nº 39, de 24/07/2023, p. 60
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -1,0 +1,141 @@
+RESOLUÇÃO UNESP Nº 159, DE 15 DE DEZEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia Florestal da Faculdade de Ciências Agronômicas do Câmpus de Botucatu.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO” - UNESP, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 168-2022 - CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+, do Estatuto; nos termos do Despacho 58-2022 - CEPE/SG
+ad referendum
+e do Despacho 62-2023 - CEPE/SG, deliberado pelo CEPE, em sessão de 14-2-2023, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+Resolução
+:
+Artigo 1º -
+O currículo pleno do Curso de Engenharia Florestal da Faculdade de Ciências Agronômicas do Câmpus de Botucatu é integrado por Disciplinas do Núcleo de Conteúdos Básicos, Disciplinas do Núcleo de Conteúdos Essenciais, Disciplinas do Núcleo de Conteúdos Específicos, Estágio Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+O número mínimo de créditos a ser integralizado no curso de Engenharia Florestal é de 283 créditos (4.245 horas).
+Artigo 2º -
+O aluno deve cumprir:
+I - 255 créditos (3.825 horas) em Disciplinas Obrigatórias;
+II - 12 créditos (180 horas) em Estágio Supervisionado;
+III - 2 créditos (30 horas) em Atividades Complementares;
+IV - 2 créditos (30 horas) em Trabalho de Conclusão de Curso;
+V - 29 créditos (435 horas) em Atividades Curriculares de Extensão Universitária, sendo 17 créditos (255 horas) em Disciplinas Obrigatórias e 12 créditos (180 horas) em programa de extensão.
+Artigo 3º -
+A matrícula é feita por disciplinas ou conjunto de disciplinas, respeitado o sistema de pré-requisitos estabelecido para o curso.
+Parágrafo único -
+O número máximo de créditos a ser cumprido pelo aluno em cada período letivo é estabelecido pela Congregação.
+Artigo 4º -
+O prazo de integralização do Curso de Engenharia Florestal é de, no mínimo, 5 anos e de, no máximo, 8 anos.
+Artigo 5º -
+Esta resolução entra em vigor na data de sua publicação, produzindo seus efeitos aos alunos ingressantes a partir de 2023.
+(Proc. 1500-1986-vol. 8-FCA)
+ANEXO À RESOLUÇÃO UNESP 159-2023
+I Disciplinas Obrigatórias (Conteúdos Básicos)
+Créditos
+Biologia celular 2
+Desenho técnico 2
+Informática 2
+Matemática I 2
+Morfologia vegetal 4
+Química geral 4
+Zoologia Geral 4
+Física 4
+Genética geral 4
+Matemática II 4
+Química analítica 4
+Sistemática vegetal 4
+Ecologia 4
+Ambiente e sociedade 4
+Filosofia e metodologia da ciência 2
+Bioquímica vegetal 4
+Estatística 4
+Introdução a algoritmos e linguagem de programação 2
+Fisiologia vegetal 4
+Microbiologia 4
+II Disciplinas Obrigatórias (Conteúdos Essenciais)
+Créditos
+Fundamentos de sociologia 2
+Introdução à Engenharia Florestal 4
+Árvores: estrutura e função 4
+Entomologia e parasitologia florestais 4
+Economia e mercados florestais 2
+Topografia 4
+Solos 4
+Propriedades físicas da madeira 2
+Sementes florestais 4
+Sistemas construtivos convencionais e em madeira 2
+Fertilidade do solo 4
+Geotecnologias aplicadas às ciências agrárias 4
+Ergonomia ocupacional 2
+Agrometeorologia aplicada às ciências agrárias 4
+Melhoramento de plantas 4
+Nutrição mineral de plantas 2
+Fundamentos de manejo de bacias hidrográficas 4
+Política e legislação florestal 2
+Recuperação de áreas degradadas 4
+Viveiros florestais 4
+Propriedades mecânicas da madeira 2
+Máquinas e motores 4
+Ecologia e manejo de florestas tropicais 4
+Biologia e manejo de plantas daninhas 2
+Mensuração florestal I 4
+Patologia florestal 4
+Química da madeira 4
+Uso, manejo e conservação do solo 4
+Madeira: estrutura e qualidade 4
+Industrialização de produtos florestais I 4
+Metodologia científica e tecnológica 2
+Empreendedorismo e inovação 2
+Mensuração florestal II 4
+Silvicultura de espécies florestais nativas 2
+Silvicultura I 4
+Biologia do Solo 2
+Administração e planejamento florestal 4
+Sistemas agroflorestais 2
+Industrialização de produtos florestais II 4
+Ambiente, desenvolvimento e extensão 3
+Produtos florestais não madeireiros 2
+Manejo florestal 4
+Adequação ambiental aplicada à imóveis rurais 2
+Certificação florestal 2
+Planejamento ambiental aplicado ao manejo de bacias hidrográficas 2
+Perícias e avaliações aplicadas a imóveis rurais 2
+Gestão de recursos florestais 2
+Estudo de impacto ambiental 2
+Recursos energéticos florestais 4
+Incêndios florestais 2
+Colheita e transporte de madeira 4
+Geologia geral e mineralogia 4
+III Disciplinas Obrigatórias (Conteúdos Específicos - Produtos Florestais)
+Créditos
+Tecnologia de celulose e papel 4
+Aproveitamento de resíduos de madeira 2
+Estruturas de madeira 4
+Tópicos avançados em processamento mecânico da madeira 4
+Compósitos à base de madeira 3
+Manejo de florestas plantadas 2
+Identificação de madeiras 2
+Ensaios Físico-mecânicos do Produtos Florestais 3
+IV Disciplinas Obrigatórias (Conteúdos específicos - Produção Florestal)
+Créditos
+Adubos e adubação 3
+Melhoramento de espécies florestais 3
+Pragas florestais e métodos de controle 4
+Irrigação e drenagem para engenharia florestal 4
+Mecanização florestal 2
+Silvicultura II 2
+Estradas Florestais 2
+Aplicações de ferramentas de Biologia Molecular no Sistema Produtivo Florestal 2
+Manejo de florestas plantadas 2
+V Disciplinas Obrigatórias (Conteúdos Específicos - Conservação da natureza e de recursos florestais)
+Créditos
+Identificação dendrológica 2
+Identificação de madeiras 2
+Métodos de campo para estudo da vegetação 4
+Silvicultura urbana 4
+Serviços ecossistêmicos e sustentabilidade 2
+Manejo de áreas silvestres 4
+Restauração ecológica 2
+Manejo de florestas nativas 2
+Manejo de fauna silvestre 2
+Pub. DOE nº 139, de 21/12/2023, p. 74
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

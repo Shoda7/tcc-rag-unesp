@@ -1,0 +1,79 @@
+RESOLUÇÃO UNESP Nº 39, DE 06 DE AGOSTO DE 2020.
+Alterada pela Resolução  07/2025
+Estabelece a estrutura curricular do Curso de Bacharelado em Ciência da Computação, da Faculdade de Ciências do Câmpus de Bauru
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 62-2020-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 16-4-2020, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 127-2020-CEPE/SG, deliberado pelo CEPE, em sessão de 12-5-2020, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos do Despacho 58-2020-CO/SG, deliberado pelo Conselho Universitário, em sessão de 25-6-2020, com fundamento no artigo 18, inciso XVII do Estatuto, baixa a seguinte RESOLUÇÃO:
+Artigo 1º - O currículo pleno do Curso de Bacharelado em Ciência da Computação será integrado por Disciplinas Obrigatórias; Disciplinas Optativas; Estágio, Iniciação Científica ou Monitoria, Trabalho de Conclusão de Curso e Atividades Complementares.
+Artigo 1º - O currículo pleno do Curso de Bacharelado em Ciências da Computação será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+(Alterado pela Resolução 07/2025)
+Parágrafo único - O número mínimo de créditos a ser integralizado no curso a que se refere o “caput” do artigo será de 220 (3.300 horas).
+Parágrafo único - O número mínimo de créditos a ser integralizado no curso a que se refere o caput do artigo é de 214 (3.210 horas).
+(Alterado pela Resolução 07/2025)
+Artigo 2º - O aluno deverá cumprir:
+I - 162 créditos (2.430 horas) em Disciplinas Obrigatórias, de acordo com o anexo da resolução;
+II - 8 créditos (120 horas) em Disciplinas Optativas;
+III - 8 créditos (120 horas) em Estágio, Iniciação Científica ou Monitoria;
+IV - 16 créditos (240 horas) em Trabalho de Conclusão de Curso;
+V - 26 créditos (390 horas) em Atividades Complementares.
+I - 178 créditos (2.670 horas) em Disciplinas Obrigatórias;
+II - 8 créditos (120 horas) em Disciplinas Optativas;
+III - 6 créditos (90 horas) em Atividades Complementares;
+IV - 22 créditos (330 horas) em Atividades Curriculares de Extensão Universitária, sendo 4 créditos (60 horas) inseridos na disciplina obrigatória “Fundamentos e Metodologia da Extensão Universitária”.
+(Alterado pela Resolução 07/2025)
+Artigo 3º - O prazo de integralização do Curso de Bacharelado em Ciência da Computação será de, no mínimo, 4 anos e, no máximo, 6 anos.
+Artigo 4º - A matrícula será feita por disciplinas ou conjunto de disciplinas do curso.
+Artigo 5º - Esta resolução entra em vigor a partir da data da publicação, revogando as disposições em contrário, com efeitos aos ingressantes a partir de 2019.
+(Proc. 3387-1989-vol. 5-FC)
+ANEXO À RESOLUÇÃO UNESP 39-2020
+I. Disciplinas Obrigatórias/ Créditos:
+Administração de Sistemas de Informação  4
+Fundamentos de Sistemas de Informação 4
+(Alterado pela Resolução 07/2025)
+Fundamentos e Metodologia da Extensão Universitária 4
+(Incluído pela Resolução 07/2025)
+Álgebra Linear  4
+Algoritmos I  4
+Algoritmos II  4
+Análise de Algoritmos 4
+Arquitetura de Computadores 4
+Banco de Dados I  4
+Banco de Dados II  4
+Cálculo I  4
+Cálculo II  4
+Cálculo III  4
+Circuitos Digitais  4
+Compiladores 4
+Computação Gráfica  4
+Direito, Legislação e Ética  4
+Dispositivos e Circuitos Eletrônicos  4
+Empreendedorismo 4
+Engenharia de Software I  4
+Engenharia de Software II  4
+Estruturas de Dados I  4
+Estruturas de Dados II 4
+Física 4
+Fundamentos de Computação 2
+Geometria Analítica 4
+Informação Profissional e Acadêmica 2
+Inteligência Artificial  4
+Laboratório de Circuitos Digitais  4
+Laboratório de Programação 4
+Lógica Computacional 4
+Metodologia da Pesquisa Científica  2
+Métodos Numéricos Computacionais 4
+Microcontroladores  4
+Pesquisa Operacional 4
+Probabilidade e Estatística 4
+Programação Orientada a Objetos 4
+Projeto de Redes de Computadores 4
+Redes de Computadores  4
+Segurança da Informação  4
+Séries e Equações Diferenciais Ordinárias 4
+Sistemas Operacionais I 4
+Sistemas Operacionais II  4
+Teoria da Computação e Linguagens Formais 4
+II. Trabalho de Conclusão de Curso/ Créditos:
+Projeto e Implementação de Sistemas (disciplina anual) 16
+(Excluído pela Resolução 07/2025)
+Pub. DOE nº 156, de 07/08/2020, p. 47
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

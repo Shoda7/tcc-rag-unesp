@@ -1,0 +1,71 @@
+RESOLUÇÃO UNESP Nº 22, DE 14 DE ABRIL DE 2021.
+Dispõe sobre a emissão e o registro de diploma de graduação por meio digital no âmbito da Unesp.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO", com fundamento no inciso IX do Artigo 24 do Regimento Geral da Unesp, e considerando as Portarias MEC 330-2018 e 554-2019, bem como o deliberado pelo Conselho de Ensino, Pesquisa e Extensão Universitária, em sessão de 9-3-2021, baixa a seguinte RESOLUÇÃO:
+Artigo 1° - Os diplomas dos(as) alunos(as) concluintes dos cursos de graduação da Unesp passarão a ser expedidos e registrados em formato digital.
+Artigo 2° - A emissão e o registro do diploma digital de graduação na Unesp têm como referências técnicas, resguardada a autonomia universitária, as Portarias do Ministério da Educação 330, de 5-4-2018 e 554, de 11-3-2019, bem como as edições de Notas Técnicas do Ministério da Educação que versam sobre a estrutura e critérios técnicos para concepção e atualização tecnológica do diploma digital.
+Parágrafo único - A Unesp deverá garantir a infraestrutura administrativa e tecnológica necessária para atendimento dos aspectos legais em torno do diploma digital.
+Artigo 3º - Para efeitos desta Resolução consideram-se:
+I – assinatura eletrônica – mecanismo eletrônico de identificação e autenticação, não necessariamente criptográfico, que se vale de meios computacionais, tais como assinatura digital, login e senha, geolocalização, reconhecimento de IP, token, biometria, entre outros;
+II – assinatura digital – modalidade de assinatura eletrônica que utiliza criptografia por meio de um certificado digital para conferir segurança, autenticidade e integridade a documentos eletrônicos;
+III – certificado digital ICP-Brasil – é um documento eletrônico que funciona como uma identidade virtual que permite a identificação segura e inequívoca do autor de uma mensagem ou transação feita em meios eletrônicos, como a web. Esse documento eletrônico é gerado e assinado por uma terceira parte confiável, ou seja, uma Autoridade Certificadora (AC) que, seguindo regras estabelecidas pelo Comitê Gestor da ICP-Brasil, associa uma entidade (pessoa, processo, servidor) a um par de chaves criptográficas;
+IV – carimbo do tempo – mecanismo criptográfico computacional aplicado a uma assinatura digital que associa uma marcação temporal fidedigna (fonte confiável de tempo) ao registro de um documento ou transação digital;
+V – XML (eXtensible Markup Language) - é uma linguagem de marcação utilizada na criação de documentos de texto com dados organizados hierarquicamente. A linguagem XML é extensível porque permite definir os elementos de marcação;
+VI – XSD (XML Schema Definition) - é um arquivo utilizado para descrever a estrutura padrão que um arquivo XML deve seguir;
+VII - XAdES (XML Advanced Electronic Signature) - é um padrão de assinatura digital recomendado para arquivos XML, reconhecido internacionalmente, que fornece autenticação básica e garantia de integridade e atende às exigências legais para assinaturas eletrônicas avançadas;
+VIII - repositório Arquivístico Digital Confiável (RDC-Arq) - solução que apoia o gerenciamento de preservação dos diplomas pelo tempo que for necessário, sendo formado por elementos de hardware, software e metadados, bem como por uma infraestrutura organizacional e procedimentos normativos e técnicos, capazes de manter autênticos os diplomas, preservando-os e provendo acesso pelo tempo necessário.
+Artigo 4º - O diploma digital é aquele que tem sua existência, sua emissão e seu armazenamento inteiramente no meio digital, e cuja validade jurídica é presumida mediante a assinatura com certificação digital e carimbo de tempo na Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil), conforme os parâmetros do Padrão Brasileiro de Assinaturas Digitais (PBAD) e dos demais dispositivos fixados nesta Resolução.
+§ 1º - Aplica-se ao diploma digital a mesma legislação estadual vigente que regula a emissão e o registro do diploma.
+§ 2º - O diploma digital deve ser preservado seguindo o que determina a política de preservação digital para documentos de arquivo da Unesp.
+§ 3º - O diploma digital deve ser preservado em um Repositório Arquivístico Digital Confiável (RDC-Arq).
+§ 4º - O Grupo Técnico de Registros Acadêmicos da Secretaria Geral determinará os fluxos internos processuais, visando a operacionalização do diploma digital.
+Artigo 5º - O diploma digital deve ser emitido no formato Extensible Markup Language - XML, valendo-se da assinatura eletrônica avançada no padrão XML Advanced Electronic Signature - XAdES.
+§ 1º - A correta formação e geração dos diplomas digitais (arquivos XML) terão como referência, resguardada a autonomia universitária, a estrutura do XML Schema Definition (XSD) especificado, fornecido e atualizado pelo Ministério da Educação.
+§ 2º - Concomitantemente à geração dos diplomas digitais, serão gerados, para uso institucional, arquivos XML referentes à documentação acadêmica que ampara e subsidia o rito para emissão e registro do diploma.
+§ 3º - O XML da documentação acadêmica deverá estar interligado e representado no XML do diploma digital por meio de um código.
+§ 4º - O diploma digital deve dispor de formato tecnológico que abarque múltiplas assinaturas em um mesmo documento.
+Artigo 6º - O diploma digital no formato XML deverá dispor de uma representação visual que deve zelar pela exatidão e fidedignidade das informações prestadas no XML do diploma digital, garantindo a qualidade da imagem e a integridade de seu texto bem como possibilitando ao diplomado exibir, compartilhar e armazenar esta imagem.
+§ 1º - A Representação Visual do Diploma Digital (RVDD), interface para visualização dos dados públicos presentes no XML do diploma digital, a que se refere o caput, não substitui o diploma digital no padrão XML e não deve ser confundida com ele.
+§ 2º - A RVDD deve respeitar a legislação vigente, podendo ser utilizado o modelo adotado pela Unesp para diploma em meio físico.
+§ 3º - A RVDD deve conter mecanismos de acesso ao XML do diploma digital assinado, conforme previsto no art. 7º desta Resolução.
+§ 4º - Para fins decorativos, poderá constar na RVDD as imagens das assinaturas físicas, não se confundido com as assinaturas digitais com presunção de validade jurídica presentes no XML do diploma digital.
+Artigo 7º - Ficam definidos como mecanismos de acesso ao XML do diploma digital assinado, o código de validação e o código de barras bidimensional (Quick Response Code - QR Code).
+§ 1º - O código de validação deverá ser posicionado no anverso da RVDD, ao lado da margem vertical esquerda, acompanhado do endereço eletrônico para sua consulta.
+§ 2º - O QR Code deverá ser posicionado no verso da  RVDD, no canto inferior direito, com dimensões e qualidade que permita sua leitura, estando atrelado à URL única do diploma digital a que se refere o art. 8º desta Resolução.
+§ 3º - Os mecanismos de acesso presentes na RVDD não devem ser confundidos com os mecanismos de segurança de chaves criptográficas que revestem o diploma digital por meio das assinaturas digitais com certificados digitais e carimbo do tempo da ICP-Brasil dos signatários.
+Artigo 8º - Cada diploma digital deverá conter uma única URL (Uniform Resource Locator) que possibilite o acesso aos dados do XML do(a) diplomado(a), estando disponível para consulta do usuário:
+I - o download do diploma digital (arquivo XML público);
+II – o download da representação visual do XML do diploma digital;
+III – o status do diploma digital;
+IV - a visualização dos dados públicos presentes no arquivo XML sem a necessidade de realização de download;
+V – a visualização e validação dos dados dos signatários do diploma digital, em conformidade com o padrão ICP-Brasil;
+VI – sistema para validação do XML assinado do diploma digital.
+Parágrafo único - A URL única do diploma digital deverá fazer uso de mecanismos computacionais de proteção contra robôs de buscas.
+Artigo 9º - O diploma digital deverá ser assinado com certificado digital e carimbo do tempo oriundos da ICP-Brasil, conforme os parâmetros do PBAD para assinatura eletrônica avançada no padrão XML Advanced Electronic Signature (XAdES).
+§ 1º - O diploma digital assinado segundo o PBAD deve adotar uma política de assinatura que permita a guarda de longo prazo do documento.
+§ 2º - Os signatários do diploma digital deverão portar certificados digitais ICP-Brasil exclusivos para assinatura do diploma digital.
+§ 3º - O Sistema de Emissão e Registro de Diplomas (SisDip) da Unesp deverá dispor de ambiente seguro para gestão das assinaturas digitais e geração dos XML dos diplomas digitais.
+§ 4º - O ambiente institucional de que trata o parágrafo anterior, denominado Módulo de Gestão do Diploma Digital, deverá ser de acesso restrito dos signatários do diploma digital, bem como do(a) Responsável pelo Grupo Técnico de Registros Acadêmicos da Secretaria Geral da Unesp, que fará a sua gestão.
+Artigo 10 - O diploma digital deverá conter, em consonância com a legislação vigente, as assinaturas digitais oriundas dos seguintes certificados:
+I – e-CPF do Reitor ou Vice-Reitor, atestando a conferência de grau com base no cumprimento dos requisitos necessários;
+II – e-CNPJ da IES emissora (Unesp); chancelando institucionalmente a conferência do grau;
+III – e-CPF do Secretário Geral ou, em caso de ausência, do seu substituto(a), atestando o registro do diploma;
+IV – e-CNPJ da IES registradora (Unesp), referendando todo conteúdo anterior com assinatura de arquivamento.
+Artigo 11 – O diploma digital poderá ser anulado nas seguintes hipóteses:
+I – erros de dados;
+II – averbações e apostilamentos de dados pessoais e acadêmicos;
+III – decisões judiciais que caracterizem tal situação.
+Parágrafo único - A URL única do diploma digital anulado deverá indicar e constar, exclusivamente, em consonância com a Lei Geral de Proteção de Dados, seu status como inativo, acompanhado do motivo e data da sua anulação.
+Artigo 12 - O diploma digital passa a integrar os documentos de arquivo da Unesp e deve seguir sua legislação.
+Parágrafo único - O diploma digital deverá ter sua preservação assegurada pela Unesp com o objetivo de garantir sua validade jurídica em todo território nacional, autenticidade, integridade, confiabilidade, disponibilidade, rastreabilidade, irretratabilidade, privacidade e interoperabilidade.
+Artigo 13 – O Grupo Técnico de Registros Acadêmicos da Secretaria Geral, ouvido o Comitê Gestor do SisDip, poderá estabelecer instruções normativas complementares para operacionalização desta Resolução.
+Artigo 14 - A emissão e o registro do diploma digital não ensejam a cobrança de qualquer taxa aos graduados.
+§ 1º - Considerando que os discentes de cursos de graduação possuem acesso permanente ao serviço de e-mail institucional, o(a) diplomado(a) receberá notificação no e-mail institucional contendo o acesso à URL única do seu diploma digital.
+§ 2º - Além da situação prevista no parágrafo anterior, estarão disponíveis aos(às) diplomados(as), nos sistemas institucionais da Unesp, a possibilidade de download do XML do diploma digital e sua RVDD para impressão.
+§ 3º - Quando solicitado pelo(a) diplomado(a), a Unesp poderá fornecer a primeira impressão da RVDD do diploma digital.
+§ 4º - Será permitida a cobrança de taxa quando o(a) diplomado(a) solicitar à Unesp, devidamente justificado, nova impressão da sua RVDD.
+§ 5º - A taxa a que se refere o parágrafo anterior será a mesma praticada para as solicitações de 2ª via de expedição e registro de diplomas da Unesp.
+Artigo 15 - Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+(Proc. 1390-1984-RUNESP)
+Pub. DOE nº 71, de 15/04/2021, p. 58
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

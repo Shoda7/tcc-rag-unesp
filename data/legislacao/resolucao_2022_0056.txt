@@ -1,0 +1,104 @@
+RESOLUÇÃO UNESP Nº 56, DE 01 DE NOVEMBRO DE 2022.
+Estabelece a estrutura curricular do curso de Engenharia de Produção da Faculdade de Engenharia e Ciências do câmpus de Guaratinguetá.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO, nos termos do Despacho 27-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 20-7-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos dos Despachos 17 e 175-2022- CEPE/SG, deliberado pelo CEPE, ad referendum e em sessão de 16-8-2022, respectivamente, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos dos Despachos 507 e 38-2022-Conselho Universitário/SG, deliberado pelo Conselho Universitário, ad referendum e em sessão de 25-8-2022, respectivamente, com fundamento no artigo 18, inciso XVII do Estatuto, baixa a seguinte Resolução:
+Artigo 1º - O currículo pleno do Curso de Engenharia de Produção da Faculdade de Engenharia e Ciências do câmpus de Guaratinguetá será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Curriculares de Extensão Universitária, Estágio Supervisionado, Trabalho de Conclusão de Curso e Atividade Complementares.
+Artigo 2º - O número mínimo de créditos a serem cumpridos para a conclusão do curso são 260 (3.900 horas), dos quais:
+I - 195 créditos (2.925 horas) em Disciplinas Obrigatórias;
+II - 6 créditos (190 horas) em Disciplinas Optativas;
+III - 12 créditos (180 horas) em Estágio Supervisionado;
+IV - 9 créditos (135 horas) destinados ao Trabalho de Conclusão de Curso;
+V - 12 créditos (180 horas) em Atividades Complementares;
+VI - 26 créditos (390 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 3° - O elenco das disciplinas obrigatórias com os respectivos créditos consta no item 1 do anexo da Resolução.
+Artigo 4º - A matrícula será feita por disciplinas, ou conjunto de disciplinas do curso, respeitado o sistema de pré-requisitos estabelecido para o Curso.
+Artigo 5º - O prazo mínimo para integralização do curso é de 5 anos e o máximo de 8 anos.
+Artigo 6º - Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos para os alunos ingressantes a partir de 2023.
+(Proc. 35-1994-vol.8-FEG)
+ANEXO À RESOLUÇÃO UNESP 56-2022
+1 – Disciplinas Obrigatórias – créditos
+Administração da Manutenção Industrial-2
+Administração de Recursos Humanos-2
+Álgebra Linear-4
+Algoritmos e Introdução à Programação-4
+Atividades Integradoras em Engenharia de Produção I-3
+Atividades Integradoras em Engenharia de Produção II-3
+Atividades Integradoras em Engenharia de Produção III-2
+Cálculo Diferencial e Integral I-4
+Cálculo Diferencial e Integral II-4
+Cálculo Integral e Diferencial III-4
+Cálculo Numérico e Computacional-2
+Ciências do Ambiente-2
+Controle da Qualidade-3
+Desenho Técnico I-2
+Desenho Técnico II-2
+Desenho Técnico Mecânico-2
+Dinâmica-2
+Direito e Cidadania-2
+Economia I-2
+Economia II-2
+Elaboração e avaliação de projetos socioambientais-2
+Elementos de Máquinas-4
+Eletricidade Básica-4
+Empreendedorismo-2
+Engenharia Econômica-2
+Ergonomia-2
+Estática-4
+Estatística I-3
+Estatística II-3
+Estratégia nas organizações-2
+Estrutura dos Materiais-2
+Fenômenos de Transporte-4
+Física Experimental I-1
+Física Experimental II-1
+Física Experimental III-1
+Física I-4
+Física II-4
+Física III-4
+Física IV-2
+Fundamentos de Administração-2
+Geometria Analítica-4
+Gestão Ambiental Empresarial-3
+Gestão da Qualidade-3
+Gestão de Custos-3
+Gestão de Projetos-2
+Higiene e Segurança do Trabalho-2
+Introdução à Engenharia de Produção I-2
+Introdução à Engenharia de Produção II-2
+Introdução à Extensão Universitária-3
+Introdução à Termodinâmica-2
+Laboratório de Propriedades Mecânicas dos Materiais-1
+Logística-3
+Manufatura avançada-2
+Máquinas Térmicas e de Fluxo-4
+Metodologia Científica I-2
+Metodologia Científica II-2
+Métodos para o TCC 2-2
+Métodos para o TCC I-2
+Pesquisa Operacional I-2
+Pesquisa Operacional II-2
+Planejamento de experimentos-3
+Planejamento e Controle da Produção I-2
+Planejamento e Controle da Produção II-2
+Planejamento e Gestão de Marketing-2
+Projeto de Produto-2
+Projeto de Unidades Produtivas-2
+Propriedades Mecânicas dos Materiais-2
+Psicologia Organizacional e do Trabalho-2
+Química Fundamental Experimental-1
+Química Fundamental-4
+Resistência de Materiais-4
+Simulação de Sistemas-2
+Sistemas de Informações Gerenciais I-2
+Sistemas de Informações Gerenciais II-2
+Sistemas de produção-2
+Sistemas integrados de gestão-2
+Sustentabilidade e Engenharia-2
+Tópicos Avançados em Programação-2
+Tópicos em Manufatura-4
+2 – Disciplinas Optativas – créditos
+Optativa I-2
+Optativa II-2
+Optativa III-2
+Pub. DOE nº 220, de 02/11/2022, p. 139
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

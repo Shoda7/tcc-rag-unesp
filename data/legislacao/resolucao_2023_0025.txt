@@ -1,0 +1,72 @@
+RESOLUÇÃO UNESP Nº 25, DE 23 DE FEVEREIRO DE 2023.
+Estabelece a estrutura curricular do Curso de Bacharelado em Ciências da Computação do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 67-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 6-10-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 288-2022-CEPE/SG, tendo em vista o deliberado pelo CEPE, em sessão de 8-11-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso de Bacharelado em Ciências da Computação do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro, será integrado por Disciplinas Obrigatórias, Estágio Supervisionado ou Iniciação Científica, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Artigo 2º -
+O número mínimo de créditos para integralização do curso é de 214 créditos (3.210 horas), da seguinte forma:
+I -
+164 créditos (2.460 horas) em disciplinas obrigatórias;
+II -
+16 créditos (240 horas) em Estágio Supervisionado;
+III -
+12 créditos (180 horas) em Atividades Complementares;
+IV -
+22 créditos (330 horas) em Atividades Curriculares de Extensão Universitária.
+Artigo 3º -
+A matrícula será feita por disciplinas, ou conjunto de disciplinas do curso, respeitando o sistema de pré-requisitos estabelecido para o curso.
+Artigo 4º -
+O prazo para integralização do curso no período integral é de, no mínimo, 4 anos e, no máximo, 6 anos; no curso período noturno prazo para integralização é de, no mínimo, 4,5 anos, e no máximo, 7 anos.
+Artigo 5º -
+Esta Resolução entra em vigor na data de sua publicação, produzindo efeitos aos alunos ingressantes a partir do ano letivo de 2023.
+(Proc. 1036-1982-Vol.7-IGCE)
+(Republicada por ter saído com incorreções)
+ANEXO À RESOLUÇÃO UNESP 25-2023
+Disciplinas Obrigatórias – Créditos (Integral e Noturno)
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação I 4
+Algoritmos e Técnicas de Programação II 4
+Análise de Algoritmos 4
+Arquitetura e Organização de Computadores 4
+Banco de Dados I 4
+Banco de Dados II 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Numérico 4
+Circuitos Digitais 4
+Compiladores 4
+Computação Gráfica 4
+Computação Pervasiva e Ubíqua 4
+Comunicação Técnica e Científica 4
+Conceitos de Linguagens de Programação 4
+Desenvolvimento de Software para Web 4
+Eletrônica para Computação 4
+Engenharia de Software I 4
+Engenharia de Software II 4
+Estruturas de Dados I 4
+Estruturas de Dados II 4
+Fundamentos Matemáticos para Computação 4
+Geometria Analítica e Vetores 4
+Gerenciamento de Projetos 4
+Grafos e Aplicações 4
+Inteligência Artificial 4
+Introdução à Ciência da Computação 2
+Introdução à Programação Paralela e Distribuída 4
+Laboratório de Projetos Digitais 4
+Linguagens Formais e Autômatos 4
+Lógica Matemática 4
+Mineração de Dados e Aprendizado de Máquina 4
+Modelagem e Avaliação de Desempenho de Sistemas Computacionais 4
+Probabilidade e Estatística I 4
+Probabilidade e Estatística II 4
+Programação Orientada a Objetos 4
+Redes de Computadores 4
+Sistemas Operacionais 4
+Pub. DOE nº 44, de 03/03/2023, p. 74
+Rep. DOE nº 42, de 27/07/2023, p. 33
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

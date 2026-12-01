@@ -1,0 +1,101 @@
+RESOLUÇÃO UNESP Nº 105, DE 18 DE OUTUBRO DE 2023.
+Estabelece a estrutura curricular do curso de Engenharia Cartográfica e de Agrimensura da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 131-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 349-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O currículo do Curso de Engenharia Cartográfica e de Agrimensura da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Obrigatório, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único
+- O número mínimo de créditos a ser integralizado será de 269 créditos (4.035 horas).
+Artigo 2º
+- O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Artigo 3º
+- O aluno deverá cumprir:
+I
+- 227 créditos (3.405 horas) em disciplinas obrigatórias;
+II
+- 6 créditos (90 horas) em disciplinas optativas;
+III
+- 11 créditos (165 horas) no Estágio Curricular Obrigatório;
+IV
+- 16 créditos (240 horas) no Trabalho de Conclusão de Curso;
+V
+- 2 créditos (30 horas) em Atividades Complementares;
+VI
+- 27 créditos (405 horas) Atividades Curriculares de Extensão Universitária, sendo 20 créditos (300 horas) inseridos em outros componentes curriculares.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º
+- O prazo de integralização do curso será de no mínimo cinco anos e no máximo oito anos.
+Artigo 6º
+- Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos ingressantes a partir de 2023.
+(Proc. 553-1979-vol. 4-FCT)
+ANEXO À RESOLUÇÃO UNESP 105-2023
+I - DISCIPLINAS OBRIGATÓRIAS - CRÉDITOS
+Administração 4
+Ajustamento de Observações I 4
+Ajustamento de Observações II 4
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação I 4
+Algoritmos e Técnicas de Programação II 4
+Astronomia Geodésica 4
+Banco de Dados Geográficos 4
+Batimetria 4
+Cadastro Territorial Multifinalitário 4
+Cálculo I 4
+Cálculo II 4
+Cálculo III 4
+Cálculo IV 4
+Cálculo Numérico 4
+Cartografia Temática 4
+Cartografia Topográfica 4
+Ciências do Ambiente 4
+Desenho Técnico 4
+Desenho Topográfico 3
+Direito e Fundiário Legislação Territorial 4
+Economia 2
+Ética e Exercício Profissional 2
+Física Aplicada à Engenharia 4
+Física I 4
+Física II 4
+Fotogrametria I 4
+Fotogrametria II 4
+Fotogrametria III 4
+Fotogrametria IV 4
+Fundamentos de Matemática para a Engenharia Cartográfica e de Agrimensura 4
+Geodésia I 4
+Geodésia II 4
+Geodésia III 4
+Geologia e Geomorfologia 4
+Geometria Analítica 4
+Geoprocessamento e Análise Espacial 4
+Introdução à Engenharia Cartográfica e de Agrimensura 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Levantamentos Topográficos e Geodésicos I 4
+Levantamentos Topográficos e Geodésicos II 4
+Parcelamento do Solo 4
+Planejamento e Elaboração de Projeto 2
+Probabilidade e Estatística I 4
+Probabilidade e Estatística II 4
+Processamento Digital de Imagens 4
+Projeções Cartográficas I 4
+Projeções Cartográficas II 4
+Projeto Extensionista de Engenharia 4
+Projeto Geométrico de Obras Viárias 4
+Química Geral e Experimental 4
+Saneamento Básico e Ambiental 4
+Sensores Ativos 4
+Sensoriamento Remoto I 4
+Sensoriamento Remoto II 4
+Sensoriamento Remoto III 4
+Sistema de Informação Geográfica 4
+Topografia I 4
+Topografia II 4
+II – ESTÁGIO CURRICULAR OBRIGATÓRIO – 11 CRÉDITOS
+III – TRABALHO DE CONCLUSÃO DE CURSO/PROJETO FINAL – 16 CRÉDITOS
+IV - ATIVIDADES COMPLEMENTARES – 2 CRÉDITOS
+Pub. DOE nº 105, de 30/10/2023, p. 69
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

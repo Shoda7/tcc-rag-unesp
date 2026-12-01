@@ -1,0 +1,100 @@
+RESOLUÇÃO UNESP Nº 90, DE 04 DE SETEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia Eletrônica e de Telecomunicações da Faculdade de Engenharia do Câmpus de São João da Boa Vista.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 105-2022-CCG/SG, tendo em vista o deliberado pela CCG, na sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+, do Estatuto, nos termos do Despacho 342-2022-CEPE/SG, na sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso de Engenharia Eletrônica e de Telecomunicações da Faculdade de Engenharia do Câmpus de São João da Boa Vista, é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso, Estágio Supervisionado Obrigatório e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+O número mínimo de créditos a ser integralizado no curso a que se refere o
+caput
+do artigo, é de 265 créditos (3.975 horas).
+Artigo 2º -
+O aluno deverá integralizar:
+I -
+210 créditos (3.150 horas) em Disciplinas Obrigatórias;
+II -
+10 créditos (150 horas) em Disciplinas Optativas;
+III -
+4 créditos (60 horas) referentes ao Trabalho de Conclusão de Curso;
+IV -
+11 créditos (165 horas) referentes ao Estágio Supervisionado Obrigatório;
+V -
+26 créditos (390 horas) em Atividades Curriculares de Extensão Universitária;
+VI -
+4 créditos (60 horas) em Atividades Complementares.
+Artigo 3º -
+A matrícula é feita por disciplinas, respeitado o limite de créditos semestrais previsto para o curso.
+Artigo 4º -
+O elenco de componentes curriculares obrigatórios e respectivos créditos constam do Anexo a esta Resolução.
+Artigo 5º -
+O prazo de integralização do Curso de Engenharia Eletrônica e de Telecomunicações é de, no mínimo, 5 anos e, no máximo, 8 anos.
+Artigo 6º -
+Esta Resolução entra em vigor na data de sua publicação, produzindo efeitos aos ingressantes a partir de 2023.
+(Proc. 319-2023-Vol.3-FESJBV)
+ANEXO À RESOLUÇÃO UNESP 90-2023
+I - Disciplinas Obrigatórias - Créditos
+Administração 2
+Álgebra Linear 4
+Antenas 6
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 3
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico 3
+Ciências do Ambiente 2
+Ciências Jurídicas e Sociais 2
+Circuitos Digitais 6
+Circuitos Elétricos I 4
+Circuitos Elétricos II 6
+Comunicações Ópticas 6
+Comunicações Sem Fio 4
+Controle Linear 4
+Conversão de Energia 5
+Desenho Técnico 3
+Dispositivos de Microondas 6
+Economia 2
+Eletromagnetismo 4
+Eletrônica de Potência 5
+Eletrônica I 6
+Eletrônica II 6
+Empreendedorismo e Inovação 2
+Engenharia de Segurança 2
+Estágio Curricular 11
+Estatística e Probabilidade 4
+Fenômenos de Transporte 4
+Física I 4
+Física II 4
+Física III 4
+Geometria Analítica 4
+Introdução à Engenharia Eletrônica e de Telecomunicações 2
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Laboratório de Química Geral 2
+Matemática Aplicada à Engenharia 4
+Materiais Elétricos 2
+Mecânica e Resistência dos Materiais 4
+Microprocessadores 6
+Ondas e Linhas 6
+Processamento Digital de Sinais 4
+Processos Estocásticos 2
+Programação para Engenharia 3
+Projetos de Redes de Telecomunicações 2
+Propagação de Ondas Eletromagnéticas 4
+Química Geral 4
+Redes de Computadores e Internet 6
+Redes de Telecomunicações 4
+Sinais e Sistemas 4
+Sistemas de Comunicações Analógicos 6
+Sistemas de Comunicações Digitais 6
+Teoria da Informação e Codificação 4
+II - Disciplinas Optativas - 10 Créditos
+III - Trabalho de Conclusão de Curso - 4 Créditos
+Pub. DOE nº 73, de 12/09/2023, p. 118
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

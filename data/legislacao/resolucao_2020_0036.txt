@@ -1,0 +1,109 @@
+RESOLUÇÃO UNESP Nº 36, DE 09 DE JULHO DE 2020.
+Alterada pela Resolução  36/2023
+Estabelece a estrutura curricular do Curso de Matemática – Licenciatura da Faculdade de Engenharia do câmpus de Ilha Solteira.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 61-2020-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 16-4-2020, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 126-2020 - CEPE/SG, deliberado pelo CEPE, em sessão de 12-5-2020, com fundamento no artigo 24, inciso VIII do Estatuto; nos termos do Despacho 57-2020 -CO/SG, deliberado pelo Conselho Universitário, em sessão de 25-6-2020, com fundamento no artigo 18, inciso XVII, do Estatuto baixa a seguinte RESOLUÇÃO:
+Art. 1º - O Currículo pleno do Curso de Matemática – Licenciatura da Faculdade de Engenharia do câmpus de Ilha Solteira será integrado por Disciplinas Obrigatórias; Disciplinas Optativas; Estágio Curricular Supervisionado e Atividades Teórico-práticas de Aprofundamento.
+Artigo 1º - O Currículo pleno do Curso de Matemática – Licenciatura da Faculdade de Engenharia do câmpus de Ilha Solteira será integrado por Disciplinas Obrigatórias; Disciplinas Optativas; Estágio Curricular Supervisionado, Atividades Teórico-práticas de Aprofundamento e Atividade Curriculares de Extensão Universitária.
+(Alterado pela Resolução 36/2023)
+Parágrafo único - O número mínimo de créditos a ser integralizado será de 216 créditos (3.240 horas).
+Art. 2º - O elenco de Conteúdos Obrigatórios e respectivos créditos constarão do anexo a esta resolução.
+Art. 3º - O aluno deverá cumprir:
+I - 162 créditos (2.430 horas) em disciplinas obrigatórias;
+II - 12 créditos (180 horas) em disciplinas optativas;
+III - 28 créditos (420 horas) no Estágio Curricular Supervisionado, inseridos nas disciplinas "Prática de Ensino de Matemática e Estágio Supervisionado I", "Prática de Ensino de Matemática e Estágio Supervisionado II", "Prática de Ensino de Matemática e Estágio Supervisionado III" e "Prática de Ensino de Matemática e Estágio Supervisionado IV";
+IV - 14 créditos (210 horas) em Atividades Teórico-práticas de Aprofundamento.
+I - 150 créditos (2.250 horas) em disciplinas obrigatórias;
+II - 8 créditos (120 horas) em disciplinas optativas;
+III - 28 créditos (420 horas) no Estágio Curricular Supervisionado, inseridos nas disciplinas "Prática de Ensino de Matemática e Estágio Supervisionado I", "Prática de Ensino de Matemática e Estágio Supervisionado II", "Prática de Ensino de Matemática e Estágio Supervisionado III" e "Prática de Ensino de Matemática e Estágio Supervisionado IV";
+IV - 14 créditos (210 horas) em Atividades Teórico-práticas de Aprofundamento;
+V - 22 créditos (330 horas) em Atividade Curriculares de Extensão Universitária, sendo 16 créditos (240 horas) em Atividades de Extensão I, II, III e IV e 6 créditos (90 horas) em Atividades Teórico-práticas de Aprofundamento.
+(Alterado pela Resolução 36/2023)
+Art. 4º - A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Art. 5° - O prazo de integralização do curso será de no mínimo quatro anos e no máximo seis anos.
+Art. 6° - Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos ingressantes a partir de 2019.
+(Proc. 288-1998, vol. 5-FEIS)
+ANEXO À RESOLUÇÃO UNESP 36-2020
+I - Disciplinas Obrigatórias/ Créditos
+Geometria Analítica Plana 4
+Álgebra Elementar 4
+Álgebra Linear I 4
+Álgebra Linear II 4
+Análise Real I 4
+Análise Real II 4
+Cálculo Diferencial e Integral I 6
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Numérico 4
+Conteúdos e Didáticas de Libras e Educação Inclusiva 4
+Desenho Geométrico e Geometria Descritiva 4
+Didática 4
+Didática da Matemática 4
+Educação, Sociedade e Cultura 4
+Equações Diferenciais Ordinárias 4
+Estruturas Algébricas I 4
+Estruturas Algébricas II 4
+Funções de uma Variável Complexa 4
+Fundamentos de Educação Matemática 4
+Fundamentos de Física I 4
+Fundamentos de Física II 4
+Geometria Analítica Espacial 4
+Geometria Euclidiana 6
+História da Matemática 6
+Introdução à Ciência da Computação e às Tecnologias Interativas 4
+Introdução à Teoria dos Números 4
+Investigação sobre a Prática Docente I  4
+Investigação sobre a Prática Docente II  4
+Investigação sobre a Prática Docente III 4
+Matemática Elementar 4
+Metodologia do Ensino da Matemática 4
+Novas Tecnologias Aplicadas ao Ensino da Matemática 4
+Políticas Educacionais no Brasil 4
+Probabilidade e Estatística I 4
+Probabilidade e Estatística II 4
+Psicologia do Desenvolvimento e da Aprendizagem 4
+II - Disciplinas Optativas/ Créditos
+Optativa do Grupo de Disciplinas Didático-Pedagógicas  8
+Optativa  4
+ANEXO À RESOLUÇÃO UNESP 36-2020
+I - Disciplinas Obrigatórias/ Créditos
+Geometria Analítica Plana 4
+Álgebra Elementar 4
+Álgebra Linear I 4
+Álgebra Linear II 4
+Análise Real I 4
+Análise Real II 4
+Cálculo Diferencial e Integral I 6
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Numérico 4
+Conteúdos e Didáticas de Libras e Educação Inclusiva 4
+Desenho Geométrico e Geometria Descritiva 4
+Didática 4
+Didática da Matemática 4
+Educação, Sociedade e Cultura 4
+Equações Diferenciais Ordinárias 4
+Estruturas Algébricas I 4
+Estruturas Algébricas II 4
+Fundamentos de Física I 4
+Geometria Analítica Espacial 4
+Geometria Euclidiana 4
+História da Matemática 4
+Introdução à Ciência da Computação e às Tecnologias Interativas 4
+Introdução à Teoria dos Números 4
+Investigação sobre a Prática Docente I 4
+Investigação sobre a Prática Docente II 4
+Investigação sobre a Prática Docente III 4
+Matemática Elementar 4
+Metodologia do Ensino da Matemática 4
+Novas Tecnologias Aplicadas ao Ensino da Matemática 4
+Políticas Educacionais no Brasil 4
+Probabilidade e Estatística I 4
+Probabilidade e Estatística II 4
+Psicologia do Desenvolvimento e da Aprendizagem 4
+II - Disciplinas Optativas/ Créditos
+Optativa do Grupo de Disciplinas Didático-Pedagógicas 8
+Optativa 4
+(Alterado pela Resolução 36/2023)
+Pub. DOE nº 136, de 10/07/2020, p. 25
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

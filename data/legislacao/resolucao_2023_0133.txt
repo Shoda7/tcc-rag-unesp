@@ -1,0 +1,80 @@
+RESOLUÇÃO UNESP Nº 133, DE 17 DE NOVEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Ciência da Computação do Instituto de Biociências, Letras e Ciências Exatas do câmpus de São José do Rio Preto.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 132-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 350-2022-CEPE/SG,
+ad referendum
+do CEPE em 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O Currículo Pleno do Curso de Ciência da Computação do Instituto de Biociências, Letras e Ciências Exatas do câmpus de São José do Rio Preto será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Complementares, Trabalho de Conclusão de Curso e Atividades Curriculares de Extensão Universitária.
+Parágrafo único
+- O número mínimo de créditos a ser integralizado será de 216 (3.240 horas).
+Artigo 2º
+- O estudante deverá cumprir:
+I -
+152 créditos (2.280 horas) em Disciplinas Obrigatórias;
+II -
+16 créditos (240 horas) em Disciplinas Optativas;
+III -
+16 créditos (240 horas) relativas ao Trabalho de Conclusão de Curso;
+IV -
+10 créditos (150 horas) em Atividades Complementares;
+V -
+22 créditos (330 horas) em Atividades Curriculares de Extensão Universitária.
+Parágrafo único
+- Os componentes curriculares obrigatórios do curso constam do Anexo à Resolução.
+Artigo 3º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 4º
+- O prazo de integralização do Curso de Ciência da Computação será de no mínimo quatro e de no máximo seis anos.
+Artigo 5°
+- Esta resolução entra em vigor na data de sua publicação, retroagindo seus efeitos aos ingressantes em 2023.
+(Proc. 3531-1986-Vol.7-IBILCE)
+ANEXO À RESOLUÇÃO UNESP 133-2023
+I - Disciplinas Obrigatórias / Créditos
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação I 6
+Algoritmos e Técnicas de Programação II 6
+Arquitetura de Computadores 4
+Banco de Dados I 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Numérico 6
+Circuitos Digitais 4
+Compiladores 4
+Computação Gráfica 4
+Engenharia de Software I 4
+Estrutura de Dados I 6
+Estrutura de Dados II 6
+Física I 4
+Geometria Analítica e Vetores 4
+Inteligência Artificial 4
+Interface Humano-Computador 4
+Introdução à Ciência da Computação 2
+Laboratório de Circuitos Digitais 4
+Laboratório de Linguagens de Montagem 4
+Linguagens de Programação 4
+Linguagens Formais e Autômatos 4
+Lógica Matemática 4
+Matemática Discreta 4
+Metodologia Científica 2
+Organização de Computadores 4
+Otimização Linear Contínua 4
+Probabilidade e Estatística 4
+Processamento de Imagens 4
+Programação Concorrente e Paralela 4
+Programação Orientada a Objetos 6
+Projeto e Análise de Algoritmos 4
+Redes de Computadores I 4
+Sistemas Operacionais 4
+Teoria dos Grafos 4
+II - Disciplinas Optativas - 16 Créditos
+III - Trabalho de Conclusão de Curso - 16 Créditos
+Trabalho de Conclusão de Curso (Disciplina Anual) 16
+Pub. DOE nº 120, de 24/11/2023, p. 56
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

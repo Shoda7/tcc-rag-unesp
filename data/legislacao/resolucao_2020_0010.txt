@@ -1,0 +1,123 @@
+RESOLUÇÃO UNESP Nº 10, DE 21 DE JANEIRO DE 2020.
+Alterada pela Resolução  76/2023
+Estabelece a estrutura curricular do Curso de Estatística da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente
+O Reitor da Universidade Estadual Paulista “Júlio de Mesquita Filho” - Unesp, de acordo com o inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 86-2019-CCG-SG, tendo em vista o deliberado pela CCG, em sessão de 10-10-2019, com fundamento no artigo 24A, inciso II, alínea b, do Estatuto; nos termos do Despacho 246-2019-CEPE-SG, deliberado pelo CEPE, em sessão de 29-10-2019, com fundamento no artigo 24, inciso VIII, do Estatuto; nos termos do Despacho 271-2019-CO-SG, deliberado pelo Conselho Universitário, em sessão de 18-12-2019, com fundamento no artigo 18, inciso XVII do Estatuto, baixa a seguinte Resolução:
+Artigo 1º - O currículo pleno do Curso de Estatística, da Faculdade de Ciências e Tecnologia de Presidente Prudente, é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso (TCC) e Atividades Complementares.
+Artigo 1º - O Currículo pleno do Curso de Estatística da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso (TCC), Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+(Alterado pela Resolução 76/2023)
+Artigo 2º - O número mínimo de créditos a ser integralizado no curso será de 200 (3000 horas).
+Artigo 2º - O número mínimo de créditos a ser integralizado no curso é de 200 (3.000 horas).
+(Alterado pela Resolução 76/2023)
+Parágrafo único - Dos créditos acima o aluno deverá cumprir:
+I - 152 créditos (2280 horas) em Disciplinas Obrigatórias;
+II - 24 créditos (360 horas) em Disciplinas Optativas;
+III - 12 créditos (180 horas) em Trabalho de Conclusão de Curso;
+IV - 12 créditos (180 horas) em Atividades Complementares.
+I - 144 créditos (2.160 horas) em Disciplinas Obrigatórias;
+II - 20 créditos (300 horas) em Disciplinas Optativas;
+III - 12 créditos (180 horas) em Trabalho de Conclusão de Curso;
+IV - 4 créditos (60 horas) em Atividades Complementares;
+V - 20 créditos (300 horas) em Atividades Curriculares de Extensão Universitária.
+(Alterado pela Resolução 76/2023)
+Artigo 3º - A matrícula será feita por disciplina ou conjunto de disciplinas, respeitados os pré e correquisitos estabelecidos para o curso.
+Artigo 4º - O número máximo de créditos a ser cumprido pelo aluno em cada período letivo será estabelecido pela Congregação.
+Artigo 5º - O prazo de integralização do curso de Estatística será de, no mínimo, 4 anos e, no máximo, 6.
+Artigo 6º - O elenco das disciplinas obrigatórias com os respectivos créditos consta do Anexo desta Resolução.
+Artigo 7º - Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos às turmas ingressantes a partir de 2017.
+(Proc. 658-1982-vol. 4-FCT)
+Anexo à Resolução Unesp-10, de 21-1-2020.
+Disciplinas Obrigatórias – Créditos
+Álgebra Elementar 4
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação I 4
+Algoritmos e Técnicas de Programação II 4
+Amostragem I 4
+Amostragem II 4
+Análise de Regressão 4
+Análise de Séries Temporais 4
+Análise de Sobrevivência e Confiabilidade 4
+Análise Exploratória de Dados 4
+Análise Multivariada I 4
+Análise Multivariada II 4
+Bancos de Dados Não Convencionais 4
+Cálculo de Probabilidades 4
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico Computacional 4
+Computação Aplicada à Estatística 4
+Controle Estatístico do Processo 4
+Estatística Não-Paramétrica 4
+Fundamentos de Matemática 4
+Geometria Analítica e Vetores I 4
+Geometria Analítica e Vetores II 4
+Inferência Bayesiana 4
+Inferência Estatística I 4
+Inferência Estatística II 4
+Introdução à Estatística 4
+Laboratório de Estatística 4
+Modelos Lineares Generalizados 4
+Planejamento de Experimento I 4
+Probabilidade I 4
+Probabilidade II 4
+Processos Estocásticos 4
+Projeto de TCC 4
+Simulação Estatística 4
+Teoria das Matrizes para Estatística 4
+Anexo à Resolução Unesp-10, de 21-1-2020.
+I - Disciplinas Obrigatórias – Créditos
+Algoritmos e Técnicas de Programação I 4
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação II 4
+Amostragem I 4
+Amostragem II 4
+Análise de Sobrevivência e Confiabilidade 4
+Análise Exploratória de Dados 4
+Análise Multivariada I 4
+Análise Multivariada II 4
+Análises de Séries Temporais 4
+Banco de Dados Não Convencionais 4
+Cálculo II 4
+Cálculo III 4
+Cálculo de Probabilidades 4
+Cálculo I 4
+Cálculo IV 4
+Cálculo Numérico Computacional 4
+Computação Aplicada à Estatística 4
+Controle Estatístico do Processo 4
+Estatística Não-Paramétrica 4
+Fundamentos de Matemática 4
+Geometria Analítica 4
+Inferência Bayesiana 4
+Inferência Estatística I 4
+Inferência Estatística II 4
+Introdução a Ciência de Dados 4
+Laboratório de Estatística 4
+Matemática Discreta 4
+Modelos de Regressão 4
+Modelos Lineares Generalizados 4
+Planejamento de Experimento 4
+Probabilidade I 4
+Probabilidade II 4
+Processos Estocásticos 4
+Simulação Estatística 4
+Teoria de Matrizes para Estatística 4
+II - Disciplinas Optativas – créditos
+Optativa I 4
+Optativa II 4
+Optativa III 4
+Optativa IV 4
+Optativa V 4
+III - Trabalho de Conclusão de Curso – créditos
+Trabalho de Conclusão de Curso I 6
+Trabalho de Conclusão de Curso II 6
+IV - Atividades Curriculares de Extensão Universitária – créditos
+Metodologia Científica e Extensão 4
+Projeto integrador I 8
+Projeto integrador II 8
+V - Atividades Complementares – 4 créditos
+(Alterado pela Resolução 76/2023)
+Pub. DOE nº 14, de 22/01/2020, p. 45
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

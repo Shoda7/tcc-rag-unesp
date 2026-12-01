@@ -1,0 +1,112 @@
+RESOLUÇÃO UNESP Nº 91, DE 04 DE SETEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Física - Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 100-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+, do Estatuto; nos termos do Despacho 339-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O Currículo pleno do Curso de Física - Bacharelado e Licenciatura do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro é integrado por Disciplinas Obrigatórias do Núcleo Comum; Disciplinas Obrigatórias Específicas para o Bacharelado; Disciplinas Obrigatórias Específicas para a Licenciatura; Disciplinas Optativas; Estágio Supervisionado; Atividades Complementares; Atividades Teórico-práticas de Aprofundamento e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+O número mínimo de créditos a ser integralizado é de 200 créditos (3.000 horas) para a modalidade Bacharelado e de 220 créditos (3.300 horas) para a modalidade Licenciatura.
+Artigo 2º -
+O elenco de Conteúdos Obrigatórios e respectivos créditos constam do Anexo a esta Resolução.
+Artigo 3º -
+O aluno da modalidade Bacharelado deve cumprir:
+I -
+188 créditos (2.820 horas) em Disciplinas Obrigatórias;
+II -
+8 créditos (120 horas) em Disciplinas Optativas;
+III -
+4 créditos (60 horas) em Atividades Complementares;
+IV -
+20 créditos (300 horas) em Atividades Curriculares de Extensão Universitária, inseridas em Disciplinas Obrigatórias.
+Artigo 4º -
+O aluno da modalidade Licenciatura deve cumprir:
+I -
+170 créditos (2.550 horas) em Disciplinas Obrigatórias;
+II -
+8 créditos (120 horas) em Disciplinas Optativas;
+III -
+28 créditos (420 horas) referentes ao Estágio Supervisionado;
+IV -
+14 créditos (210 horas) em Atividades Teórico-práticas de Aprofundamento;
+V -
+22 créditos (330 horas) em Atividades Curriculares de Extensão Universitária, inseridas em Disciplinas Obrigatórias.
+Artigo 5º -
+A matrícula é feita por disciplinas ou conjunto de disciplinas do curso.
+Artigo 6º -
+O prazo de integralização do curso é de, no mínimo, 4 anos e, no máximo, 6 anos.
+Artigo 7º -
+Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos aos ingressantes a partir de 2023.
+(Proc. 92-1977-Vol.8-IGCE)
+(Republicada por ter saído com incorreções)
+ANEXO À RESOLUÇÃO UNESP 91-2023
+I - DISCIPLINAS OBRIGATÓRIAS DO NÚCLEO COMUM - CRÉDITOS
+Álgebra Linear 4
+Cálculo I 6
+Cálculo II 6
+Cálculo III 6
+Cálculo IV 6
+Cálculo Numérico 4
+Computação Básica 4
+Física I 6
+Física II 6
+Física III 6
+Física IV 6
+História da Física 4
+Laboratório de Estrutura da Matéria I 4
+Laboratório de Estrutura da Matéria II 4
+Laboratório de Física I 4
+Laboratório de Física II 4
+Laboratório de Física III 4
+Laboratório de Física IV 4
+Mecânica Clássica I 4
+Projetos Integradores - Física e Sociedade I 4
+Projetos Integradores - Física e Sociedade II 4
+Projetos Integradores - Física e Sociedade III 4
+Projetos Integradores - Física e Sociedade IV 4
+Projetos Integradores - Física e Sociedade V 4
+Química Geral e Inorgânica 4
+Química Orgânica e Analítica 4
+Termodinâmica e Física Estatística 4
+Trabalho de Conclusão de Curso (TCC) I 1
+Trabalho de Conclusão de Curso (TCC) II 1
+Trabalho de Conclusão de Curso (TCC) III 2
+Vetores e Geometria Analítica 4
+II - DISCIPLINAS OBRIGATÓRIAS ESPECÍFICAS DO BACHARELADO - CRÉDITOS
+Eletromagnetismo 8
+Eletrônica Básica 4
+Estrutura da Matéria I 4
+Estrutura da Matéria II 4
+Física do Estado Sólido 4
+Física Estatística 4
+Física Matemática 8
+Física Matemática Aplicada 4
+Física Nuclear e de Partículas 4
+Mecânica Analítica 4
+Mecânica Clássica II 4
+Mecânica Quântica 8
+III - DISCIPLINAS OBRIGATÓRIAS ESPECÍFICAS DA LICENCIATURA - CRÉDITOS
+Didática 4
+Filosofia da Educação 2
+Fundamentos de Eletromagnetismo 4
+Fundamentos de Estrutura da Matéria 4
+História da Educação 2
+Instrumentação para o Ensino de Física 12
+Libras, Educação Especial e Inclusiva 4
+Política Educacional 4
+Projetos Integradores - Física e Sociedade VI 2
+Projetos Integradores - Física no Cotidiano I 2
+Projetos Integradores - Física no Cotidiano II 2
+Psicologia da Educação 4
+Sociologia da Educação 2
+Prática de Ensino de Física e Estágio Supervisionado I 4
+Prática de Ensino de Física e Estágio Supervisionado II 24
+Pub. DOE nº 73, de 12/09/2023, p. 119
+Rep. DOE nº 109, de 7/11/2023, p. 154
+Rep. DOE nº 27, de 8/02/2024, p. 60
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

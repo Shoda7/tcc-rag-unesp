@@ -1,0 +1,78 @@
+RESOLUÇÃO UNESP Nº 05, DE 24 DE FEVEREIRO DE 2025.
+Altera a Resolução Unesp nº 39/2019, que estabelece a estrutura curricular do Curso de Bacharelado em Sistemas de Informação, da Faculdade de Ciências do Câmpus de Bauru.
+A
+REITORA DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO” - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, artigo 24, do Regimento Geral, nos termos do Despacho nº 8/2023-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 26/01/2023, com fundamento no artigo 24 A, inciso II, alínea b, do Estatuto; nos termos do Despacho nº 10/2023-CEPE/SG, deliberado pelo CEPE,
+ad referendum
+e do Despacho nº 48/2023 - CEPE/SG, deliberado pelo CEPE, em sessão de 14/02/2023, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O
+caput
+do Artigo 1º da Resolução Unesp nº 39/2019 passa a vigorar com a seguinte redação:
+"Artigo 1º - O currículo pleno do Curso de Bacharelado em Sistemas de Informação é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Complementares, Atividades Curriculares de Extensão Universitária e Trabalho de Conclusão de Curso."
+Artigo 2º
+- O Artigo 2º da Resolução Unesp nº 39/2019 passa a vigorar com a seguinte redação:
+“Artigo 2º - O aluno deve cumprir:
+I - 138 créditos (2.070 horas) em Disciplinas Obrigatórias;
+II - 8 créditos (120 horas) em Disciplinas Optativas;
+III - 20 créditos (300 horas) em Atividades Complementares;
+IV - 14 créditos (210 horas) correspondentes ao Trabalho de Conclusão de Curso;
+V - 20 créditos (300 horas) em Atividades Curriculares de Extensão Universitária, sendo 4 créditos (60 horas) inseridos na Disciplina Obrigatória de Extensão Universitária."
+Artigo 3º
+- O Artigo 3º da Resolução Unesp nº 39/2019 passa a vigorar com a seguinte redação:
+“Artigo 3º - O prazo de integralização do Curso de Bacharelado em Sistemas de Informação é de, no mínimo, 4 anos e de, no máximo, 6 anos.”
+Artigo 4º
+- O Anexo da Resolução Unesp nº 39/2019 passa a vigorar com a redação do Anexo à presente Resolução.
+Artigo 5º
+- Esta resolução entra em vigor na data de sua publicação, produzindo seus efeitos para os ingressantes no curso a partir de 2023.
+(Processo nº 2949/1991 - Vol. 5 - FC).
+(Republicada por ter saído com incorreções).
+ANEXO À RESOLUÇÃO UNESP Nº 5, DE 24 DE FEVEREIRO DE 2025
+I – Disciplinas Obrigatórias – Créditos
+Administração de Empresas 4
+Álgebra Linear 4
+Algoritmos I 4
+Algoritmos II 4
+Arquitetura de Computadores 4
+Banco de Dados I 4
+Banco de Dados II 4
+Cálculo I 4
+Cálculo II 4
+Direito, Legislação e Ética 4
+Empreendedorismo 4
+Engenharia de Software I 4
+Engenharia de Software II 4
+Engenharia Econômica 4
+Estratégias de Sistemas de Informação 4
+Estruturas de Dados I 4
+Estruturas de Dados II 4
+Fundamentos de Sistemas de Informação 4
+Fundamentos e Metodologia da Extensão Universitária 4
+Geometria Analítica 4
+Gestão de Projetos 4
+Gestão de Tecnologia da Informação 4
+Inteligência Artificial 4
+Introdução à Tecnologia da Informação 4
+Lógica Computacional 4
+Metodologia de Pesquisa 2
+Métodos Contemporâneos de Gestão 4
+Métodos Numéricos Computacionais 4
+Pesquisa Operacional 4
+Probabilidade e Estatística 4
+Projeto de Redes de Computadores 4
+Projeto e Implementação de Sistemas 4
+Redes de Computadores 4
+Segurança em Sistemas de Informação 4
+Sistemas Operacionais 4
+Técnicas de Programação 4
+II – Disciplinas Optativas – Créditos
+Optativa I 4
+Optativa II 4
+III – Trabalho de Conclusão de Curso – Créditos
+Trabalho de Conclusão de Curso I 6
+Trabalho de Conclusão de Curso II 8
+Pub. DOE nº 43, de 28/02/2025, p. 364
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

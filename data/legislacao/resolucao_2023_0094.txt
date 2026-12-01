@@ -1,0 +1,125 @@
+RESOLUÇÃO UNESP Nº 94, DE 18 DE SETEMBRO DE 2023.
+Estabelece a estrutura curricular do Curso de Engenharia Elétrica, da Faculdade de Engenharia e Ciências do Câmpus de Guaratinguetá.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 107-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 344-2022 - CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º
+- O Currículo pleno do Curso Engenharia Elétrica da Faculdade de Engenharia e Ciências do Câmpus de Guaratinguetá será integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único
+- O número mínimo de créditos a ser integralizado 267 créditos (4.005 horas).
+Artigo 2º
+- O elenco de Disciplinas Obrigatórias e respectivos créditos constam do anexo a esta resolução.
+Artigo 3º
+- O aluno deverá cumprir:
+I -
+207 créditos (3.105 horas) em Disciplinas Obrigatórias;
+II -
+15 créditos (225 horas) em Disciplinas Optativas;
+III -
+12 créditos (180 horas) referentes ao Estágio Supervisionado;
+IV
+- 6 créditos (90 horas) em Trabalho de Conclusão de Curso;
+V
+- 8 créditos (120 horas) referentes às Atividades Complementares;
+VI
+- 27 créditos (405 horas) em Atividades Curriculares de Extensão Universitária, sendo 8 créditos (120 horas) inseridos em componentes curriculares do curso.
+Artigo 4° -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5° -
+O prazo de integralização do curso será de no mínimo cinco anos e no máximo oito anos.
+Artigo 6°
+- Esta resolução entra em vigor na data de sua publicação, com efeitos para os alunos ingressantes de 2023.
+(Proc. 545-1985-Vol. 11 - FEG)
+ANEXO À RESOLUÇÃO UNESP 94-2023
+DISCIPLINAS OBRIGATÓRIAS/ CRÉDITOS
+Acionamentos Elétricos 2
+Álgebra Linear 4
+Algoritmos e Introdução à Programação 4
+Análise de Sistemas de Potência I 3
+Análise de Sistemas de Potência II 3
+Automação Industrial 2
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Cálculo Numérico e Computacional 2
+Ciências do Ambiente 2
+Circuitos Elétricos I 2
+Circuitos Elétricos II 4
+Circuitos Lógicos 2
+Circuitos Magnéticos e Transitórios 2
+Circuitos Sequenciais 2
+Controle Discreto 2
+Controle Linear 3
+Desenho Técnico I 2
+Desenho Técnico II 2
+Direito e Cidadania 2
+Economia 2
+Eletromagnetismo I 4
+Eletromagnetismo II 4
+Eletrônica I 2
+Eletrônica II 2
+Eletrônica III 4
+Eletrônica Industrial 4
+Empreededorismo 2
+Estatística I 2
+Estatística II 2
+Fenômenos de Transporte 4
+Física Experimental I 1
+Física Experimental II 1
+Física I 4
+Física II 4
+Geometria Analítica 4
+Geração, Transmissão e Distribuição de Energia Elétrica I 3
+Geração, Transmissão e Distribuição de Energia Elétrica II 3
+Gestão de Projetos 2
+Higiene e Segurança do Trabalho 2
+Instalações Elétricas I 3
+Instalações Elétricas II 3
+Instrumentação e Sistemas de Medição 2
+Introdução à Engenharia Elétrica 2
+Introdução à Inteligência Artificial 2
+Introdução a Termodinâmica 2
+Laboratório de Acionamentos Elétricos 1
+Laboratório de Automação Industrial 2
+Laboratório de Circuitos Elétricos I 1
+Laboratório de Circuitos Elétricos II 1
+Laboratório de Circuitos Lógicos 1
+Laboratório de Circuitos Sequenciais 2
+Laboratório de Controle Linear 1
+Laboratório de Eletrônica I 1
+Laboratório de Eletrônica II 1
+Laboratório de Eletrônica III 1
+Laboratório de Eletrônica Industrial 1
+Laboratório de Matemática Aplicada à Engenharia Elétrica 1
+Laboratório de Máquinas Elétricas 1
+Laboratório de Microcontroladores 2
+Laboratório de Microprocessadores 2
+Laboratório de Princípios de Comunicação 1
+Laboratório de Sinais e Sistemas 1
+Máquinas Elétricas 4
+Matemática Aplicada na Engenharia Elétrica 3
+Materiais Elétricos 2
+Mecânica dos Materiais 2
+Mecânica Geral I 2
+Metodologia Científica 2
+Microcontroladores 2
+Microprocessadores 2
+Práticas em Ciências de Dados 2
+Práticas em Eletrônica 2
+Práticas em Fabricação Mecânica 2
+Princípios de Comunicação 4
+Processamento Digital de Sinais 2
+Projetos Integradores I 3
+Projetos Integradores II 3
+Projetos Integradores Extensionistas I 4
+Projetos Integradores Extensionistas II 4
+Química Fundamental 4
+Química Fundamental Experimental 1
+Sinais e Sistemas 3
+Tópicos Avançados em Programação 2
+Pub. DOE nº 104, de 27/10/2023, p. 58
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -1,0 +1,79 @@
+RESOLUÇÃO UNESP Nº 80, DE 04 DE AGOSTO DE 2023.
+Altera a Resolução Unesp 13-2018, que estabelece a estrutura curricular do Curso de Ciência da Computação da Faculdade de Ciências do Câmpus de Presidente Prudente.
+A VICE-REITORA NO EXERCÍCIO DA REITORIA DA UNIVERSIDADE ESTADUAL PAULISTA, "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 101-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 328-2022-CEPE/SG, deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O caput do Artigo 1º da Resolução Unesp 13-2018 passa a vigorar com a seguinte redação:
+"Artigo 1º - O Currículo Pleno do Curso de Ciência da Computação da Faculdade de Ciências e Tecnologia do Câmpus de Presidente Prudente é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Atividades Complementares, Trabalho de Conclusão de Curso e Atividades Curriculares de Extensão Universitária."
+Artigo 2º -
+O Artigo 2º da Resolução Unesp 13-2018 passa a vigorar com a seguinte redação:
+"Artigo 2º - O estudante deverá cumprir 184 créditos (2.760 horas) em Disciplinas Obrigatórias, de acordo com o Anexo desta Resolução, revogado o Anexo da Resolução Unesp 13-2018."
+Artigo 3º -
+O Artigo 4º da Resolução Unesp 13-2018 passa a vigorar com a seguinte redação:
+"Artigo 4º - Devem ser cumpridos 12 créditos (180 horas) em Disciplinas Optativas."
+Artigo 4º -
+O Artigo 5º da Resolução Unesp 13-2018 passa a vigorar com a seguinte redação:
+"Artigo 5º - O estudante deve cumprir 2 créditos (30 horas) em Atividades Complementares."
+Artigo 5º -
+O estudante deve cumprir 22 créditos (330 horas) em Atividades Curriculares de Extensão Universitária, inseridas nos componentes curriculares do curso.
+Artigo 6º -
+O Artigo 7º da Resolução Unesp 13-2018 passa a vigorar com a seguinte redação:
+"Artigo 7º - O prazo de integralização do Curso de Ciência da Computação será de, no mínimo, 4 anos e de, no máximo, 6 anos."
+Artigo 7º -
+Esta Resolução entra em vigor na data de sua publicação, com efeitos para os ingressantes a partir de 2023.
+(Proc. 575-1998-Vol. 6-FCT)
+ANEXO À RESOLUÇÃO UNESP 80-2023
+Disciplinas Obrigatórias – Créditos
+Álgebra Linear 4
+Algoritmos e Técnicas de Programação I 6
+Algoritmos e Técnicas de Programação II 6
+Arquitetura de Computadores 4
+Banco de Dados I 4
+Banco de Dados II 4
+Cálculo I 4
+Cálculo II 4
+Cálculo III 4
+Cálculo IV 4
+Cálculo Numérico 4
+Circuitos Digitais 4
+Compiladores 4
+Computação Distribuída e Paralela 4
+Computação Gráfica 4
+Engenharia de Software I 4
+Engenharia de Software II 4
+Estrutura de Dados I 4
+Estrutura de Dados II 4
+Física Experimental 2
+Física para Computação 4
+Fundamentos de Matemática 4
+Geometria Analítica 4
+Inteligência Artificial 4
+Interface Homem-Máquina 4
+Introdução à Ciência da Computação 4
+Linguagens de Programação 4
+Linguagens Formais e Teoria da Computação 4
+Lógica 4
+Matemática Discreta 4
+Metodologia Científica e de Extensão 2
+Microprocessadores 4
+Probabilidade e Estatística I 4
+Probabilidade e Estatística II 4
+Processamento Digital de Imagens 4
+Programação Linear 4
+Programação Orientada a Objetos I 4
+Programação Orientada a Objetos II 4
+Projeto Científico I 4
+Projeto Científico II 4
+Projeto e Análise de Algoritmos 4
+Redes de Computadores I 4
+Redes de Computadores II 4
+Segurança da Informação 4
+Sistemas Operacionais I 4
+Sistemas Operacionais II 4
+Pub. DOE nº 53, de 11/08/2023, p. 41
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

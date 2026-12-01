@@ -1,0 +1,167 @@
+RESOLUÇÃO UNESP Nº 32, DE 07 DE MARÇO DE 2023.
+Alterada pela Resolução  55/2024
+Estabelece a estrutura curricular do Curso de Engenharia Ambiental do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro.
+O REITOR DA UNIVERSIDADE ESTADUAL PAULISTA “JÚLIO DE MESQUITA FILHO”,
+no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 144-2022 – CCG/ SG, tendo em vista o deliberado pela CCG, em sessão de 1-12-2022, com fundamento no artigo 24A, inciso II, alínea b do Estatuto; nos termos do Despacho 362-2022 - CEPE/ SG, tendo em vista o deliberado pelo CEPE, em sessão de 6-12-2022, com fundamento no artigo 24, inciso VIII do Estatuto; baixa a seguinte
+RESOLUÇÃO:
+Artigo 1º
+- O Currículo pleno do Curso de Engenharia Ambiental do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro, será integrado por Disciplinas Obrigatórias, Estágio Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Artigo 1º
+- O Currículo pleno do Curso de Engenharia Ambiental do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro, será integrado por Disciplinas Obrigatórias, Disciplinas Optativas. Estágio Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+(Alterado pela Resolução 55/2024)
+Artigo 2º
+- O número mínimo de créditos a ser integralizado será de 273 créditos (4.095 horas), a serem cumpridos da seguinte forma:
+Artigo 2º
+- O número mínimo de créditos a ser integralizado será de 282 créditos (4.230 horas), a serem cumpridos da seguinte forma:
+(Alterado pela Resolução 55/2024)
+I
+- 220 créditos (3.300 horas) em disciplinas obrigatórias;
+II
+-12 créditos (180 horas) em Estágio Supervisionado;
+III
+- 12 créditos (180 horas) em Trabalho de Conclusão de Curso;
+IV
+- 1 crédito (15 horas) em Atividades Complementares;
+V
+- 28 créditos (420 horas) em Atividades Curriculares de Extensão Universitária.
+I
+- 224 créditos (3.360 horas) em disciplinas obrigatórias;
+II
+- 4 créditos (60 horas) em disciplinas optativas;
+III
+- 12 créditos (180 horas) em Estágio Supervisionado;
+IV
+- 12 créditos (180 horas) em Trabalho de Conclusão de Curso;
+V
+- 1 crédito (15 horas) em Atividades Complementares;
+VI
+- 29 créditos (435 horas) em Atividades Curriculares de Extensão Universitária.
+(Alterado pela Resolução 55/2024)
+Artigo 3º -
+A matrícula será feita por disciplinas, ou conjunto de disciplinas do curso, respeitando o sistema de pré-requisitos estabelecido para o curso.
+Artigo 4°
+- O prazo para integralização do curso é de no mínimo 5 anos e no máximo 8 anos.
+Artigo 5°
+- Esta resolução entra em vigor na data de sua publicação, produzindo efeitos aos alunos ingressantes a partir do ano letivo de 2023.
+(Proc. 621-1998-vol. 5-IGCE)
+ANEXO À RESOLUÇÃO UNESP 32-2023
+I - Disciplinas Obrigatórias –
+Créditos
+Administração -4
+Avaliação de Impactos Ambientais -4
+Biologia -4
+Bioquímica -4
+Cálculo Diferencial e Integral I-4
+Cálculo Diferencial e Integral II-4
+Cálculo Diferencial e Integral III-4
+Cálculo Diferencial e Integral IV-4
+Cálculo Numérico Computacional-4
+Cartografia, Geotecnologias e Aplicações à Engenharia Ambiental-4
+Climatologia-4
+Desenho Básico-4
+Ecologia Geral e Aplicada-4
+Ecotoxicologia-4
+Energia e Meio Ambiente-4
+Fenômenos de Transporte-4
+Física Aplicada-4
+Física Geral e Experimental I-4
+Física Geral e Experimental II-4
+Geologia Ambiental-4
+Geologia Geral-4
+Geometria Analítica e Álgebra Linear-4
+Geomorfologia-4
+Geoprocessamento e Sistemas Ambientais-4
+Geoquímica Ambiental-4
+Geotécnica-4
+Gestão de Recursos Hídricos-4
+Hidráulica-4
+Hidrologia-4
+Introdução à Ciência da Computação-4
+Introdução à Engenharia Ambiental-2
+Legislação Ambiental, Ética e Exercício Profissional-2
+Manejo, Gestão e Conservação Ambiental-4
+Matemática Aplicada à Engenharia Ambiental-4
+Mecânica da Engenharia-4
+Microbiologia Aplicada-4
+Passivos Ambientais em Sistemas Produtivos-4
+Pedologia-4
+Planejamento e Gestão Ambiental-4
+Poluição Ambiental-4
+Probabilidade e Estatística-4
+Processos e Operações Unitárias-4
+Qualidade Ambiental-4
+Química Geral-4
+Química Orgânica-4
+Recuperação de Áreas Degradadas-4
+Resistência dos Materiais-4
+Saúde e Meio Ambiente-4
+Sensoriamento Remoto-4
+Sistemas Hidráulicos e Sanitários-4
+Socioeconomia aplicada ao Meio Ambiente-4
+Topografia-4
+Tratamento de Água-4
+Tratamento de Esgoto-8
+Tratamento e Gestão de Resíduos Sólidos-4
+ANEXO À RESOLUÇÃO UNESP 32-2023
+I - Disciplinas Obrigatórias -
+Créditos
+Administração -4
+Avaliação de Impactos Ambientais -4
+Biologia -4
+Bioquímica -4
+Cálculo Diferencial e Integral I-4
+Cálculo Diferencial e Integral II-4
+Cálculo Diferencial e Integral III-4
+Cálculo Diferencial e Integral IV-4
+Cálculo Numérico Computacional-4
+Cartografia, Geotecnologias e Aplicações à Engenharia Ambiental-4
+Climatologia-4
+Desenho Básico-4
+Desenvolvimento de Projetos-4
+Ecologia Geral e Aplicada-4
+Ecotoxicologia-4
+Energia e Meio Ambiente-4
+Fenômenos de Transporte-4
+Física Aplicada-4
+Física Geral e Experimental I-4
+Física Geral e Experimental II-4
+Fontes Alternativas de Energia-4
+Geologia Ambiental-4
+Geologia Geral-4
+Geometria Analítica e Álgebra Linear-4
+Geomorfologia-4
+Geoprocessamento e Sistemas Ambientais-4
+Geotécnica-4
+Gestão de Recursos Hídricos-4
+Hidráulica-4
+Hidrologia-4
+Introdução à Ciência da Computação-4
+Introdução à Engenharia Ambiental-2
+Legislação Ambiental, Ética e Exercício Profissional-2
+Manejo e Conservação do Solo e Água-4
+Mecânica da Engenharia-4
+Microbiologia Aplicada-4
+Modelagem Aplicada a Fenômenos Atmosféricos-4
+Pedologia-4
+Planejamento e Gestão Ambiental-4
+Poluição Ambiental-4
+Prevenção e Controle da Poluição do Ar-4
+Probabilidade e Estatística-4
+Processos e Operações Unitárias-4
+Qualidade Ambiental-4
+Química Geral-4
+Química Orgânica-4
+Recuperação de Áreas Degradadas-4
+Resistência dos Materiais-4
+Saúde e Meio Ambiente-4
+Sensoriamento Remoto-4
+Sistemas Hidráulicos e Sanitários-4
+Socioeconomia aplicada ao Meio Ambiente-4
+Topografia-4
+Tratamento de Água-4
+Tratamento de Esgoto-8
+Tratamento e Gestão de Resíduos Sólidos-4
+(Alterado pela Resolução 55/2024)
+Pub. DOE nº 59, de 23/03/2023, p. 52
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

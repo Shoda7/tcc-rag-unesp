@@ -1,0 +1,190 @@
+RESOLUÇÃO UNESP Nº 102, DE 05 DE OUTUBRO DE 2023.
+Alterada pela Resolução  56/2024
+Estabelece a estrutura curricular do Curso de Engenharia Civil da Faculdade de Engenharia do Câmpus de Ilha Solteira.
+A
+VICE-REITORA NO EXERCÍCIO DA REITORIA DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO" - UNESP
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 163-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+, do Estatuto; nos termos do Despacho 53-2022-CEPE/SG
+ad referendum
+e do Despacho 57-2023-CEPE/SG, deliberado pelo CEPE, em sessão de 14-2-2023, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O currículo pleno do Curso de Engenharia Civil da Faculdade de Engenharia de Ilha Solteira é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Trabalho de Conclusão de Curso, Estágio Supervisionado, Atividades Complementares e Atividades Curriculares de Extensão Universitária (ACEU).
+Parágrafo único -
+O número mínimo de créditos a ser integralizado é de 294 créditos (4.410 horas).
+Parágrafo único
+- O número mínimo de créditos a ser integralizado é de 288 créditos (4.320 horas).
+(Alterado pela Resolução 56/2024)
+Artigo 2º -
+Para a integralização curricular do curso, o aluno deve cumprir:
+I -
+242 créditos (3.630 horas) em Disciplinas Obrigatórias;
+II -
+12 créditos (180 horas) referentes ao Estágio Supervisionado;
+III -
+6 créditos (90 horas) referentes ao Trabalho de Conclusão de Curso;
+IV -
+14 créditos (210 horas) em Atividades Complementares, incluídos 6 créditos (90 horas) em Disciplinas Optativas;
+V -
+31,2 créditos (468 horas) em Atividades Curriculares de Extensão (ACEU), sendo 11,2 créditos (168 horas) em Disciplinas Obrigatórias e 20 créditos (300 horas) em ACEU distribuídas em projetos, cursos e oficinas, eventos e prestação de serviços.
+I
+- 236 créditos (3.540 horas) em Disciplinas Obrigatórias;
+II
+- 12 créditos (180 horas) referentes ao Estágio Supervisionado;
+III
+- 6 créditos (90 horas) referentes ao Trabalho de Conclusão de Curso;
+IV
+- 14 créditos (210 horas) em Atividades Complementares, incluídos 6 créditos (90 horas) em Disciplinas Optativas;
+V
+- 31,2 créditos (468 horas) em Atividades Curriculares de Extensão (ACEU), sendo 11,2 créditos (168 horas) em Disciplinas Obrigatórias e 20 créditos (300 horas) em ACEU distribuídas em projetos, cursos e oficinas, eventos e prestação de serviços.
+(Alterado pela Resolução 56/2024)
+Artigo 3º -
+As Disciplinas Obrigatórias e respectivos créditos constam do Anexo a esta Resolução.
+Artigo 4º -
+A matrícula é feita por disciplinas ou conjunto de disciplinas do curso.
+Artigo 5º -
+O prazo de integralização do curso de Engenharia Civil é de, no mínimo, 5 anos e, no máximo, 8 anos.
+Artigo 6º -
+Esta Resolução entra em vigor na data de sua publicação, produzindo seus efeitos às turmas ingressantes a partir de 2023.
+(Proc. 318-2007-Vol. 3-FEIS)
+ANEXO À RESOLUÇÃO UNESP 102-2023
+Disciplinas Obrigatórias
+Créditos
+Administração 4
+Economia 2
+Cálculo Numérico e Computacional 4
+Introdução à Ciência da Computação 4
+Mecânica e Resistência dos Materiais 6
+Análise e Gestão Ambiental 2
+Eletricidade 2
+Instalações Elétricas 2
+Estatística e Probabilidade 4
+Desenho Básico 4
+Desenho Técnico e Universal para a Engenharia Civil 4
+Projeto de Arquitetura 4
+Fenômenos de Transporte I 4
+Fenômenos de Transporte II 4
+Física I 4
+Física II 4
+Física III 4
+Isostática 4
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Geometria Analítica e Álgebra Linear 6
+Resistência dos Materiais I 4
+Resistência dos Materiais II 6
+Introdução à Engenharia Civil 4
+Química Geral 4
+Química Tecnológica para a Engenharia Civil 3
+Construção de Edifícios I 4
+Construção de Edifícios II 4
+Materiais de Construção Civil I 4
+Materiais de Construção Civil II 4
+Planejamento Urbano 3
+Ações e Segurança nas Estruturas 2
+Concreto Armado I 6
+Concreto Armado II 6
+Concreto Protendido 2
+Construção de Pontes 2
+Estruturas de Madeira 4
+Estruturas Metálicas 6
+Teoria das Estruturas 6
+Fundações 4
+Geologia para Engenheiros 2
+Geoprocessamento 2
+Mecânica dos Solos I 4
+Mecânica dos Solos II 4
+Maciços e Obras de Terra 4
+Hidráulica I 4
+Hidráulica II 4
+Hidrologia 4
+Instalações Prediais: Hidráulicas, Sanitárias e Gás 2
+Saneamento Básico 2
+Sistemas de Abastecimento de Água e Coleta de Esgoto 4
+Economia de Transportes 2
+Estradas I 4
+Estradas II 4
+Pavimentação 4
+Planejamento de Transportes 4
+Portos de Mar, Rios e Canais 2
+Topografia 6
+Transporte Aéreo e Construção de Aeroportos 2
+Extensão Aplicada à Comunidade Local e Regional 6
+ANEXO À RESOLUÇÃO UNESP 102-2023
+Disciplinas Obrigatórias
+Créditos
+Administração 4
+Economia 2
+Cálculo Numérico e Computacional 4
+Introdução à Ciência da Computação 4
+Análise e Gestão Ambiental 2
+Eletricidade 2
+Instalações Elétricas 2
+Estatística e Probabilidade 4
+Desenho Básico 4
+Desenho Técnico e Universal para a Engenharia Civil 4
+Projeto de Arquitetura 4
+Fenômenos de Transporte I 4
+Fenômenos de Transporte II 4
+Física I 4
+Física II 4
+Física III 4
+Isostática 4
+Laboratório de Física I 2
+Laboratório de Física II 2
+Laboratório de Física III 2
+Cálculo Diferencial e Integral I 4
+Cálculo Diferencial e Integral II 4
+Cálculo Diferencial e Integral III 4
+Cálculo Diferencial e Integral IV 4
+Geometria Analítica e Álgebra Linear 6
+Resistência dos Materiais I 4
+Resistência dos Materiais II 6
+Introdução à Engenharia Civil 4
+Química Geral 4
+Química Tecnológica para a Engenharia Civil 3
+Construção de Edifícios I 4
+Construção de Edifícios II 4
+Materiais de Construção Civil I 4
+Materiais de Construção Civil II 4
+Planejamento Urbano 3
+Ações e Segurança nas Estruturas 2
+Concreto Armado I 6
+Concreto Armado II 6
+Concreto Protendido 2
+Construção de Pontes 2
+Estruturas de Madeira 4
+Estruturas Metálicas 6
+Teoria das Estruturas 6
+Fundações 4
+Geologia para Engenheiros 2
+Geoprocessamento 2
+Mecânica dos Solos I 4
+Mecânica dos Solos II 4
+Maciços e Obras de Terra 4
+Hidráulica I 4
+Hidráulica II 4
+Hidrologia 4
+Instalações Prediais: Hidráulicas, Sanitárias e Gás 2
+Saneamento Básico 2
+Sistemas de Abastecimento de Água e Coleta de Esgoto 4
+Economia de Transportes 2
+Estradas I 4
+Estradas II 4
+Pavimentação 4
+Planejamento de Transportes 4
+Portos de Mar, Rios e Canais 2
+Topografia 6
+Transporte Aéreo e Construção de Aeroportos 2
+Extensão Aplicada à Comunidade Local e Regional 6
+(Alterado pela Resolução 56/2024)
+Pub. DOE nº 95, de 16/10/2023, p. 69
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

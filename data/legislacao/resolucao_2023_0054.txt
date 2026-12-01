@@ -1,0 +1,165 @@
+RESOLUÇÃO UNESP Nº 54, DE 22 DE JUNHO DE 2023.
+Alterada pela Resolução  83/2024
+Estabelece a estrutura curricular do curso de Engenharia Elétrica da Faculdade de Engenharia do Câmpus de Ilha Solteira.
+O
+REITOR DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX, do artigo 24, do Regimento Geral, nos termos do Despacho 158-2022-CCG/SG, tendo em vista o deliberado pela CCG, em sessão de 13-12-2022, com fundamento no artigo 24A, inciso II, alínea
+b
+do Estatuto; nos termos do Despacho 48-2022-CEPE/SG, deliberado pelo CEPE,
+ad referendum
+, com fundamento no artigo 24, inciso VIII do Estatuto, baixa a seguinte
+RESOLUÇÃO
+:
+Artigo 1º -
+O currículo pleno do Curso de Engenharia Elétrica da Faculdade de Engenharia do Câmpus de Ilha Solteira é integrado por Disciplinas Obrigatórias, Disciplinas Optativas, Estágio Curricular Supervisionado, Trabalho de Conclusão de Curso, Atividades Complementares e Atividades Curriculares de Extensão Universitária.
+Parágrafo único -
+A carga horária mínima a ser integralizada é de 297 créditos/4455 horas.
+Artigo 2º -
+O aluno deve cumprir:
+I -
+230 créditos/3450 horas em Disciplinas Obrigatórias;
+II -
+12 créditos/180 horas em Disciplinas Optativas;
+III -
+11 créditos/165 horas no Estágio Curricular Supervisionado;
+IV -
+6 créditos/90 horas referentes ao Trabalho de Conclusão de Curso;
+V -
+8 créditos/120 horas em Atividades de Complementares;
+VI -
+30 créditos/450 horas em Atividades Curriculares de Extensão Universitária.
+Artigo 3º -
+O elenco das disciplinas obrigatórias com os respectivos créditos consta do anexo da Resolução.
+Artigo 4º -
+A matrícula será feita por disciplinas ou conjunto de disciplinas.
+Artigo 5º -
+O prazo de integralização do Curso de Engenharia Elétrica será de no mínimo 5 anos e no máximo 8 anos.
+Artigo 6º
+- Esta Resolução entra em vigor na data de sua publicação, com efeitos para os ingressantes de 2023.
+(Proc. 622-2004-Vol.3-FEIS)
+ANEXO A RESOLUÇÃO UNESP 54-2023
+I - DISCIPLINAS OBRIGATÓRIAS – CRÉDITOS
+Administração - 4
+Álgebra Linear - 4
+Análise de Sistemas de Energia Elétrica - 4
+Cálculo Diferencial e Integral I - 4
+Cálculo Diferencial e Integral II - 4
+Cálculo Diferencial e Integral III - 4
+Cálculo Diferencial e Integral IV - 4
+Cálculo Numérico Computacional - 4
+Ciências do Ambiente - 2
+Ciências Jurídicas e Sociais - 2
+Circuitos Digitais I - 6
+Circuitos Digitais II - 4
+Circuitos Elétricos I - 5
+Circuitos Elétricos II - 5
+Controle Linear I - 5
+Controle Linear II - 5
+Conversão Eletromecânica de Energia - 5
+Desenho Técnico e Universal - 4
+Economia - 2
+Eletromagnetismo I - 4
+Eletromagnetismo II - 4
+Eletrônica de Potência - 6
+Eletrônica I - 6
+Eletrônica II - 6
+Empreendedorismo e Inovação - 2
+Engenharia de Segurança - 2
+Estatística e Probabilidade - 4
+Fenômenos de Transporte - 4
+Física I - 4
+Física II - 4
+Física III - 4
+Geometria Analítica - 4
+Instalações Elétricas Industriais - 4
+Instalações Elétricas Prediais - 4
+Introdução à Ciência da Computação - 4
+Introdução à Engenharia Elétrica - 2
+Introdução aos Sistemas de Energia Elétrica - 4
+Laboratório de Física I - 2
+Laboratório de Física II - 2
+Laboratório de Física III - 1
+Linhas de Transmissão de Energia Elétrica - 4
+Máquinas Elétricas I - 5
+Máquinas Elétricas II - 3
+Matemática Aplicada à Engenharia - 4
+Materiais Elétricos - 2
+Mecânica e Resistência dos Materiais - 6
+Medidas Elétricas e Eletrônicas - 6
+Metodologia Científica e Tecnológica - 2
+Microcontroladores - 4
+Microprocessadores - 6
+Ondas e Linhas de Comunicações - 4
+Princípios de Comunicações - 6
+Processamento Analógico de Sinais I - 6
+Processamento Digital de Sinais - 4
+Projeto Integrador - 8
+Química Geral - 4
+Sinais e Sistemas - 4
+Sistemas de Transmissão e de Distribuição - 2
+Tópicos Avançados de Programação - 4
+ANEXO A RESOLUÇÃO UNESP 54-2023
+I - DISCIPLINAS OBRIGATÓRIAS - CRÉDITOS
+Administração - 4
+Álgebra Linear - 4
+Análise de Sistemas de Energia Elétrica - 4
+Cálculo Diferencial e Integral I - 4
+Cálculo Diferencial e Integral II - 4
+Cálculo Diferencial e Integral III - 4
+Cálculo Diferencial e Integral IV - 4
+Cálculo Numérico Computacional - 4
+Ciências do Ambiente - 2
+Ciências Jurídicas e Sociais - 2
+Circuitos Digitais I - 6
+Circuitos Digitais II - 4
+Circuitos Elétricos I - 5
+Circuitos Elétricos II - 5
+Controle Linear I - 5
+Controle Linear II - 5
+Conversão Eletromecânica de Energia - 5
+Desenho Técnico e Universal - 4
+Economia - 2
+Eletromagnetismo I - 4
+Eletromagnetismo II - 4
+Eletrônica de Potência - 6
+Eletrônica I - 6
+Eletrônica II - 6
+Empreendedorismo e Inovação - 2
+Engenharia de Segurança - 2
+Estatística e Probabilidade - 4
+Fenômenos de Transporte - 4
+Física I - 4
+Física II - 4
+Física III - 4
+Geometria Analítica - 4
+Instalações Elétricas Industriais - 4
+Instalações Elétricas Prediais - 5
+Introdução à Ciência da Computação - 4
+Introdução à Engenharia Elétrica - 2
+Introdução aos Sistemas de Energia Elétrica - 4
+Laboratório de Física I - 2
+Laboratório de Física II - 2
+Laboratório de Física III - 2
+Linhas de Transmissão de Energia Elétrica - 4
+Máquinas Elétricas I - 5
+Máquinas Elétricas II - 3
+Matemática Aplicada à Engenharia - 4
+Materiais Elétricos - 2
+Mecânica e Resistência dos Materiais - 6
+Medidas Elétricas e Eletrônicas - 5
+Metodologia Científica e Tecnológica - 2
+Microcontroladores - 4
+Microprocessadores - 6
+Ondas e Linhas de Comunicações - 4
+Princípios de Comunicações - 6
+Processamento Analógico de Sinais I - 5
+Processamento Digital de Sinais - 4
+Projeto Integrador - 8
+Química Geral - 4
+Sinais e Sistemas - 4
+Sistemas de Transmissão e de Distribuição - 2
+Tópicos Avançados de Programação - 4
+(Alterado pela Resolução 83/2024)
+Pub. DOE nº 22, de 29/06/2023, p. 50
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo
