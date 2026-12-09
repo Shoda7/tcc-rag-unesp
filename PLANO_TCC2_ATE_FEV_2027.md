@@ -1,6 +1,6 @@
 # TCC — plano em etapas até a entrega (fev/2027)
 
-**Atualizado em:** 19/11/2026
+**Atualizado em:** 09/12/2026 (apresentação parcial em 11/12: ver a seção própria abaixo)
 **Calendário:** a greve reprogramou o calendário acadêmico; a entrega final passou para **fevereiro de 2027**.
 **Documento vigente:** `DOCUMENTO-ENVIO/TCC_RAG_UNESP_Bauru.docx`, gerado por `node scripts/gerar_tcc.mjs`. As tabelas e os números do texto vêm de `data/resultados_resumo.json`.
 
@@ -28,18 +28,18 @@
 |---|---|---|---|---|
 | 0 | Correções da avaliação e do texto | Claude | — | ✅ 14/10 |
 | 1 | Commit e organização do repositório | Claude | 0 | ✅ 19/10 |
-| 2 | Revisão do documento e contato com o orientador | Ambos | 1 | 🔄 lado do Claude feito em 19/10; faltam vocês |
-| 3 | Congelar o corpus (reprodutibilidade) | Ambos | 1 | 🔄 técnico feito em 19/10; falta publicar |
-| 4 | Planilhas de julgamento de relevância (*pooling*) | Ambos | 1 | 🔄 planilhas prontas em 19/10; falta anotar |
-| 5 | Coleta de perguntas reais de alunos | Ambos | 2 (resposta sobre CEP) | 🔄 texto do formulário pronto; faltam CEP e coleta |
-| 6 | Reavaliação com julgamentos múltiplos | Claude | 4 (e 5, se houver) | 🔄 código pronto e testado; espera a anotação |
+| 2 | Revisão do documento e contato com o orientador | Ambos | 1 | 🔄 lado do Claude feito em 19/10; faltam vocês; **até 18/12** |
+| 3 | Congelar o corpus (reprodutibilidade) | Ambos | 1 | 🔄 técnico feito em 19/10; PDFs brutos no git em 01/12; falta publicar o pacote; **até 22/12** |
+| 4 | Planilhas de julgamento de relevância (*pooling*) | Ambos | 1 | 🔄 planilhas prontas em 19/10; falta anotar; **12–22/12** |
+| 5 | Coleta de perguntas reais de alunos | Ambos | 2 (resposta sobre CEP) | 🔄 texto do formulário pronto; sem resposta do CEP até 18/12 → cancelar |
+| 6 | Reavaliação com julgamentos múltiplos | Claude | 4 (e 5, se houver) | 🔄 código pronto e testado; espera a anotação; 23/12–05/01 |
 | 7 | Preparar o experimento de geração | Ambos | 1 | ✅ 19/11 (120 respostas e planilhas de anotação) |
-| 8 | Anotar as respostas geradas | Vocês | 7 | **pode começar**: planilhas em `data/geracao/`; nov–dez |
-| 9 | Análise da geração e texto do capítulo | Claude | 8 | 🔄 código e metodologia (3.6) prontos; faltam resultados |
+| 8 | Anotar as respostas geradas | Vocês | 7 | **pode começar**: planilhas em `data/geracao/`; **12–22/12** |
+| 9 | Análise da geração e texto do capítulo | Claude | 8 | 🔄 código e metodologia (3.6) prontos; faltam resultados; 23/12–05/01 |
 | 10 | Trabalhos Relacionados e referências | Ambos | — | ✅ 19/10 (vocês: ler o fichamento) |
 | 11 | Figuras e capítulo de Desenvolvimento | Claude | 1 | ✅ 19/10 |
 | 12 | Formatação final no modelo BSI | Ambos | 2, 6, 9, 10, 11 | jan |
-| 13 | Revisão final e versão para o orientador | Ambos | 12 | meados de jan |
+| 13 | Revisão final e versão para o orientador | Ambos | 12 | enviar até 15/01 |
 | 14 | Apresentação para a banca | Ambos | 13 | fim de jan–fev |
 | 15 | Pós-banca e depósito | Ambos | banca | fev |
 | X | *(Opcional)* Ablações: embeddings maiores e reranker | Claude | 6 | 🔄 ablação do chunk feita em 19/11 (seção 4.6); o resto, se sobrar tempo |
@@ -52,6 +52,72 @@
 | B | 4, 5, 7, 10, 11 |
 | C | 6, 8 → 9 |
 | D | 12 → 13 → 14 → 15 |
+
+---
+
+## Apresentação parcial — sexta-feira, 11/12/2026
+
+Hoje é quarta-feira, 09/12. Há 2 dias até a apresentação.
+A apresentação mostra o que já está feito e o que falta até a entrega.
+Os resultados da recuperação são os da v2 (um documento de referência por consulta). Apresentem esses números como **preliminares**: a Etapa 6 vai trocar a forma de julgar a relevância.
+
+### O que já pode ser mostrado
+
+| Tema | Situação | Onde está |
+|---|---|---|
+| Problema, objetivo e arquitetura | Pronto | caps. 1 e 3, Figura 1 |
+| Corpus: 936 resoluções (2016–2026), hash SHA-256 | Pronto | seção 3.1, Figura 2 |
+| Busca: vetorial, BM25, FTS-PG e híbrido RRF | Pronto | cap. 3, Quadro 1 |
+| Resultados da recuperação (MRR, 50 consultas, Holm) | Pronto, **preliminar** | seções 4.2 a 4.5, Tabelas 1 a 4 |
+| Ablação do tamanho do chunk (250 × 350 palavras) | Pronta | seção 4.6, Tabela 5 |
+| Experimento de geração: 40 perguntas × 3 condições = 120 respostas | Respostas prontas; **anotação não começou** | seção 3.6, Apêndice B |
+| Interface e demonstração | Pronta; precisa de teste antes | Figura 3, seção 2 do `roteiro_banca.md` |
+| Trabalhos relacionados (25 referências) | Pronto | seção 2.7 |
+
+### O que **não** pode ser mostrado ainda (dizer que está em andamento)
+
+- julgamentos de relevância por dois anotadores, kappa e nDCG@5 (Etapas 4 e 6);
+- resultados da geração: correção, alucinação, citação e recusa (Etapas 8 e 9);
+- perguntas reais de alunos (Etapa 5, espera a resposta sobre o CEP).
+
+### Tarefas até sexta
+
+- [ ] **Vocês (hoje):** confirmar o formato: quanto tempo, quem assiste e se precisa de slides ou de demonstração ao vivo.
+- [ ] **Claude:** montar os slides parciais a partir do `APRESENTACAO/roteiro_banca.md`, só com o que já tem resultado (ver a lista abaixo).
+- [ ] **Claude:** gerar o PDF atualizado do documento (`rascunho_2026-12-10`), para levar se pedirem.
+- [ ] **Claude + vocês:** testar a demonstração no notebook da apresentação: Docker (`docker start tcc-pgvector`), backend, frontend e as 4 perguntas do roteiro. Não rodar nada que gaste a cota do Groq no dia.
+- [ ] **Vocês:** gravar um vídeo curto da demonstração como reserva (plano B se o Docker ou o Groq falharem).
+- [ ] **Vocês:** dividir quem fala cada parte e fazer 1 ensaio com cronômetro na quinta (10/12).
+- [ ] **Vocês:** ler os slides 6 a 9 e as perguntas 3.1, 3.2, 3.6 e 3.7 do roteiro: são as mais prováveis agora.
+
+**Slides parciais propostos (cerca de 15 min; ajustar ao tempo real):**
+
+1. Título.
+2. Problema e objetivo.
+3. Como funciona um RAG e a arquitetura (Figura 1).
+4. O corpus (Figura 2).
+5. Como avaliamos a recuperação.
+6. Resultados da recuperação: RRF 0,785; BM25 0,718; vetorial 0,690; FTS-PG 0,439 (preliminar).
+7. Por tipo de consulta e significância.
+8. Ablação do chunk: o chunk menor não melhorou nenhum método.
+9. Experimento de geração: o protocolo e o estado (120 respostas, anotação cega pendente).
+10. Demonstração (ao vivo ou vídeo).
+11. O que falta e o cronograma até fevereiro (tabela abaixo).
+12. Perguntas.
+
+### Cronograma revisado depois de sexta (proposta, para mostrar no slide 11)
+
+Desde 19/11 as anotações não começaram. O prazo de fevereiro só fecha se elas acontecerem em dezembro.
+
+| Período | O quê | Quem |
+|---|---|---|
+| até 18/12 | Enviar a mensagem ao orientador (Etapa 2); **se não houver resposta sobre o CEP até 18/12, cancelar a Etapa 5** e declarar como limitação | Vocês |
+| 12/12 a 22/12 | Anotar a relevância (Etapa 4, 3–4 h cada) e as respostas geradas (Etapa 8, 2–3 h cada), separadamente | Vocês |
+| até 22/12 | Publicar o pacote do corpus e passar o link (Etapa 3) | Vocês |
+| 23/12 a 05/01 | Resolver as divergências; rodar as Etapas 6 e 9; escrever os resultados | Claude + vocês (divergências) |
+| janeiro | Etapa 12 (formatação) e Etapa 13 (revisão; enviar ao orientador até 15/01) | Ambos |
+| fim de janeiro | Etapa 14 (slides finais, vídeo e ensaios) | Ambos |
+| fevereiro | Banca e Etapa 15 (depósito) | Ambos |
 
 ---
 
@@ -139,6 +205,7 @@ O híbrido lidera, mas no conjunto completo não há significância contra a vet
   - **SHA-256 do pacote:** `91e825b6df098db1cacc60ee41f9f207cd5b8997de369f7ef68d014072aeafd6`;
   - somas de cada arquivo versionadas em `data/corpus_checksums.sha256`, e `python scripts/snapshot_corpus.py --verificar` confere qualquer cópia do corpus;
   - o hash e o período de coleta (02–08/06/2026) entram no texto, na seção 3.1;
+  - **01/12:** os PDFs brutos e a legislação passaram a ser versionados no repositório público (commit `2c80cfc`); o pacote `.zip` com hash continua sendo a referência citada no texto;
   - o `eval_set.json` **ficou fora** do pacote de propósito: ele vai mudar nas Etapas 5 e 6 e será publicado à parte, quando estiver final.
 - **Vocês fazem:**
   - escolher onde publicar (GitHub Release ou Zenodo, que dá DOI) e fazer o envio de `dist/corpus-resolucoes-unesp-2016-2026.zip` (o arquivo é gerado localmente e não vai para o git);
