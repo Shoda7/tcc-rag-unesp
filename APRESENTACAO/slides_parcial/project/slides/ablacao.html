@@ -1,0 +1,25 @@
+<section id="ablacao" data-transition="fade">
+<p class="eyebrow">Recuperação · ablação</p>
+<h2>Um chunk menor não melhorou a busca</h2>
+<div class="two" style="gap:64px">
+<div class="col" style="flex:none;width:560px">
+<div class="card" style="flex:none">
+<p class="big hl">66%</p>
+<p class="small">dos chunks de 350 palavras passam de 512 tokens, o limite do e5-small. O vetor só representa o início do trecho.</p>
+</div>
+<p class="small">Teste: reindexar com chunks de 250 palavras (2,4% acima do limite) em um banco separado e comparar.</p>
+</div>
+<div class="col">
+<table>
+<tr><th>MRR</th><th class="num">350 palavras</th><th class="num">250 palavras</th><th class="num">p (Holm)</th></tr>
+<tr><td>Vetorial</td><td class="num">0,690</td><td class="num">0,652</td><td class="num">1,00</td></tr>
+<tr><td>BM25</td><td class="num">0,718</td><td class="num">0,720</td><td class="num">1,00</td></tr>
+<tr><td>FTS-PG</td><td class="num">0,439</td><td class="num">0,366</td><td class="num">0,42</td></tr>
+<tr><td>Híbrido RRF</td><td class="num">0,785</td><td class="num">0,752</td><td class="num">1,00</td></tr>
+</table>
+<p class="small" style="margin-top:12px"><b>Decisão:</b> manter 350 palavras. A truncagem corta só ~5% dos tokens na mediana, e o chunk menor perde contexto.</p>
+</div>
+</div>
+<div class="footer"><span>RAG · resoluções da UNESP · fonte: seção 4.6 e Tabela 5 do TCC</span><span>8 / 12</span></div>
+<aside>Achamos o problema do limite de 512 tokens ao revisar o texto. Em vez de só declarar como limitação, testamos. Nenhuma diferença é significativa. Nas consultas semânticas todos pioraram com 250 palavras (híbrido 0,715 para 0,588, p = 0,057).</aside>
+</section>

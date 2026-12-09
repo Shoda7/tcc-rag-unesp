@@ -83,7 +83,7 @@ Os resultados da recuperação são os da v2 (um documento de referência por co
 ### Tarefas até sexta
 
 - [ ] **Vocês (hoje):** confirmar o formato: quanto tempo, quem assiste e se precisa de slides ou de demonstração ao vivo.
-- [ ] **Claude:** montar os slides parciais a partir do `APRESENTACAO/roteiro_banca.md`, só com o que já tem resultado (ver a lista abaixo).
+- [x] **Claude (09/12):** montar os slides parciais a partir do `APRESENTACAO/roteiro_banca.md`, só com o que já tem resultado. **Deck:** https://claude.ai/artifact/FqRRN4PKx38k32cxjN2Eah (privado; exporta para PowerPoint ou PDF). Os arquivos-fonte estão em `APRESENTACAO/slides_parcial/` e cada slide tem notas do apresentador.
 - [ ] **Claude:** gerar o PDF atualizado do documento (`rascunho_2026-12-10`), para levar se pedirem.
 - [ ] **Claude + vocês:** testar a demonstração no notebook da apresentação: Docker (`docker start tcc-pgvector`), backend, frontend e as 4 perguntas do roteiro. Não rodar nada que gaste a cota do Groq no dia.
 - [ ] **Vocês:** gravar um vídeo curto da demonstração como reserva (plano B se o Docker ou o Groq falharem).

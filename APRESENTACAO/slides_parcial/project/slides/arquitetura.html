@@ -1,0 +1,17 @@
+<section id="arquitetura" data-transition="fade">
+<p class="eyebrow">Contexto</p>
+<h2>Como o sistema funciona</h2>
+<div class="two" style="gap:56px">
+<div class="figure" style="flex:none">
+<img src="/_blob/73f71d0e9c52d72be34490bc03a9a185" alt="Figura 1 do TCC: arquitetura do sistema, com a indexação e a consulta" style="width:900px;height:595px;object-fit:contain">
+</div>
+<div class="col" style="gap:24px">
+<div><h3>Indexação</h3><p class="small">PDF → texto → chunks de 350 palavras → embeddings e5-small (384 dimensões) → PostgreSQL 16 + pgvector</p></div>
+<div><h3>Consulta</h3><p class="small">A pergunta vai para a busca. Os 5 melhores trechos vão para o LLM, que responde e cita a resolução.</p></div>
+<div><h3>Tecnologias</h3><p class="small">FastAPI, React, BM25 próprio, LLM gpt-oss-120b (Groq, plano gratuito)</p></div>
+<p class="source" style="margin-top:auto">Fonte: Figura 1 do TCC.</p>
+</div>
+</div>
+<div class="footer"><span>RAG · resoluções da UNESP</span><span>3 / 12</span></div>
+<aside>Mostrar as duas fases. O modelo de embeddings roda localmente na CPU, sem custo. O LLM mudou de llama-3.3-70b para gpt-oss-120b porque o Groq tirou o modelo antigo em outubro. O custo do projeto é zero.</aside>
+</section>

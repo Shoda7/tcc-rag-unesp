@@ -1,0 +1,17 @@
+<section id="tipos" data-transition="fade">
+<p class="eyebrow">Recuperação · resultado preliminar</p>
+<h2>Nas perguntas semânticas, o híbrido vence</h2>
+<table>
+<tr><th>MRR</th><th class="num">Vetorial</th><th class="num">BM25</th><th class="num">FTS-PG</th><th class="num">Híbrido RRF</th></tr>
+<tr><td>Geral (50)</td><td class="num">0,690</td><td class="num">0,718</td><td class="num">0,439</td><td class="num best">0,785</td></tr>
+<tr><td>Lexicais (26)</td><td class="num">0,849</td><td class="num best">0,897</td><td class="num">0,641</td><td class="num">0,849</td></tr>
+<tr><td>Semânticas (24)</td><td class="num">0,518</td><td class="num">0,524</td><td class="num">0,220</td><td class="num best">0,715</td></tr>
+</table>
+<div class="cards" style="margin-top:48px">
+<div class="card hl"><h3>Semânticas</h3><p class="small">O híbrido supera o vetorial (p = 0,045) e o BM25 (p = 0,025), com Holm.</p></div>
+<div class="card"><h3>Lexicais</h3><p class="small">Nenhuma diferença significativa entre o híbrido, o vetorial e o BM25.</p></div>
+<div class="card"><h3>Latência (mediana)</h3><p class="small">BM25: 6 ms<br>Vetorial: 104 ms · Híbrido: 109 ms</p></div>
+</div>
+<div class="footer"><span>RAG · resoluções da UNESP · fonte: Tabelas 2 a 4 do TCC</span><span>7 / 12</span></div>
+<aside>O valor em destaque é o maior de cada linha. A leitura principal: quando o aluno pergunta com outras palavras, a fusão das duas buscas compensa as falhas de cada uma. Com 50 consultas, o poder do teste é baixo; a Etapa 6 amplia a avaliação.</aside>
+</section>

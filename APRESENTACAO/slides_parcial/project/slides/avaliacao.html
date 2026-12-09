@@ -1,0 +1,14 @@
+<section id="avaliacao" data-transition="fade">
+<p class="eyebrow">Recuperação</p>
+<h2>Como avaliamos a busca</h2>
+<div class="cards" style="margin-bottom:40px">
+<div class="card rise"><h3>4 métodos</h3><p class="small">Vetorial (e5-small) · BM25 (k₁ = 1,2; b = 0,75) · FTS do PostgreSQL (ts_rank_cd) · Híbrido RRF (vetorial + BM25, k = 60)</p></div>
+<div class="card rise d1"><h3>50 consultas</h3><p class="small">26 lexicais (usam as palavras da norma) e 24 semânticas (usam outras palavras). Cada consulta tem 1 resolução de referência.</p></div>
+<div class="card rise d2"><h3>Métricas e testes</h3><p class="small">Hit@1, Hit@3, Hit@5 e MRR. Teste de aleatorização pareado com correção de Holm. IC 95% por bootstrap (10.000 reamostragens).</p></div>
+</div>
+<div class="card hl rise d3" style="flex:none">
+<p style="color:#15233B"><span class="tag">Preliminar</span>  Com 1 referência por consulta, um trecho certo de outra resolução conta como erro. A próxima etapa usa julgamentos de 2 anotadores (notas 0/1/2), kappa e nDCG@5.</p>
+</div>
+<div class="footer"><span>RAG · resoluções da UNESP</span><span>5 / 12</span></div>
+<aside>MRR: a média de 1 dividido pela posição da primeira resolução certa. A consulta lexical usa os termos da norma; a semântica pergunta com outras palavras, como um aluno pergunta. A limitação de 1 referência por consulta é o motivo da Etapa 4: as planilhas de pooling, com 626 julgamentos para cada autor, já estão prontas.</aside>
+</section>
