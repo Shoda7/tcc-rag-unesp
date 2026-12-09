@@ -41,6 +41,14 @@ Preparar **antes**: Docker no ar (`tcc-pgvector` saudável), `.env` com `GROQ_AP
 
 Plano B: se o Groq estiver fora do ar ou sem cota, mostrar só a busca (os trechos recuperados) e passar para o vídeo.
 
+**Teste em 09/12/2026 (notebook do Matheus, método híbrido):**
+
+- Passo 1 (IA): OK. A resposta cita a `resolucao_2025_0013.txt`, art. 3º e art. 4º (supervisão humana, comunicação do uso e risco de plágio). Conferi no texto da norma. As 5 fontes são a mesma resolução. **A primeira consulta levou 27 s**, porque o modelo de embeddings carrega nela: fazer uma consulta de aquecimento antes de apresentar.
+- Passo 2 (sem recuperação): **a interface e a API não têm esse modo.** Usar a resposta `closed_book` da pergunta `g09` gravada em `data/geracao/respostas.jsonl`. Ela é genérica: depende "das normas de cada curso, disciplina e orientador" e não cita a Resolução 13/2025.
+- Passo 3 (transferência): OK, 1,5 a 3,1 s. A resposta cita as resoluções 2017/0074, 2020/0067 e 2021/0024. O texto muda um pouco a cada execução (o modelo não é determinístico).
+- Passo 4 (cardápio do RU): OK. O sistema diz que não encontrou o cardápio nos trechos. Não precisa trocar a pergunta.
+- Para subir tudo: `docker start tcc-pgvector`, depois o backend (`.venv/Scripts/python.exe -m uvicorn app.main:app --port 8000`) e o frontend (`npm --prefix frontend run dev`). Se o Docker Desktop mostrar o erro do `dockerInference`, clicar em **Quit** e rodar `powershell -File scripts\docker_reparar.ps1`. Aconteceu de novo em 09/12.
+
 ## 3. Perguntas prováveis da banca e respostas sugeridas
 
 **3.1. Por que implementaram o BM25 em vez de usar o ranqueamento do PostgreSQL?**

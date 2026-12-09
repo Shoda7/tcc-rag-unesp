@@ -9,7 +9,7 @@
 <h3>Roteiro (2 min 30 s)</h3>
 <ol>
 <li>“Posso usar ChatGPT e ferramentas de IA nos meus trabalhos acadêmicos na UNESP?” Mostrar a citação da Resolução UNESP nº 13/2025.</li>
-<li>A mesma pergunta sem recuperação: a resposta é genérica.</li>
+<li>Contraste: a resposta gravada sem recuperação é genérica (“depende do curso, disciplina e orientador”).</li>
 <li>“Como posso me transferir de outra universidade para a UNESP?”</li>
 <li>Uma pergunta sem resposta no corpus: o sistema diz que não encontrou.</li>
 </ol>
@@ -17,5 +17,5 @@
 </div>
 </div>
 <div class="footer"><span>RAG · resoluções da UNESP · fonte: Figura 3 do TCC</span><span>10 / 12</span></div>
-<aside>Antes: docker start tcc-pgvector, backend e frontend no ar, uma consulta de aquecimento. Não rodar o experimento de geração no dia, para não gastar a cota do Groq. Testar a pergunta sem resposta antes; se o modelo inventar, trocar a pergunta e dizer isso.</aside>
+<aside>A interface não tem o modo sem recuperação: para o passo 2, mostrar a resposta closed_book da pergunta g09 gravada em data/geracao/respostas.jsonl (ou ler em voz alta). Antes: docker start tcc-pgvector, backend e frontend no ar, uma consulta de aquecimento (a primeira demora cerca de 27 s; as seguintes, 2 a 4 s). Não rodar o experimento de geração no dia, para não gastar a cota do Groq. Testar a pergunta sem resposta antes; se o modelo inventar, trocar a pergunta e dizer isso.</aside>
 </section>
