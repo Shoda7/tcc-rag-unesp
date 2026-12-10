@@ -9,6 +9,9 @@ banco separado (tcc_rag_demo), copia do banco principal (tcc_rag) mais os docume
 Uso:
   python scripts/atualizar_corpus_demo.py baixar     # baixa o que esta no portal e nao esta no corpus
   python scripts/atualizar_corpus_demo.py indexar    # cria tcc_rag_demo (se nao existir) e indexa as novas
+  python scripts/evaluate.py --db tcc_rag_demo --csv data/ablacoes/demo_atualizado_resultados.csv \
+      --json data/ablacoes/demo_atualizado_resumo.json
+  python scripts/atualizar_corpus_demo.py comparar   # compara com a avaliacao oficial (mesmo teste da ablacao)
 
 Para a demonstracao usar o banco atualizado, suba o backend com DB_NAME=tcc_rag_demo
 (no PowerShell: $env:DB_NAME = "tcc_rag_demo" antes do uvicorn).
@@ -111,11 +114,43 @@ def indexar() -> None:
     print(f"{inseridos} chunks inseridos em {DB_DEMO}. Total: {total} chunks de {n_docs} documentos.")
 
 
+def comparar() -> None:
+    """Compara a avaliacao no banco da demo com a oficial (mesmo teste da ablacao do chunk).
+
+    Antes: python scripts/evaluate.py --db tcc_rag_demo
+             --csv data/ablacoes/demo_atualizado_resultados.csv --json data/ablacoes/demo_atualizado_resumo.json
+    """
+    from comparar_ablacao import BASE_CSV, METHODS, comparar as comparar_rr, ler_csv, metricas
+
+    abl_dir = ROOT / "data" / "ablacoes"
+    base, demo = ler_csv(BASE_CSV), ler_csv(abl_dir / "demo_atualizado_resultados.csv")
+    if set(base) != set(demo):
+        sys.exit("as consultas diferem entre as duas avaliacoes")
+    ids = sorted(base)
+    lb, ld = [base[i] for i in ids], [demo[i] for i in ids]
+    saida = {
+        "descricao": "avaliacao no banco da demo (corpus congelado + resolucoes posteriores) x avaliacao oficial",
+        "n_consultas": len(ids),
+        "documentos": {"oficial": 936, "demo": 936 + len(list(NOVAS_DIR.glob("resolucao_*.txt")))},
+        "global": {"oficial": {m: metricas(lb, m) for m in METHODS}, "demo": {m: metricas(ld, m) for m in METHODS}},
+        "comparacoes": comparar_rr(lb, ld),
+        "por_tipo": {t: comparar_rr([r for r in lb if r["type"] == t], [r for r in ld if r["type"] == t])
+                     for t in sorted({r["type"] for r in lb})},
+    }
+    destino = abl_dir / "comparacao_demo_atualizado.json"
+    destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2), "utf-8")
+    print(f"{'metodo':6} {'oficial':>8} {'demo':>8} {'delta':>7} {'p Holm':>7}  melhora/piora/empate")
+    for c in saida["comparacoes"]:
+        print(f"{c['metodo']:6} {c['mrr_base']:8.3f} {c['mrr_ablacao']:8.3f} {c['delta_mrr']:+7.3f} "
+              f"{c['p_mrr_holm']:7.3f}  {c['melhora']}/{c['piora']}/{c['empates']}")
+    print(f"gravado: {destino.relative_to(ROOT)}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("etapa", choices=["baixar", "indexar"])
+    ap.add_argument("etapa", choices=["baixar", "indexar", "comparar"])
     args = ap.parse_args()
-    baixar() if args.etapa == "baixar" else indexar()
+    {"baixar": baixar, "indexar": indexar, "comparar": comparar}[args.etapa]()
 
 
 if __name__ == "__main__":

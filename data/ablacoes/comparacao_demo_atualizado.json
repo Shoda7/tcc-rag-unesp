@@ -1,0 +1,226 @@
+{
+  "descricao": "avaliacao no banco da demo (corpus congelado + resolucoes posteriores) x avaliacao oficial",
+  "n_consultas": 50,
+  "documentos": {
+    "oficial": 936,
+    "demo": 962
+  },
+  "global": {
+    "oficial": {
+      "vec": {
+        "hit1": 0.56,
+        "hit5": 0.9,
+        "mrr": 0.6903333333333334,
+        "mrr_ci95": [
+          0.5849916666666667,
+          0.7936666666666667
+        ]
+      },
+      "fts": {
+        "hit1": 0.32,
+        "hit5": 0.64,
+        "mrr": 0.439,
+        "mrr_ci95": [
+          0.325,
+          0.5566666666666668
+        ]
+      },
+      "bm25": {
+        "hit1": 0.66,
+        "hit5": 0.84,
+        "mrr": 0.718,
+        "mrr_ci95": [
+          0.6053333333333333,
+          0.8273333333333334
+        ]
+      },
+      "rrf": {
+        "hit1": 0.7,
+        "hit5": 0.9,
+        "mrr": 0.785,
+        "mrr_ci95": [
+          0.6833333333333335,
+          0.88
+        ]
+      }
+    },
+    "demo": {
+      "vec": {
+        "hit1": 0.54,
+        "hit5": 0.88,
+        "mrr": 0.6753333333333333,
+        "mrr_ci95": [
+          0.5686666666666667,
+          0.7806666666666666
+        ]
+      },
+      "fts": {
+        "hit1": 0.34,
+        "hit5": 0.64,
+        "mrr": 0.449,
+        "mrr_ci95": [
+          0.33333333333333326,
+          0.57
+        ]
+      },
+      "bm25": {
+        "hit1": 0.66,
+        "hit5": 0.84,
+        "mrr": 0.718,
+        "mrr_ci95": [
+          0.6053333333333333,
+          0.8273333333333334
+        ]
+      },
+      "rrf": {
+        "hit1": 0.7,
+        "hit5": 0.9,
+        "mrr": 0.784,
+        "mrr_ci95": [
+          0.682,
+          0.88
+        ]
+      }
+    }
+  },
+  "comparacoes": [
+    {
+      "metodo": "vec",
+      "mrr_base": 0.6903333333333334,
+      "mrr_ablacao": 0.6753333333333333,
+      "delta_mrr": -0.015000000000000013,
+      "p_mrr": 0.24867513248675133,
+      "melhora": 0,
+      "piora": 3,
+      "empates": 47,
+      "p_mrr_holm": 0.9947005299470053
+    },
+    {
+      "metodo": "fts",
+      "mrr_base": 0.439,
+      "mrr_ablacao": 0.449,
+      "delta_mrr": 0.010000000000000009,
+      "p_mrr": 1.0,
+      "melhora": 1,
+      "piora": 0,
+      "empates": 49,
+      "p_mrr_holm": 1.0
+    },
+    {
+      "metodo": "bm25",
+      "mrr_base": 0.718,
+      "mrr_ablacao": 0.718,
+      "delta_mrr": 0.0,
+      "p_mrr": 1.0,
+      "melhora": 0,
+      "piora": 0,
+      "empates": 50,
+      "p_mrr_holm": 1.0
+    },
+    {
+      "metodo": "rrf",
+      "mrr_base": 0.785,
+      "mrr_ablacao": 0.784,
+      "delta_mrr": -0.0010000000000000009,
+      "p_mrr": 1.0,
+      "melhora": 0,
+      "piora": 1,
+      "empates": 49,
+      "p_mrr_holm": 1.0
+    }
+  ],
+  "por_tipo": {
+    "lexical": [
+      {
+        "metodo": "vec",
+        "mrr_base": 0.8493589743589745,
+        "mrr_ablacao": 0.8474358974358975,
+        "delta_mrr": -0.0019230769230769162,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 1,
+        "empates": 25,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "fts",
+        "mrr_base": 0.641025641025641,
+        "mrr_ablacao": 0.6602564102564101,
+        "delta_mrr": 0.019230769230769162,
+        "p_mrr": 1.0,
+        "melhora": 1,
+        "piora": 0,
+        "empates": 25,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "bm25",
+        "mrr_base": 0.8974358974358974,
+        "mrr_ablacao": 0.8974358974358974,
+        "delta_mrr": 0.0,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 0,
+        "empates": 26,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "rrf",
+        "mrr_base": 0.8493589743589745,
+        "mrr_ablacao": 0.8474358974358975,
+        "delta_mrr": -0.0019230769230769162,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 1,
+        "empates": 25,
+        "p_mrr_holm": 1.0
+      }
+    ],
+    "semantic": [
+      {
+        "metodo": "vec",
+        "mrr_base": 0.5180555555555556,
+        "mrr_ablacao": 0.48888888888888893,
+        "delta_mrr": -0.029166666666666674,
+        "p_mrr": 0.5055494450554945,
+        "melhora": 0,
+        "piora": 2,
+        "empates": 22,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "fts",
+        "mrr_base": 0.22013888888888888,
+        "mrr_ablacao": 0.22013888888888888,
+        "delta_mrr": 0.0,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 0,
+        "empates": 24,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "bm25",
+        "mrr_base": 0.5236111111111111,
+        "mrr_ablacao": 0.5236111111111111,
+        "delta_mrr": 0.0,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 0,
+        "empates": 24,
+        "p_mrr_holm": 1.0
+      },
+      {
+        "metodo": "rrf",
+        "mrr_base": 0.7152777777777777,
+        "mrr_ablacao": 0.7152777777777777,
+        "delta_mrr": 0.0,
+        "p_mrr": 1.0,
+        "melhora": 0,
+        "piora": 0,
+        "empates": 24,
+        "p_mrr_holm": 1.0
+      }
+    ]
+  }
+}
