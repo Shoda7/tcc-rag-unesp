@@ -49,6 +49,12 @@ Plano B: se o Groq estiver fora do ar ou sem cota, mostrar só a busca (os trech
 - Passo 4 (cardápio do RU): OK. O sistema diz que não encontrou o cardápio nos trechos. Não precisa trocar a pergunta.
 - Para subir tudo: `docker start tcc-pgvector`, depois o backend (`.venv/Scripts/python.exe -m uvicorn app.main:app --port 8000`) e o frontend (`npm --prefix frontend run dev`). Se o Docker Desktop mostrar o erro do `dockerInference`, clicar em **Quit** e rodar `powershell -File scripts\docker_reparar.ps1`. Aconteceu de novo em 09/12.
 
+**Banco atualizado para a demonstração (10/12/2026).** O corpus dos experimentos vai até a Resolução nº 18/2026 (coleta de 02 a 08/06/2026). As 26 resoluções publicadas depois (nº 19 a 44/2026, de 11/06 a 26/11) foram baixadas para `data/legislacao_atualizacao/` e indexadas num banco separado, `tcc_rag_demo` (962 documentos, 4.448 chunks), com `scripts/atualizar_corpus_demo.py`. O banco dos experimentos (`tcc_rag`, 936 documentos, 4.229 chunks) não mudou, e nenhum número do TCC muda.
+
+- Para a demonstração usar o banco atualizado, suba o backend com `DB_NAME=tcc_rag_demo`: no PowerShell, `$env:DB_NAME = "tcc_rag_demo"` antes do uvicorn, ou a configuração `backend-demo` do `.claude/launch.json`. Confira em `http://localhost:8000/api/health`: tem de mostrar `"chunks_indexed": 4448`.
+- **Pergunta extra sugerida (resolução nova):** "Até quando deve ser concluído o processo de transferência para ingresso na graduação da Unesp em 2027?" No banco atualizado, os dois primeiros trechos são da Resolução nº 40/2026 (calendário escolar de 2027), com os prazos 15/02/2027 (1º semestre) e 26/07/2027 (2º semestre). No banco dos experimentos, a resolução não existe e os trechos são de outros anos. Testado em 10/12 só a recuperação; a resposta completa foi testada com outra pergunta sobre o calendário de 2027 e citou a nº 40/2026.
+- Na fala: o sistema incorpora uma resolução nova só indexando o texto, sem treinar nada. Os experimentos continuam no corpus congelado, para serem reproduzíveis.
+
 ## 3. Perguntas prováveis da banca e respostas sugeridas
 
 **3.1. Por que implementaram o BM25 em vez de usar o ranqueamento do PostgreSQL?**

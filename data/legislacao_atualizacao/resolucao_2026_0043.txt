@@ -1,0 +1,258 @@
+RESOLUÇÃO UNESP Nº 43, DE 23 DE NOVEMBRO DE 2026.
+Dispõe sobre o Regimento do Instituto de Inovação em Inteligência Artificial (I3A), como Instituto de Pesquisa e Inovação (IPI), modalidade de Unidade Complementar da Unesp.
+A
+REITORA DA UNIVERSIDADE ESTADUAL PAULISTA "JÚLIO DE MESQUITA FILHO"
+, no uso das atribuições que lhe foram conferidas pelo inciso IX do artigo 24 do Regimento Geral da Unesp, tendo em vista as manifestações do Conselho de Administração e Desenvolvimento (CADE), em sessão de 20/05/2026 (Deliberação nº 29/2026-CADE), e do Conselho de Ensino, Pesquisa e Extensão Universitária (CEPE), em sessão de 06/10/2026 (Deliberação nº 120/2026-CEPE) e o deliberado pelo Conselho Universitário, em sessão de 22.10.2026 (Deliberação nº 26/2026-CO), baixa a seguinte
+RESOLUÇÃO:
+Artigo 1º
+- Fica aprovado o Regimento do Instituto de Inovação em Inteligência Artificial (I3A), como Instituto de Pesquisa e Inovação (IPI), modalidade de Unidade Complementar da Unesp, vinculado à Vice-Reitoria, com sede em São Paulo.
+Artigo 2º
+- Esta Resolução entra em vigor na data de sua publicação.
+(Processo n° 1624/2024 - RUNESP)
+Anexo à Resolução Unesp nº 43/2026 - Regimento do Instituto de Inovação em Inteligência Artificial (I3A) da Unesp
+SEÇÃO I
+Da Denominação, Natureza, Sede e Laboratórios Associados
+Artigo 1º
+- Este Regimento regulamenta o funcionamento do Instituto de Inovação em Inteligência Artificial, doravante denominado I3A, constituído como Instituto de Pesquisa e Inovação (IPI), modalidade de Unidade Complementar da Unesp, em conformidade com a Resolução Unesp nº 53, de 19 de junho de 2023, alterada pelas Resoluções Unesp nº 23, de 30 de junho de 2026, e nº 28, de 21 de julho de 2026.
+Artigo 2º
+- A sede do I3A, estabelecida em São Paulo, no prédio localizado na Rua Quirino de Andrade, 215, da Unidade Reitoria, será denominada Laboratório do Futuro (LAF) e contará com laboratórios associados nas Unidades Universitárias da Unesp, especialmente naquelas que possuam laboratórios especializados em pesquisas nas áreas de Inteligência Artificial (IA), Ciência de Dados (CD) ou Computação, favorecendo a descentralização e a capilarização da atuação do I3A.
+§ 1º
+- Os laboratórios especializados em IA, CD ou Computação serão denominados internamente como Laboratórios de Inteligência Artificial (LIAs) e poderão se associar ao I3A, após aprovação pelo Conselho Deliberativo, desde que disponham de docentes, pesquisadores ou servidores técnico-administrativos credenciados ao I3A que:
+1. tenham interesse em participar de suas atividades; e
+2. apresentem atestada produção científica, experiência no desenvolvimento
+de projetos ou objetivos relacionados às áreas de IA, CD ou Computação.
+§ 2º
+- Laboratórios das áreas de integração, aplicação e impacto de IA também poderão se associar ao I3A, após aprovação pelo Conselho Deliberativo, e serão denominados internamente como Laboratórios de Integração, Aplicação e Impacto de IA (LIAs+), desde que:
+1. disponham de docentes, pesquisadores ou servidores técnico-administrativos
+credenciados ao I3A que tenham interesse em participar de suas atividades; e
+2. sejam laboratórios especialistas nas áreas de aplicação, com interesse em
+investigar, integrar e utilizar metodologias e tecnologias de IA de modo frequente,
+colaborativo, integrado em suas ações e visando promover o impacto da IA.
+§ 3º
+- Outros laboratórios próprios de especialistas nas áreas de IA, CD ou em áreas de aplicação de IA e CD poderão ser criados a interesse do próprio I3A, em Unidades da Unesp ou em espaços de interesse institucional.
+SEÇÃO II
+Dos Objetivos e Finalidades
+Artigo 3º
+- O I3A tem como objetivo geral fomentar o desenvolvimento e a aplicação da IA e da CD, visando à resolução de problemas complexos e ao desenvolvimento de soluções inovadoras com alto impacto social e econômico, em alinhamento com os princípios da ética, sustentabilidade e responsabilidade social.
+Artigo 4º
+- São atribuições do I3A:
+I - realizar e apoiar pesquisas envolvendo IA e CD;
+II - apoiar, prover e promover o desenvolvimento de produtos, serviços e soluções inovadoras multidisciplinares usando metodologias baseadas em IA e CD, especialmente na resolução de problemas de alto impacto e relevância para a sociedade, com olhar para o futuro, em atuação conjunta com seus diversos setores e apoiando a integração entre a Universidade e a sociedade inserida em um mundo globalizado;
+III - formar e manter recursos humanos especializados em IA e CD em diferentes níveis de formação, realizando capacitação prática nestas áreas, para a atuação no desenvolvimento das pesquisas, produtos, serviços e soluções inovadoras em IA e CD;
+IV - oferecer serviço e infraestrutura física, atuando como um escritório de apoio com pessoal especializado em IA e CD, para auxiliar docentes, pesquisadores e estudantes da Unesp na inserção de ferramentas, metodologias e técnicas de IA e CD para agregação de valor e geração de conhecimento;
+V - contribuir para a democratização do acesso às ferramentas de IA e aos recursos computacionais de alta capacidade nos contextos de interação entre a Universidade e a sociedade;
+VI - promover ações de divulgação, informação, sensibilização, disseminação e formação da comunidade Unespiana e da comunidade externa sobre IA e suas possibilidades;
+VII - formar líderes para a resolução de problemas da sociedade envolvendo IA e CD;
+VIII - incentivar e apoiar a transformação de resultados de pesquisas desenvolvidas na Unesp em geração de produtos e serviços públicos envolvendo IA e CD;
+IX - apoiar a criação de empresas filhas e a proteção e gestão de propriedade intelectual, incentivando o empreendedorismo e a inovação, com o apoio da Agência Unesp de Inovação (AUIN), dos ambientes de empreendedorismo e inovação da Unesp e de organizações ligadas ao tema;
+X - auxiliar empreendimentos oriundos da Unesp ou externos, especialmente startups e spin-offs que precisem de apoio para desenvolver projetos em IA e CD, em um processo de cooperação técnica;
+XI - apoiar cursos de graduação e pós-graduação da Unesp por meio de ações de formação complementar e realização de estágios em IA e CD, visando colaborar com a formação dos profissionais, professores e pesquisadores do futuro, com atenção especial às licenciaturas e às ações extensionistas;
+XII - realizar ações integradas de ensino, pesquisa, extensão e inovação envolvendo IA e CD, imersas no ecossistema da Unesp e em colaboração com a sociedade em geral, visando contribuir com o desenvolvimento social, cultural, científico, ambiental e econômico da sociedade e atuando de forma sinérgica com as capacidades, funções e recursos das diversas estruturas da Unesp e dos parceiros externos;
+XIII - captar recursos oriundos de instituições de fomento, órgãos governamentais das diferentes esferas administrativas, instituições do terceiro setor, empresas parceiras e outras fontes pertinentes para o desenvolvimento de projetos, programas e outras ações envolvendo IA e CD;
+XIV - auxiliar na captação de demandas externas envolvendo IA e CD que possam ser realizadas em parceria com laboratórios, grupos, centros de pesquisa e extensão universitária, programas de pós-graduação ou cursos de graduação da Unesp, colaborando com o processo de formalização de contratos, convênios e outros acordos de colaboração ou parceria;
+XV - apoiar a Coordenadoria de Tecnologia da Informação (CTInf) e o Escritório de Gestão de Dados (EGD) na melhoria de sistemas computacionais e em estudos avançados da Unesp envolvendo IA e CD;
+XVI - oferecer produtos, serviços, formação e apoio em IA e CD para auxiliar as estruturas administrativas e acadêmicas e seus servidores técnico-administrativos, visando ao aperfeiçoamento dos procedimentos da Unesp.
+SEÇÃO III
+Da Gestão e Administração do I3A
+Artigo 5º
+- A estrutura de gestão e administração do I3A será constituída pelo Conselho Deliberativo e pela Coordenação Executiva.
+SUBSEÇÃO I
+Do Conselho Deliberativo
+Artigo 6º
+- O Conselho Deliberativo, órgão normativo, deliberativo e executivo responsável pelas atividades do I3A, terá a seguinte composição:
+I - Coordenador Executivo do I3A, seu presidente nato;
+II - Vice-Coordenador Executivo do I3A;
+III - 4 (quatro) representantes docentes ou pesquisadores e respectivos suplentes, credenciados ou lotados no I3A, participantes dos Laboratórios de Inteligência Artificial, eleitos por seus pares, dentre os demais credenciados no I3A;
+IV - 3 (três) representantes docentes ou pesquisadores e respectivos suplentes, credenciados ou lotados no I3A, participantes dos Laboratórios de Integração, Aplicação e Impacto de IA, eleitos por seus pares, dentre os demais credenciados no I3A;
+V - 1 (um) representante dos servidores técnico-administrativos e respectivo suplente, credenciados ou lotados no I3A, eleitos por seus pares;
+VI - 1 (um) representante discente e respectivo suplente, eleitos por seus pares, dentre aqueles que desenvolvem atividades de ensino, pesquisa ou extensão universitária no I3A, vinculados a Programas de Pós-Graduação da Unesp;
+VII - 1 (um) representante e respectivo suplente, indicados pela Pró-Reitoria de Pesquisa (Prope);
+VIII - 1 (um) representante e respectivo suplente, indicados pela Vice-Reitoria.
+§ 1º
+- O mandato dos membros representantes do Conselho será de 2 (dois)
+anos, permitindo-se uma recondução consecutiva.
+§ 2º
+- No caso dos representantes discentes, o mandato será de 1 (um) ano, permitindo-se uma recondução consecutiva.
+Artigo 7º
+- Compete ao Conselho Deliberativo do I3A:
+I - ratificar o Regimento do I3A e demais normas relacionadas, ajustando-as conforme necessário, e zelar por seu cumprimento integral;
+II - propor, examinar e discutir questões de natureza científica, tecnológica, social, pedagógica, ambiental e econômica, com a finalidade de nortear as estratégias de ação do I3A;
+III - propor políticas e diretrizes para o funcionamento eficaz do I3A, visando ao cumprimento de seus propósitos;
+IV - deliberar sobre planos e programas, regulamentos, critérios e demais dispositivos necessários ao funcionamento do I3A;
+V - apreciar e aprovar elaboração de propostas de prestação de serviços, convênios, acordos, contratos e outros instrumentos legais envolvendo o I3A, de acordo com a legislação vigente na Unesp;
+VI - avaliar as necessidades de recursos humanos e financeiros e outras demandas apresentadas pelo Coordenador Executivo;
+VII - manifestar-se sobre assuntos quando consultado pela Coordenação;
+VIII - deliberar sobre a elaboração de editais e demais chamamentos, bem
+como sobre as propostas inscritas;
+IX - reavaliar periodicamente as linhas de pesquisa, ensino, extensão universitária, divulgação e cultura do I3A;
+X - manifestar-se sobre relatórios de atividades administrativas e acadêmicas do I3A e submetê-los para manifestação de órgãos colegiados superiores, conforme legislação vigente;
+XI - avaliar e aprovar o credenciamento e o descredenciamento de docentes, pesquisadores, servidores técnicos-administrativos ou de laboratórios, segundo normas estabelecidas pelo Regimento;
+XII - homologar os critérios de credenciamento e descredenciamento de docentes, pesquisadores e servidores técnico-administrativos do I3A;
+XIII - enviar à Reitoria a lista tríplice dos candidatos a Coordenador Executivo e Vice-Coordenador Executivo, elaborada e aprovada previamente pelo Conselho Deliberativo;
+XIV - apreciar, aprovar e encaminhar para a deliberação de órgãos colegiados superiores, conforme legislação vigente, o Plano de Gestão e Metas e o Relatório Bienal de Atividades Administrativas e Acadêmicas do I3A;
+XV - deliberar sobre laboratórios próprios.
+Parágrafo único
+- As deliberações do Conselho Deliberativo dependerão, em qualquer caso, de quórum com a maioria simples dos seus membros.
+SUBSEÇÃO II
+Da Coordenação Executiva
+Artigo 8º
+- O I3A será presidido por um Coordenador Executivo e um Vice-Coordenador Executivo.
+§ 1º
+- O Coordenador Executivo e o Vice-Coordenador Executivo serão designados pelo Reitor a partir do resultado de consulta prévia aos docentes, pesquisadores e servidores técnico-administrativos credenciados ou lotados no I3A e terão mandato de 4 (quatro) anos, sendo permitida uma recondução.
+§ 2º
+- O Coordenador Executivo do I3A será substituído, em suas ausências, pelo Vice-Coordenador Executivo.
+§ 3º
+- Os candidatos a Coordenador Executivo e Vice-Coordenador Executivo deverão pertencer aos quadros de docentes ou pesquisadores da Unesp, credenciados ou lotados no I3A.
+§ 4º
+- Na vacância das funções do Coordenador Executivo e do Vice-Coordenador Executivo, proceder-se-á à nova eleição no prazo máximo de 30 (trinta) dias.
+§ 5º
+- O Coordenador Executivo e o Vice-Coordenador Executivo, designados nas condições referidas no § 4º deste artigo, completarão o mandato dos membros substituídos.
+§ 6º
+- Com antecedência mínima de 30 (trinta) dias do término dos mandatos do Coordenador Executivo e do Vice-Coordenador Executivo, proceder-se-á à eleição dos respectivos sucessores.
+Artigo 9º
+- Compete ao Coordenador Executivo do I3A:
+I - administrar, gerenciar e operacionalizar o I3A;
+II - representar o I3A nos âmbitos interno e externo da Universidade;
+III - ordenar as despesas e zelar pela infraestrutura do I3A;
+IV - assessorar a Reitoria no atendimento de demandas da Universidade e
+da sociedade;
+V - convocar o Conselho Deliberativo para reuniões ordinárias e extraordinárias
+e presidi-las;
+VI - cumprir e fazer cumprir as deliberações do Conselho Deliberativo;
+VII - exercer o poder disciplinar no âmbito de sua competência;
+VIII - delegar competências, designar funções e constituir comissões;
+IX - elaborar e submeter ao Conselho Deliberativo:
+a) a proposta de Plano de Gestão e Metas do I3A;
+b) o Relatório Bienal de Atividades Administrativas e Acadêmicas do I3A;
+c) as propostas de ensino, pesquisa, extensão, inovação, cultura e
+divulgação técnico-científica;
+d) as propostas orçamentárias;
+e) as prestações de contas e as propostas de convênios e acordos.
+X - exercer quaisquer outras atribuições que lhe forem conferidas pelo Estatuto da Unesp, pelo Regimento Geral da Unesp e pelo Regimento do I3A.
+Artigo 10
+- Compete ao Vice-Coordenador Executivo do I3A:
+I - substituir o Coordenador Executivo em todas as suas funções e
+responsabilidades quando no exercício da Coordenação;
+II - supervisionar os projetos de ensino, pesquisa, extensão universitária, inovação e cultura em desenvolvimento no I3A;
+III - desenvolver outras atividades e responsabilidades elencadas no Regimento do I3A ou atribuídas pelo Conselho Deliberativo;
+IV - supervisionar a atuação dos laboratórios associados, dada a estrutura descentralizada do I3A.
+SEÇÃO IV
+Do Corpo Técnico
+Artigo 11
+- As atividades técnicas serão realizadas pelo corpo técnico permanente lotado no I3A, e por:
+I - docentes, pesquisadores, grupos de pesquisa e laboratórios com atuação em
+IA e CD ou com atuação integrada e aplicada envolvendo IA e CD;
+II - prestadores de serviço, que poderão ser vinculados a outros setores
+da universidade e prestar serviços e consultoria ao I3A;
+III - pós-doutorandos, bolsistas ou voluntários associados à Unesp;
+IV– servidores técnico-administrativos de outras Unidades da Unesp;
+V - pós-graduandos stricto e lato sensu;
+VI - alunos de graduação, estagiários de nível superior e trainees;
+VII - residentes vinculados a empreendimentos ou instituições parceiras do I3A
+ou da Unesp;
+VIII - colaboradores voluntários de instituições parceiras.
+§ 1º
+- O I3A estará aberto à participação de docentes, pesquisadores, servidores ou funcionários de outras instituições públicas e privadas, inclusive do exterior, desde que sejam aprovados por seu Conselho Deliberativo e atendam à legislação vigente.
+§ 2º
+- O I3A poderá contar com a participação de docentes, pesquisadores e servidores técnico-administrativos de quaisquer câmpus da Unesp, que poderão utilizar os recursos do I3A de forma remota ou presencial, conforme as necessidades dos projetos e programas ou demais ações relacionadas à IA e CD.
+§3º - Alunos de graduação, de pós-graduação e pós-doutorandos, incluindo aqueles externos à Unesp, poderão participar das atividades do I3A, mediante projetos previamente aprovados pelo Conselho Deliberativo.
+Artigo 12
+- O corpo técnico do I3A terá as seguintes atribuições, podendo haver outras de caráter técnico associadas às suas demandas:
+I - desenvolver produtos, serviços, ferramentas, soluções, metodologias, processos e modelos baseados em IA e CD;
+II - dar apoio técnico à comunidade interna e externa em tópicos envolvendo IA e CD;
+III - realizar investigação científica, com viés em pesquisas envolvendo IA e CD aplicada, mas não excluindo pesquisas teóricas em IA e CD;
+IV - auxiliar na modelagem, coleta e organização de dados de pesquisas e projetos envolvendo IA e CD;
+V - receber conjuntos de dados, explorar e avaliar os dados recebidos, gerar modelos e auxiliar na extração de conhecimento usando IA e CD, disponibilizando os resultados obtidos para o solicitante, estando à disposição para auxiliar na discussão e explicação dos resultados;
+VI - organizar e realizar eventos (palestras, oficinas, etc.) e demais ações para divulgação, formação, disseminação e sensibilização sobre IA e CD e suas potencialidades junto à comunidade acadêmica e à sociedade;
+VII - preparar material multimídia e recursos pedagógicos para a divulgação e formações relacionadas a IA e CD e ao I3A;
+VIII - manter-se atualizado com as principais tendências da área de IA e CD, em um processo de formação contínua, participando das ações de formação do I3A, compartilhando com o corpo técnico tópicos de interesse do I3A;
+IX - auxiliar em aulas e participar da execução de cursos de formação em IA e CD;
+X - colaborar em ações extensionistas dos cursos de graduação e pós-graduação envolvendo IA e CD;
+XI - apoiar e dedicar-se aos projetos e programas do I3A;
+XII - auxiliar na elaboração de editais e chamamentos do I3A;
+XIII - auxiliar na elaboração de propostas para a captação de recursos para o I3A;
+XIV - atuar colaborativamente com a Coordenação para o alcance dos objetivos e atribuições do I3A.
+SEÇÃO V
+Do Credenciamento e Descredenciamento
+Artigo 13
+- Poderão solicitar o credenciamento junto ao I3A docentes, pesquisadores e servidores técnico-administrativos da Unesp, ou membros externos à Unesp conforme legislação vigente, que desenvolvam trabalhos nas linhas de atuação do I3A ou que atuem em áreas de aplicação de IA e CD, com interesse em integrar o corpo técnico do Instituto.
+Artigo 14
+- O processo de credenciamento de interessados no I3A se dará mediante as seguintes exigências:
+I - envio de ofício de encaminhamento em formulário próprio a ser definido
+pelo Conselho Deliberativo;
+II - apresentação do Currículo Lattes atualizado do proponente;
+III - envio de projeto;
+IV - anuência do superior imediato, se houver;
+V - anuência da execução do projeto de pesquisa, ensino, extensão ou inovação
+pelo Conselho Deliberativo;
+VI - aprovação pelo Conselho Deliberativo da solicitação de credenciamento
+do docente, pesquisador e servidor técnico-administrativo da Unesp ou de membros
+externos à Unesp;
+VII - assinatura de Termo de Adesão e Compromisso com o I3A.
+Artigo 15
+- Para o credenciamento de laboratórios associados interessados como LIA ou LIA+, as seguintes exigências deverão ser atendidas:
+I - comprovação de que o proponente cumpriu as exigências do artigo 14
+deste Regimento;
+II - envio de ofício de encaminhamento em formulário próprio a ser definido
+pelo Conselho Deliberativo, acompanhado de carta de manifestação de interesse
+no credenciamento;
+III - apresentação de justificativa para ingresso no I3A como LIA ou LIA+,
+destacando os seus principais resultados, as áreas de atuação, as
+parcerias existentes, os interesses relacionados à IA e CD e as
+contribuições esperadas para o I3A e para a sociedade;
+IV - apresentação de lista de membros atuais do laboratório interessado em
+colaborar com as ações do I3A;
+V - aprovação pelo Conselho Deliberativo da solicitação de credenciamento
+do laboratório;
+VI - assinatura de Termo de Adesão e Compromisso com o I3A como LIA ou LIA+.
+Artigo 16
+- O descredenciamento de docentes, pesquisadores, servidores técnico-administrativos e laboratórios associados junto ao I3A será analisado pelo Conselho Deliberativo e poderá ocorrer:
+I - quando estes não desenvolverem atividades consonantes com as atribuições
+do I3A nos últimos 2 (dois) anos;
+II - mediante solicitação dos interessados;
+III - pela não observância deste Regimento ou de outras normativas do I3A.
+Artigo 17
+- Anualmente ou sob demanda do Coordenador Executivo, todo docente, pesquisador ou servidor técnico-administrativo credenciado ou lotado no I3A deverá apresentar:
+I - relatório de atividades desenvolvidas em decorrência de sua vinculação ao I3A;
+II - cópia das publicações de produções de qualquer natureza, constando o nome
+do I3A, conforme definido pelo Conselho Deliberativo.
+SEÇÃO VI
+Dos Recursos Financeiros do I3A
+Artigo 18
+- Constituem recursos financeiros destinados ao investimento e ao custeio do I3A aqueles provenientes de:
+I - dotações específicas previstas no orçamento anual da Unesp;
+II - projetos submetidos às agências de fomento públicas ou privadas, nacionais
+ou internacionais;
+III - projetos submetidos à iniciativa privada;
+IV - doações e subvenções;
+V - receita própria;
+VI - celebração de convênios e parcerias com entidades e organismos públicos
+e privados; VIIleis de incentivo à extensão, cultura, ensino, pesquisa e inovação.
+VII - leis de incentivo à extensão, cultura, ensino, pesquisa e inovação.
+Parágrafo único
+- Os recursos financeiros captados pelo I3A deverão ser aplicados exclusivamente no cumprimento de suas atividades-fim, respeitando a legislação vigente.
+SEÇÃO VII
+Do Plano de Gestão e Metas e Relatório de Atividades
+Artigo 19
+- O Plano de Gestão e Metas (PGM) do I3A constitui-se no principal instrumento de planejamento, definindo as ações a serem desenvolvidas durante o período de gestão, em consonância com os objetivos estabelecidos neste Regimento.
+§ 1º
+- O PGM deverá ser elaborado pela Coordenação Executiva do I3A no início de seu mandato e encaminhado para a manifestação do Conselho Deliberativo.
+§ 2º
+- Após a aprovação pelo Conselho Deliberativo, o PGM deverá ser encaminhado ao Conselho de Ensino, Pesquisa e Extensão Universitária (CEPE), para apreciação e aprovação.
+Artigo 20
+- O Relatório Bienal de Atividades Acadêmicas e Administrativas do I3A deverá apresentar as atividades de ensino, pesquisa, inovação, cultura e extensão do período, incluindo indicadores de resultados e impacto das ações desenvolvidas.
+§ 1º
+- O Relatório Bienal de Atividades Acadêmicas e Administrativas deverá ser elaborado pela Coordenação Executiva do I3A e encaminhado para a manifestação do Conselho Deliberativo.
+§ 2º
+- Após a aprovação pelo Conselho Deliberativo, o Relatório Bienal de Atividades Acadêmicas e Administrativas, acompanhado da ata de aprovação, deverá ser encaminhado ao Conselho de Administração e Desenvolvimento (CADE).
+Artigo 21
+- Os documentos pertinentes ao processo de avaliação e gestão do I3A deverão ser encaminhados aos colegiados superiores da Unesp, conforme legislação pertinente.
+SEÇÃO VIII
+Das Disposições Finais
+Artigo 22
+- Os casos omissos neste Regimento serão resolvidos pelo Coordenador Executivo, no âmbito de sua competência, ou pelo Conselho Deliberativo, nos demais casos.
+Artigo 23
+- A regulamentação de processos e procedimentos internos do I3A ocorrerá por meio de Portarias e Instruções Normativas específicas.
+Pub. DOE nº 223, de 24/11/2026, p. 108
+FIM DO DOCUMENTO
+Este texto não substitui o publicado no Diário Oficial do Estado de São Paulo

@@ -83,9 +83,10 @@ Os resultados da recuperação são os da v2 (um documento de referência por co
 ### Tarefas até sexta
 
 - [ ] **Vocês (hoje):** confirmar o formato: quanto tempo, quem assiste e se precisa de slides ou de demonstração ao vivo.
-- [x] **Claude (09/12):** montar os slides parciais a partir do `APRESENTACAO/roteiro_banca.md`, só com o que já tem resultado. **Deck:** https://claude.ai/artifact/FqRRN4PKx38k32cxjN2Eah (privado; exporta para PowerPoint ou PDF). Os arquivos-fonte estão em `APRESENTACAO/slides_parcial/` e cada slide tem notas do apresentador.
+- [x] **Claude (09/12):** montar os slides parciais a partir do `APRESENTACAO/roteiro_banca.md`, só com o que já tem resultado. **Deck:** https://claude.ai/artifact/Jh9156bXphWVX76WoGAAKy (privado, na conta nova do Claude; republicado em 09/12; exporta para PowerPoint ou PDF). Os arquivos-fonte estão em `APRESENTACAO/slides_parcial/` e cada slide tem notas do apresentador.
 - [ ] **Claude:** gerar o PDF atualizado do documento (`rascunho_2026-12-10`), para levar se pedirem.
 - [x] **Claude (09/12):** testar a demonstração neste notebook. As perguntas 1, 3 e 4 funcionam. A pergunta 2 (sem recuperação) não existe na interface: usar a resposta gravada no experimento. A primeira consulta leva 27 s, então é preciso fazer uma de aquecimento. O Docker travou de novo com os sockets órfãos e o `docker_reparar.ps1` resolveu. Detalhes na seção 2 do `roteiro_banca.md`. **Se a apresentação usar outro computador, repitam o teste nele.** Não rodar nada que gaste a cota do Groq no dia.
+- [x] **Claude (10/12):** baixar as 26 resoluções publicadas depois do congelamento (nº 19 a 44/2026) para `data/legislacao_atualizacao/` e indexá-las num banco só da demonstração (`tcc_rag_demo`, 962 documentos). O corpus e o banco dos experimentos não mudaram. Como subir e a pergunta sugerida: seção 2 do `roteiro_banca.md`.
 - [ ] **Vocês:** gravar um vídeo curto da demonstração como reserva (plano B se o Docker ou o Groq falharem).
 - [ ] **Vocês:** dividir quem fala cada parte e fazer 1 ensaio com cronômetro na quinta (10/12).
 - [ ] **Vocês:** ler os slides 6 a 9 e as perguntas 3.1, 3.2, 3.6 e 3.7 do roteiro: são as mais prováveis agora.

@@ -157,6 +157,15 @@ python scripts/snapshot_corpus.py              # (re)gera o pacote e as somas
 python scripts/snapshot_corpus.py --verificar  # confere o corpus local com as somas versionadas
 ```
 
+As resoluções publicadas depois do congelamento ficam fora do corpus dos experimentos, em
+`data/legislacao_atualizacao/`, e só entram num banco separado usado na demonstração (`tcc_rag_demo`):
+
+```powershell
+python scripts/atualizar_corpus_demo.py baixar   # baixa o que está no portal e não está no corpus
+python scripts/atualizar_corpus_demo.py indexar  # cria tcc_rag_demo (cópia de tcc_rag) e indexa as novas
+$env:DB_NAME = "tcc_rag_demo"; uvicorn app.main:app --port 8000   # backend usando o banco atualizado
+```
+
 ---
 
 ## Avaliação experimental
