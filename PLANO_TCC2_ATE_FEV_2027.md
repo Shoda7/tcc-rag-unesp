@@ -321,8 +321,9 @@ O híbrido lidera, mas no conjunto completo não há significância contra a vet
 - **Eu faço:**
   - repetir a validação completa (texto × código × números, como na Etapa 0);
   - revisão de ortografia e ABNT;
-  - gerar o PDF e uma lista de mudanças desde a última versão enviada.
-- **Vocês fazem:** ler o documento inteiro e enviar ao orientador até **meados de janeiro**. Depois, trazer o feedback para eu incorporar.
+  - gerar o PDF e uma lista de mudanças desde a última versão enviada;
+  - **[TODO, pedido em 11/12/2026] redigir a declaração de uso de IA na elaboração do TCC**, exigida pela Resolução UNESP nº 13/2025, art. 4º (II: todo resultado de IA supervisionado e validado por pessoas; III: uso que afete a autoria deve ser comunicado publicamente, e a omissão pode ser considerada plágio). Dizer quais ferramentas foram usadas e para quê (código, scripts de análise, redação e revisão do texto, slides) e que os autores revisaram e validaram todo o conteúdo. As anotações das Etapas 4 e 8 são só dos autores. O texto atual do TCC ainda não tem essa declaração.
+- **Vocês fazem:** perguntar ao orientador **onde e em que formato** a declaração de uso de IA entra (nota antes da introdução, parágrafo na metodologia ou modelo do curso); ler o documento inteiro e enviar ao orientador até **meados de janeiro**. Depois, trazer o feedback para eu incorporar.
 - **Pronto quando:** o feedback do orientador estiver incorporado e o PDF de entrega gerado.
 
 ## Etapa 14 — Apresentação para a banca
