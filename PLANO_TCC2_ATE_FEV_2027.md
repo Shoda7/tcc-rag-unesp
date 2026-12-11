@@ -90,6 +90,7 @@ Os resultados da recuperação são os da v2 (um documento de referência por co
 - [ ] **Vocês:** gravar um vídeo curto da demonstração como reserva (plano B se o Docker ou o Groq falharem).
 - [ ] **Vocês:** dividir quem fala cada parte e fazer 1 ensaio com cronômetro na quinta (10/12).
 - [ ] **Vocês:** ler os slides 6 a 9 e as perguntas 3.1, 3.2, 3.6 e 3.7 do roteiro: são as mais prováveis agora.
+- [ ] **Vocês (11/12, antes de apresentar):** ler a pergunta **3.0 do roteiro (LegIA)**. O portal de legislação agora tem o botão "Pergunte à LegIA", o chatbot oficial da UNESP sobre a mesma base, e a banca deve perguntar qual é a contribuição do trabalho. O slide 2 e a nota do apresentador já foram ajustados.
 
 **Slides parciais propostos (cerca de 15 min; ajustar ao tempo real):**
 
@@ -288,6 +289,7 @@ O híbrido lidera, mas no conjunto completo não há significância contra a vet
   - **12 referências novas**, todas conferidas em fonte primária (Crossref, ACL Anthology, arXiv, SBC); o total é **25**, todas citadas no texto, em ordem alfabética (o `validar_documento.py` confere isso);
   - `DOCUMENTO-ENVIO/fichamento_trabalhos_relacionados.md`: o que o TCC afirma de cada trabalho, por que importa, onde ler e perguntas prováveis da banca.
 - **Vocês fazem:** **ler o fichamento e pelo menos o resumo de cada trabalho** (a banca pergunta). Três são de 2026 e só consegui ver a página de resumo, então leiam o texto completo antes de discuti-los.
+- **Pendente (11/12/2026):** citar e discutir o **LegIA**, o chatbot oficial da UNESP sobre a legislação interna (CTInf; prêmio do Google em abr/2026), na seção 2.7 e na Discussão: mesma base do portal, acesso só da comunidade interna, sem método nem avaliação publicados. Reformular a lacuna como "comparação dos métodos de busca com testes estatísticos, reproduzível", que continua valendo. Fontes e resposta para a banca: pergunta 3.0 do `roteiro_banca.md`. Se der tempo, citar também a ferramenta da USP para a legislação interna (Jornal da USP).
 
 ## Etapa 11 — Figuras e capítulo de Desenvolvimento ✅ (19/10/2026)
 
